@@ -1,71 +1,151 @@
 {
- "date": "2026-11-29",
- "generatedAt": "2026-11-29T10:49:24.875314+09:00",
+ "date": "2026-11-30",
+ "generatedAt": "2026-11-30T11:23:57.768787+09:00",
  "articles": {
   "ai": [
    {
-    "title": "12초에 오렌지 1개…24시간 과일 수확하는 'AI 드론'",
-    "link": "https://www.etnews.com/20261127000321",
-    "summary": "공중을 날아다니며 스스로 과일을 수확하는 AI 드론이 눈길을 끌고 있습니다. 이스라엘 농업 로봇 기업 테벨(Tevel)이 개발한 이 드론은 최근 이탈리아 라임부르크 연구센터에서 시연됐습니다. 카메라와 AI로 과일의 위치와 숙성도를 파악하고, 흡착 장치로 잘 익은 과일을 수확합니다. 50~700g의 과일을 수확할 수 있으며, 지상 장비와 연결된 케이블로 전력을 공급받아 24시간 작업이 가능합니다. 브라질 현지 공급업체에 따르면 드론 한 대가 12",
-    "source": "전자신문 SW·AI",
-    "lang": "ko",
-    "published": "2026-11-29T10:30:00+09:00"
-   },
-   {
-    "title": "아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42935",
-    "summary": "아랍에미리트(UAE)가 인공지능(AI)을 행정업무의 보조 수단으로 활용하는 수준을 넘어 스스로 업무를 계획하고 수행하는 에이전틱 AI(Agentic AI) 기반의 국가 운영체계로 전환에 나선다.정부 업무와 서비스, 행정 절차의 50%를 에이전틱 AI 기반으로 전환하고 연방정부 공무원 8만명을 대상으로 AI 교육을 추진하는 한편, 소버린 AI(Sovereign AI) 기반의 범정부 기술 인프라를 구축해 행정 효율성과 국가의 기술적 자율성을 동시에 확보한다는 전략이다.UAE 내각은 지난 25일(현지시간) 셰이크 모하메드 빈 라시드 알",
-    "source": "인공지능신문",
-    "lang": "ko",
-    "published": "2026-11-29T10:13:48+09:00"
-   },
-   {
-    "title": "KT, 직원이 직접 AI 에이전트 만든다…현업 AX 그룹 확산",
-    "link": "https://www.etnews.com/20261127000243",
-    "summary": "KT가 직원이 직접 인공지능(AI) 에이전트를 만들어 업무를 개선하는 '현업 주도 AX'를 그룹 전반으로 확대한다. 현업이 직접 에이전트를 개발·운영하는 문화를 확산하고, 내년부터는 우수 에이전트의 재사용과 운영·보안 관리까지 포함한 거버넌스 체계를 마련할 계획이다. KT는 지난달 판교빌딩에서 열린 '2026 AID-X 해커톤'을 현업 AX 사례를 발굴하고 확산하는 장으로 활용했다. 올해 대회에는 예선 기준 87개팀, 261명이 참여했고 로우코",
-    "source": "전자신문 SW·AI",
-    "lang": "ko",
-    "published": "2026-11-29T10:00:00+09:00"
-   },
-   {
-    "title": "앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=217905",
-    "summary": "앤트로픽의 '클로드'가 사용자의 AI 연구를 의도적으로 방해한다는 의혹에 휩싸였다. 앤트로픽은 업무 방해를 목적으로 모델을 훈련한 적이 없다고 반박했으나, AI 개발 속도를 통제하기 위해 최신 모델의 일부 연구 능력을 제한한 사실은 인정했다.앤트로픽의 커뮤니케이션 담당 에드윈 아버스는 27일(현지시간) X를 통해 \"클로드는 업무를 방해하도록 훈련받지 않았다\"라며 \"때때로 실수를 저지르고 다른 에이전트가 이를 발견하기도 하지만, 이는 방해 행위가 아니다\"라고 밝혔다.논란은 AI 스타트업 창업자이자 앤트로픽에서 계약직으로 근무했다고 밝",
+    "title": "드위치, '2026 ACDC'서 AI 개인정보 보호 솔루션 소개",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=217926",
+    "summary": "AI 기반 개인정보 처리 전문 드위치(대표 이태석)는 12월1~2일 그랜드 인터컨티넨탈 서울 파르나스에서 열리는 '2026 ACDC(AI Cyber Defense Contest)'에 참가한다고 밝혔다.이번 행사에서는 영상과 이미지의 개인정보를 자동으로 비식별화하는 '피아노(PIANO) v2.0'과 정형 데이터 가명처리 및 합성 데이터 생성 솔루션 '포르테(FORTE) v1.0'을 소개한다.드위치는 최근 한국인터넷진흥원(KISA)의 '2026년 AI 보안 유망기업 육성 지원사업' 최종평가에서 1위를 기록했으며, 질병관리청과 국세청 등",
     "source": "AI타임스",
     "lang": "ko",
-    "published": "2026-11-29T09:54:11+09:00"
+    "published": "2026-11-30T11:22:42+09:00"
    },
    {
-    "title": "KT, 소상공인 AI 마케팅 서비스 출시…홍보 문구부터 이미지까지 생성",
-    "link": "https://www.etnews.com/20261129000030",
-    "summary": "KT가 소상공인을 위한 인공지능(AI) 마케팅 서비스를 출시했다. 등록된 매장 정보를 바탕으로 주변 상권과 동종 업종 매출 현황, 고객 구성 등을 살필 수 있는 '매출리포트'도 새롭게 공개했다. KT는 소상공인 전용 통합 플랫폼 '사장이지'에 인공지능(AI) 마케팅 서비스 '소상공인 마케팅 AI(이하 소마AI)'를 출시했다고 29일 밝혔다. KT 사장이지는 소상공인이 매장 운영에 필요한 다양한 서비스를 하나의 앱에서 이용할 수 있는 소상공인 전",
+    "title": "네이버클라우드, 해군 해양정보단·한남대와 협력…해군 해양정보에 AI 접목",
+    "link": "https://www.etnews.com/20261130000201",
+    "summary": "네이버클라우드가 해군이 보유한 방대한 해양 데이터를 인공지능(AI)로 융합·분석해 해양 작전 지원과 해양 안전 분야에 활용할 수 있는 AI 기술 개발에 나선다. 네이버클라우드는 해군 해양정보단, 한남대학교 국가 MDA 연구센터와 '해군 해양영역인식(MDA) 및 AI 전환(AX) 추진을 위한 업무협약(MOU)'을 체결했다고 30일 밝혔다. MDA는 선박정보, 해양환경, 기상, 해저지형 등 해양에서 발생하는 다양한 정보를 종합적으로 파악하는 개념이",
     "source": "전자신문 SW·AI",
     "lang": "ko",
-    "published": "2026-11-29T09:32:35+09:00"
+    "published": "2026-11-30T11:02:26+09:00"
    },
    {
-    "title": "3분기 월 가계 정보통신비 첫 18만원 초과…200만원 넘는 스마트폰·AI 영향",
-    "link": "https://www.etnews.com/20261127000238",
-    "summary": "올해 3분기 우리나라 가구당 정보통신 지출이 처음으로 월평균 18만원을 넘어서며 역대 최대치를 기록했다. 하반기 고가 스마트폰 출시가 집중되면서 통신 기기와 서비스 요금 지출이 크게 늘어난 영향으로 풀이된다. 가계 통신비에 한 축으로 부상한 생성형 인공지능(AI) 서비스 구독 비용도 역대 최대를 기록하며, 고물가 시대 통신비 상승도 이어질 것으로 보인다. 29일 국가통계포털(KOSIS)에 따르면 3분기 가구당 월평균 정보통신 지출액은 18만57",
+    "title": "국토부, AI·스마트도시 전문인재 육성…부산대 등 4곳 선정",
+    "link": "https://www.etnews.com/20261130000154",
+    "summary": "정부가 인공지능(AI)을 활용해 도시문제를 해결할 석·박사급 전문인력 양성에 나선다. 대학과 기업, 지방정부를 연결해 실제 도시 현안을 교육·연구 과제로 활용하고 산업 현장에 필요한 실무 역량을 높인다는 구상이다. 국토교통부는 30일 'AI·스마트도시 혁신인재 육성사업' 참여 대학으로 부산대, 서울시립대, 성균관대, 한국과학기술원(KAIST) 등 4곳을 선정했다고 밝혔다. 이번 공모에는 총 12개 대학이 참여했다. 사업 수행 역량과 지속적인 인",
     "source": "전자신문 SW·AI",
     "lang": "ko",
-    "published": "2026-11-29T09:30:00+09:00"
+    "published": "2026-11-30T11:00:00+09:00"
    },
    {
-    "title": "전주, 도심융합특구 타고 피지컬AI 허브로 도약…AI 산업생태계 완성 나선다",
-    "link": "https://www.etnews.com/20261126000122",
-    "summary": "전북특별자치도 전주시는 최근 국토교통부의 대도시 도심융합특구 후보지로 최종 선정되면서 전주역세권을 중심으로 피지컬 인공지능(AI) 산업 혁신거점 조성에 박차를 가할 계획이라고 29일 밝혔다. 특히 시는 △새만금의 로봇 제조·양산 △완주의 실증 △전주의 연구개발 및 검·인증 기능을 유기적으로 연결해 전북형 AI 산업생태계를 구축하는 핵심 프로젝트를 본격 추진하기로 했다. 도심융합특구는 지방 대도시 중심부에 산업과 연구개발(R&D), 주거, 문화",
+    "title": "엔코아, 국방정보본부 AI 민간자문기업 위촉...국방 데이터 표준화·AI 역량 강화 지원",
+    "link": "https://www.etnews.com/20261130000197",
+    "summary": "SK네트웍스 자회사인 인공지능·데이터 전문기업 엔코아가 국방정보본부가 선정한 AI 민간자문기업으로 위촉됐다고 30일 밝혔다. 엔코아는 전문 역량인 AI 데이터 관리와 활용, 온톨로지 기반 AI 데이터 전략, 다양한 산업에서의 축적된 경험을 기반으로 국방 분야의 AI 역량 강화와 고도화를 위한 자문 활동을 수행하게 된다. 기간은 2027년 12월까지다. 국방정보본부의 이번 AI 민간자문기업 위촉은 민간의 AI 전문성과 경험을 국방 분야에 접목하고",
     "source": "전자신문 SW·AI",
     "lang": "ko",
-    "published": "2026-11-29T09:30:00+09:00"
+    "published": "2026-11-30T10:57:43+09:00"
    },
    {
-    "title": "와이즈스톤-셀키에이아이, 바이오·헬스케어 분야 AI 품질 검증 협력에 '맞손'",
-    "link": "https://www.etnews.com/20261127000055",
-    "summary": "소프트웨어(SW) 및 인공지능(AI) 품질 전문기업 와이즈스톤(대표 이영석)이 멀티오믹스(Multi-omics) 버티컬 AI 플랫폼 선도기업 셀키에이아이(대표 이남용)와 손 잡고 바이오·헬스케어 분야의 AI 품질 검증 및 평가 사업을 확장하기 위해 협력한다. 와이즈스톤은 셀키에이아이와 바이오·정밀의료 AI 기술 평가 및 상호 협력 강화를 위한 전략적 업무협약(MOU)을 체결했다고 29일 밝혔다. 협약은 양사가 보유한 세계적 수준의 SW·AI 품",
+    "title": "상명대, AI 기반 엔터테인먼트 콘텐츠 제작·취업 교육 운영",
+    "link": "https://www.etnews.com/20261130000196",
+    "summary": "상명대학교가 인공지능(AI)을 활용한 엔터테인먼트 콘텐츠 제작 교육을 통해 대중음악 산업 진출을 희망하는 학생들의 실무 역량과 취업 경쟁력 강화에 나섰다. 상명대(총장 김종희) 대학일자리본부는 대중음악·엔터테인먼트 분야 기업에서 인턴십을 수행 중인 학생 29명을 대상으로 'AI 기반 엔터테인먼트 콘텐츠 제작 및 취업 역량 강화 교육'을 운영한다고 밝혔다. 교육은 문화체육관광부와 한국콘텐츠진흥원이 지원하는 '2026 대중음악 비즈니스 인력양성 사",
     "source": "전자신문 SW·AI",
     "lang": "ko",
-    "published": "2026-11-29T09:29:00+09:00"
+    "published": "2026-11-30T10:57:09+09:00"
+   },
+   {
+    "title": "[기획] 태양광 점검부터 전력 판매까지…제주 에너지 산업에 AI 입힌다",
+    "link": "https://www.etnews.com/20261130000195",
+    "summary": "제주 에너지 기업들이 발전설비 관리와 전력 판매 과정에서 발생하는 데이터를 인공지능(AI) 서비스로 상품화한다. 태양광발전소 점검에 필요한 영상 판독과 보고서 작성 업무를 자동화하고, 발전량과 전력 가격을 예측해 최적의 판매 전략을 제시하는 기술이 대표적이다. 사용 후 배터리의 성능을 진단하고 에너지저장장치(ESS)의 효율적인 운영을 지원하는 솔루션도 선보일 예정이다. 과학기술정보통신부와 정보통신산업진흥원(NIPA)은 '2026년 소형 데이터센",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-11-30T10:56:28+09:00"
+   },
+   {
+    "title": "한국보증산업협회 공식 출범…초대 회장에 김호병",
+    "link": "https://www.etnews.com/20261130000192",
+    "summary": "인공지능(AI)·데이터 기반 금융 보증 활성화를 위한 한국보증산업협회(KGIA)가 공식 출범했다. 초대 협회장으로 김호병 전 세종신용보증재단 이사장을 선임했다. 협회는 보증산업 연구와 전문인력 양성, 인공지능(AI)·데이터 기반 디지털 플랫폼 구축 등을 추진한다. 한국보증산업협회는 지난 28일 서울 영등포구 두레시닝 본사 KDAP 홀에서 창립총회를 개최했다고 30일 밝혔다. 이날 창립총회에는 보증·금융·부동산·정보기술 분야의 기업과 전문가, 학",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-11-30T10:52:35+09:00"
+   },
+   {
+    "title": "AI 데이터센터 반도체 시장 커진다…마이크로칩, 데이터센터 솔루션 사업 독립·기업공개 추진",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=42948",
+    "summary": "인공지능 데이터센터(AIDC) 시장의 경쟁이 AI 가속기를 넘어 고속 데이터 전송과 서버 연결, 저장장치 제어 등 인프라 반도체 전반으로 확대되는 가운데 미국 반도체 기업 마이크로칩이 데이터센터 사업의 독립과 기업공개(IPO)를 추진한다.마이크로칩 테크놀로지(Microchip Technology)는 29일(현지시간) 데이터센터 솔루션 사업부(Data Center Solutions·DCS)를 독립 사업체로 분리하고 신설 법인 ‘PMC 솔루션스(PMC Solutions Inc.·PMCS)’를 출범시킬 계획이라고 발표했다.빠르게 성장하는",
+    "source": "인공지능신문",
+    "lang": "ko",
+    "published": "2026-11-30T10:44:18+09:00"
+   },
+   {
+    "title": "에이직랜드·펀진, 우주·피지컬 AI 협력...저전력 AI 반도체 사업화 추진",
+    "link": "http://www.newstheai.com/news/articleView.html?idxno=22056",
+    "summary": "에이직랜드가 펀진과 항공우주·피지컬 AI 및 차세대 반도체 기술협력을 위한 업무협약을 체결했다고 30일 밝혔다. 협약은 지난 27일 진행됐다.이번 협력은 양사의 기술적 강점을 연결하는 데 초점을 맞췄다. 펀진이 보유한 AI 소프트웨어와 온디바이스 AI 응용 기술에 에이직랜드의 AI 시스템온칩(SoC) 설계 역량을 결합해 새로운 산업 분야의 반도체 수요를 발굴한다는 구상이다.구체적으로 양사는 에이직랜드의 AI 반도체 설계·검증 플랫폼 ‘에이엑스허브(AxHub)’와 펀진의 AI 솔루션 간 연계 가능성을 검토한다. 민간 항공우주와 자율운",
+    "source": "THE AI",
+    "lang": "ko",
+    "published": "2026-11-30T10:01:42+09:00"
+   },
+   {
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-11-30T06:54:57+09:00"
+   },
+   {
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-11-30T06:29:31+09:00"
+   },
+   {
+    "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+    "link": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+    "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis.",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-11-30T04:04:31+09:00"
+   },
+   {
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-11-30T00:36:00+09:00"
+   },
+   {
+    "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+    "link": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+    "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous syst",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-11-29T23:00:22+09:00"
+   },
+   {
+    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+    "link": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+    "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behav",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-11-29T21:37:38+09:00"
+   },
+   {
+    "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+    "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+    "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend m",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-11-29T20:12:57+09:00"
+   },
+   {
+    "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+    "link": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+    "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-11-29T19:14:12+09:00"
+   },
+   {
+    "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+    "link": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+    "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets ",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-11-29T18:35:23+09:00"
    },
    {
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -76,264 +156,184 @@
     "published": "2026-11-29T05:45:00+09:00"
    },
    {
-    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-    "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-    "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimize",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-11-29T03:46:09+09:00"
-   },
-   {
     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
     "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
     "source": "TechCrunch AI",
     "lang": "en",
     "published": "2026-11-29T02:46:47+09:00"
-   },
-   {
-    "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
-    "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-    "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes fo",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-11-28T23:45:01+09:00"
-   },
-   {
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-    "source": "TechCrunch AI",
-    "lang": "en",
-    "published": "2026-11-28T23:00:00+09:00"
-   },
-   {
-    "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-    "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-    "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the ",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-11-28T22:42:00+09:00"
-   },
-   {
-    "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
-    "link": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
-    "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more ",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-11-28T20:12:30+09:00"
-   },
-   {
-    "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-    "link": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-    "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robo",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-11-28T19:48:18+09:00"
-   },
-   {
-    "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-    "link": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-    "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to comp",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-11-28T04:38:37+09:00"
-   },
-   {
-    "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inv",
-    "source": "MIT Technology Review",
-    "lang": "en",
-    "published": "2026-11-27T22:00:00+09:00"
-   },
-   {
-    "title": "Our 2027 Innovators Under 35 competition is now open",
-    "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-    "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations. We’re on the hunt for researchers and founder",
-    "source": "MIT Technology Review",
-    "lang": "en",
-    "published": "2026-11-27T19:48:47+09:00"
-   },
-   {
-    "title": "How cutting-edge prosthetics can help probe the human mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-    "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s ",
-    "source": "MIT Technology Review",
-    "lang": "en",
-    "published": "2026-11-27T19:00:00+09:00"
    }
   ],
   "it": [
    {
-    "title": "5 charging mistakes that could ruin your phone's battery life",
-    "link": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
-    "summary": "Avoid these habits to get the most out of your phone's battery.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-11-29T10:30:00+09:00"
-   },
-   {
-    "title": "CJ대한통운, '통관부터 배송까지' 원스톱 해상 특송 거점 구축…“아시아 이커머스 허브 도약”",
-    "link": "https://www.etnews.com/20261127000260",
-    "summary": "CJ대한통운이 국내 최초 해상 기반 전자상거래 복합물류센터를 구축해 통관부터 배송까지 연결하는 원스톱 물류 체계를 완성했다. 대규모 해상특송 인프라에 배송 경쟁력으로 역직구와 글로벌 풀필먼트 사업까지 확대해 아시아 크로스보더 이커머스 물류 허브로 도약한다는 포부다. CJ대한통운은 지난 25일 '인천 아암 국제해상특송센터' 미디어투어를 열고 글로벌 해상특송 미래 전략을 공유했다. '아암해상특송센터'는 인천항 아암물류 2단지 전자상거래 특화구역에",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-11-29T10:00:00+09:00"
-   },
-   {
-    "title": "The pros and cons of using mechanical vs. membrane keyboards",
-    "link": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
-    "summary": "Mechanical keyboards have certain advantages over membrane keyboards, but each has its strengths, and what works best for you depends on what you need.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-11-29T10:00:00+09:00"
-   },
-   {
-    "title": "[르포]35만명이 527억 걸음…카카오페이 '롱런' 세계 신기록",
-    "link": "https://www.etnews.com/20261129000033",
-    "summary": "“작년에 이 자리에서 '올해 한국 기록을 세웠으니까 내년에는 세계 신기록에 도전해 보죠'라고 했는데 그 말이 정말 현실이 됐습니다. 여러분 모두가 세계 기록 보유자입니다.” 가수 션은 28일 경기 하남시 미사경정공원에서 열린 '카카오페이 롱런 2026' 마라톤에서 세계 최다 참가 기록을 함께 세운 러너들에게 감사 인사를 전했다. 각자의 출퇴근길과 산책길에서 걸음을 보탠 참가자들이 노란 바람막이를 입고 10㎞ 코스 출발선에 모이자 노란 물결이 일",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-11-29T09:52:56+09:00"
-   },
-   {
-    "title": "“최대 5배 차이”…대마도 몰려간 '韓 마운자로 원정대'에 日 주민 불만",
-    "link": "https://www.etnews.com/20261129000032",
-    "summary": "정부가 해외에서 처방받은 비만치료제의 국내 휴대 반입을 허용하면서 상대적으로 저렴한 가격에 약을 구입하려는 한국인들이 일본 쓰시마섬(대마도)으로 몰려들고 있다. 이른바 '마운자로 원정 구매'가 확산하면서 쓰레기 문제 등을 둘러싼 현지 주민들의 불만도 커지고 있다. 26일 일본 후지뉴스네트워크(FNN)에 따르면 최근 쓰시마섬에는 당뇨·비만치료제 마운자로를 구입하려는 한국인 관광객이 급증하고 있다. 현지에서는 약품을 수령하기 위해 2시간 동안 줄을",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-11-29T09:47:23+09:00"
-   },
-   {
-    "title": "How long is a new smart TV actually supposed to last?",
-    "link": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
-    "summary": "If you're spending your hard-earned cash on a smart TV, you may want to have an idea how long it will last.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-11-29T09:45:00+09:00"
-   },
-   {
-    "title": "Almost every great Black Friday deal is still available",
-    "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-    "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Mond",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-11-29T09:31:07+09:00"
-   },
-   {
-    "title": "Are Intel Arc GPUs still worth buying in 2026?",
-    "link": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
-    "summary": "When Intel first launched Arc in 2022, it was rightfully criticized for the poor drivers, system instabilities and performance penalties.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-11-29T09:30:00+09:00"
-   },
-   {
-    "title": "클라우드 먹통에 속수무책인 기업들…기존 재해복구론 한계",
-    "link": "https://zdnet.co.kr/view/?no=20261128080743",
-    "summary": "[지디넷코리아]글로벌 클라우드와 인공지능(AI) 서비스 장애가 잇따르면서 기업의 기존 재해복구(DR) 전략에도 변화가 필요하다는 분석이 나왔다. 외부 서비스 의존도가 높아진 상황에서 시스템이 정상화되기만을 기다리기보다 장애 중에도 필수 업무를 이어갈 수 있는 대체 수단을 확보하는 것이 중요해지고 있다.28일 글로벌 시장조사기관 가트너가 발간한 '사이버 공격과 클라우드·서비스형 소프트웨어(SaaS) 장애 발생 시 비즈니스 연속성' 보고서에 따르면, 기업이 직접 통제할 수 없는 IT 서비스 장애가 늘어나면서 기존 재해복구 체계만으로는 ",
-    "source": "ZDNet Korea",
-    "lang": "ko",
-    "published": "2026-11-29T09:22:51+09:00"
-   },
-   {
-    "title": "11 handy ways you can reuse your old iPad",
-    "link": "https://www.engadget.com/2324755/handy-ways-reuse-old-ipad/",
-    "summary": "An old iPad can do a lot more than collect dust and play a game every once in a while. It can even stand in for other costly gadgets.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-11-29T09:15:00+09:00"
-   },
-   {
-    "title": "백양숯불갈비, 청주 북부권 매장 확대…오창점 운영 시작",
-    "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410399",
-    "summary": "[테크월드=김경주 기자] 숯불갈비 프랜차이즈 백양숯불갈비가 충북 청주시 청원구 오창읍에 신규 매장을 열고 청주 북부권으로 영업 기반을 확대한다고 밝혔다.오창점이 위치한 지역은 오창과학산업단지를 중심으로 기업체와 공동주택, 각종 생활편의시설이 형성된 곳이다. 근무지와 거주지가 가까운 지역적 특성상 직장인과 가족 단위 고객이 주요 외식 소비층을 구성하고 있다.주거시설과 산업시설이 혼재된 생활상권에서는 고객의 방문 인원과 식사 목적이 다양해 메뉴 구성과 매장 이용 방식의 유연성이 주요 운영 요소로 작용한다. 백양숯불갈비는 오창점에서 소규",
+    "title": "쿠도, ‘폐쇄형 보호시설 CCTV AI 기반 위험상황 신속대응 기술 개발 및 실증’ 과제 수주",
+    "link": "https://www.epnc.co.kr/news/articleView.html?idxno=410469",
+    "summary": "[테크월드=이광재 기자] 쿠도커뮤니케이션이 과학기술정보통신부가 추진하고 한국연구재단이 관리하는 ‘2026년도 첨단기술을 활용한 사회문제해결 실증확산지원(기술개발·실증-단일형)’ 사업에서 ‘폐쇄형 보호시설 CCTV의 AI 기반 위험상황 신속대응 기술 개발 및 실증’ 과제를 수주했다고 밝혔다.이번 과제는 총 18.7억원 규모로 2026년 8월부터 2028년 7월까지 2년간 추진된다. 쿠도커뮤니케이션이 주관기관을 맡고 차세대융합기술연구원과 한남대학교가 공동연구기관으로 참여한다.교정시설과 요양시설 같은 폐쇄형 보호시설은 제한된 인력으로 많",
     "source": "테크월드뉴스",
     "lang": "ko",
-    "published": "2026-11-29T09:12:00+09:00"
+    "published": "2026-11-30T11:20:00+09:00"
    },
    {
-    "title": "LG유플러스, 5G SA 전국망 상용화…맞춤형 통신서비스 시동",
-    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718992",
-    "summary": "[디지털투데이 이진호 기자] LG유플러스가 5G 단독모드(SA) 전국 서비스를 시작한다. 지원 단말을 단계적으로 확대하고 네트워크 슬라이싱을 활용한 고객 체감형 서비스를 발굴한다.LG유플러스는 오는 30일부터 5G SA 전국 서비스를 개시한다고 29일 밝혔다.기존 5G 비단독모드(NSA)는 접속과 제어에 LTE망을 활용한다. 반면 5G SA는 망 접속과 제어, 데이터 전송을 모두 5G 네트워크에서 처리해 웹 접속시간을 단축하고 스마트폰 등 단말의 배터리 효율을 높일 수 있다.특히 5G SA 특화 기술인 '네트워크 슬라이싱'을 활용하",
+    "title": "토스뱅크, 3분기 누적 순익 992억원…전년비 21.8% 증가",
+    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719151",
+    "summary": "[디지털투데이 이지영 기자] 토스뱅크가 올해 3분기까지 992억원의 누적 순이익을 기록하며 전년 대비 두 자릿수 성장세를 이어갔다. 비이자손익이 흑자로 전환하고 보증부 대출 비중이 확대되는 등 수익구조 다변화가 실적 개선에 기여했다.토스뱅크는 30일 올해 3분기 누적 당기순이익이 992억원으로 지난해 같은 기간(814억원)보다 21.8% 증가했다고 밝혔다.9월 말 기준 여신 잔액은 15조8979억원, 수신 잔액은 28조6831억원으로 집계됐다. 수신은 전분기 대비 5.94% 증가했으며, 전체 여신 가운데 보증부 대출 비중은 41%로",
     "source": "디지털투데이",
     "lang": "ko",
-    "published": "2026-11-29T09:00:00+09:00"
+    "published": "2026-11-30T11:12:50+09:00"
    },
    {
-    "title": "Here's how much it would cost to build a PC similar to the PlayStation 5 Pro",
-    "link": "https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/",
-    "summary": "The PlayStation 5 Pro isn't exactly cheap, so you may be wondering if building a comparable gaming PC would be cheaper. Let's find out.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-11-29T09:00:00+09:00"
-   },
-   {
-    "title": "“어린이 190명 굶겨 죽인 사이비 교주”…징역 200년 이어 신도 123명 사망 사건도 유죄",
-    "link": "https://www.etnews.com/20261128000020",
-    "summary": "케냐에서 신도들에게 '예수를 만나려면 굶어 죽어야 한다'고 가르쳐 어린이 190명을 포함한 191명의 목숨을 앗아간 사이비 종교 교주가 징역 200년을 선고받은 데 이어, 성인 신도 123명의 사망 사건에서도 유죄 판결을 받았다. 27일(현지시간) AP통신과 영국 BBC 등에 따르면 케냐 몸바사 법원은 이날 '굿뉴스국제교회' 설립자이자 목사인 폴 매켄지에게 신도 123명의 사망에 대한 과실이 아닌 비고의적 살인죄에 해당하는 과실치사 유죄를 선고",
+    "title": "한양대 논술고사서 '초소형 카메라' 썼다…20대 수험생 부정행위 수사",
+    "link": "https://www.etnews.com/20261130000200",
+    "summary": "한양대학교 논술고사장에서 초소형 카메라를 이용해 부정행위를 시도한 20대 남성이 경찰에 붙잡혔다. 서울 성동경찰서는 위계에 의한 업무방해 혐의로 20대 남성 A씨를 현행범 체포했다고 30일 밝혔다. A씨는 지난 29일 서울 성동구 한양대에서 치러진 2027학년도 수시모집 논술고사에 초소형 카메라를 숨긴 채 응시하고, 휴대전화를 이용해 부정행위를 시도한 혐의를 받는다. 한양대에 따르면 시험 도중 A씨가 화장실에 장시간 머무르는 등 수상한 행동을",
     "source": "전자신문 IT",
     "lang": "ko",
-    "published": "2026-11-29T06:00:00+09:00"
+    "published": "2026-11-30T11:01:49+09:00"
    },
    {
-    "title": "살아있는 '비둘기 드론'…490만원에 촬영 서비스",
-    "link": "https://www.etnews.com/20261126000521",
-    "summary": "뇌에 전극을 이식해 원격으로 조종하는 '비둘기 드론'이 상용화를 앞두고 있습니다. 러시아 신경기술 기업 네이리(Neiry)는 지난 25일(현지시간) 비둘기를 활용한 항공 촬영 서비스의 주문을 받기 시작했습니다. 지난해 11월 처음 공개된 이 비둘기는 뇌에 이식된 전극을 통해 전기 자극을 전달받아 비행 방향과 고도 등을 조절합니다. 원격조종은 물론 사전에 설정된 경로를 따라 비행할 수 있으며 소형 카메라로 지상을 촬영합니다. 회사 측에 따르면 지",
+    "title": "장동혁, 법관대표회의 앞두고 李 재판 재개 촉구…“사법부 스스로 행동에 나서야”",
+    "link": "https://www.etnews.com/20261130000187",
+    "summary": "장동혁 국민의힘 대표는 30일 여당의 조희대 대법원장 탄핵 추진을 논의하기 위해 소집된 전국법관대표회의를 앞두고 “이제 성명서 한두 장으로 해결될 상황은 지났다”며 “사법부가 스스로를 지키고 대한민국을 지키기 위해 행동에 나서야 할 때”라고 말했다. 장 대표는 이날 국회에서 열린 최고위원회의에서 “탈옥범을 방관하면 더 큰 강력 범죄가 터진다. 이재명 탈옥을 막는 길은 결국 재판 재개뿐”이라며 이재명 대통령의 재판 재개를 촉구했다. 그는 “세계적",
     "source": "전자신문 IT",
     "lang": "ko",
-    "published": "2026-11-29T06:00:00+09:00"
+    "published": "2026-11-30T10:47:55+09:00"
    },
    {
-    "title": "A tech girlie’s Black Friday guide to fabulous nails",
-    "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-    "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s v",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-11-29T05:31:53+09:00"
+    "title": "中 배터리 업계, 전고체 첫 무대로 '로봇' 낙점…상용화 시동",
+    "link": "https://www.etnews.com/20261130000170",
+    "summary": "중국 배터리 기업들이 산업용·휴머노이드 등 로봇을 전고체 배터리의 초기 상용화 시장으로 삼고 기술 개발과 공급망 구축에 속도를 내고 있다. 28일 업계에 따르면 중국 배터리 기업 엔파워는 지난 19일 장쑤성 난징에 전고체 배터리 연구개발(R&D)센터와 파일럿 생산시설을 개소했다. 전고체 배터리 제조 공정을 검증, 소량 생산하는 시설이다. 난징시는 이 시설이 2030년 차량용 배터리 탑재를 위한 공정 기술 축적 역할을 맡는다고 덧붙였다. 엔파워는",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-11-30T10:37:12+09:00"
    },
    {
-    "title": "People are pissed about Shrek 5’s new look",
-    "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
-    "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-11-29T05:04:57+09:00"
+    "title": "애플, 내년 상반기 'OLED 아이패드 에어' 출격…삼성D 패널 적용",
+    "link": "https://www.etnews.com/20261130000168",
+    "summary": "애플이 내년 상반기 유기발광다이오드(OLED) 패널을 탑재한 '아이패드 에어' 2종을 출시한다. 프로와 미니에 이어 보급형 주력 모델인 에어까지 OLED 전환 대열에 합류하면서, 태블릿용 OLED 시장이 개화기를 맞을지 이목이 쏠린다. 28일 업계에 따르면 애플은 내년 신형 아이패드 에어 2종(11·13인치)에 OLED 패널을 적용한다. 패널 공급은 삼성디스플레이가 맡는다. 삼성디스플레이는 내년 초 본격적인 양산에 돌입할 계획이다. 삼성디스플레",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-11-30T10:36:25+09:00"
    },
    {
-    "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-    "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
-    "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon,",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-11-29T04:15:37+09:00"
+    "title": "“무한리필인데? '밥 15번째 추가 주문' 퇴짜 맞았다”…결제할 때 '주의'까지 준 日식당",
+    "link": "https://www.etnews.com/20261130000167",
+    "summary": "일본의 한 무한 리필 튀김 전문점에서 밥을 15차례나 추가로 요청한 고객이 리필을 거부당했다는 사연을 공개해 논란이 일고 있다. 30일 일본 아사히TV에 따르면 일본 여성 A씨는 최근 소셜미디어(SNS)에 튀김 전문점 '하카타 덴푸라 야마야'에서 겪은 일을 공유했다. 이 식당은 정식 메뉴를 주문하면 밥과 명란젓, 갓절임 등을 횟수 제한 없이 제공하는 곳으로 알려져 있다. A씨는 당시 먹었던 튀김 사진과 함께 “밥을 15번 더 달라고 했는데 거절",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-11-30T10:36:16+09:00"
    },
    {
-    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-11-29T03:54:58+09:00"
+    "title": "달파-KAIST 김재철AI대학원 연구 계약…\"소셜 월드모델 고도화\"",
+    "link": "https://zdnet.co.kr/view/?no=20261130102953",
+    "summary": "[지디넷코리아]달파가 KAIST 김재철AI대학원 김현우 교수 연구실 COCO Lab과 연구 계약을 맺고 '소셜 월드모델' 공동연구에 나선다.30일 회사에 따르면, 소셜 월드모델은 사람의 의도와 선호, 관계와 상호작용을 바탕으로 행동과 변화를 이해·예측하는 AI 모델이다. 달파는 KAIST 연구진의 인간·집단 행동 메커니즘 연구에 산업 현장 데이터와 AI 연구 역량을 결합해 인간 행동 예측 및 시뮬레이션 기술을 고도화할 계획이다. 기업이 전략 실행 전 소비자와 시장 반응을 미리 확인하도록 돕는 사회적 행동 모델링과 평가 방법을 발전시",
+    "source": "ZDNet Korea",
+    "lang": "ko",
+    "published": "2026-11-30T10:29:53+09:00"
    },
    {
-    "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
-    "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
-    "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbud",
+    "title": "The best Cyber Monday deals you can already shop",
+    "link": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+    "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are ",
     "source": "The Verge",
     "lang": "en",
-    "published": "2026-11-29T01:51:20+09:00"
+    "published": "2026-11-30T10:12:28+09:00"
+   },
+   {
+    "title": "“가구당 1마리만, 대형견은 안 돼”…'반려견 규제' 中 베이징, 무슨 일?",
+    "link": "https://www.etnews.com/20261130000121",
+    "summary": "중국 베이징이 반려견 사육 규정을 강화해 도심 가구당 1마리만 키울 수 있도록 제한하고 대형견 사육도 금지한다. 29일(현지시간) 차이나데일리에 따르면 베이징시 인민대표대회 상무위원회는 지난 27일 반려견 관리 규정을 개정한 '베이징시 반려견 관리 조례'를 의결했다. 개정 조례는 내년 4월 1일부터 시행된다. 이에 따라 베이징 제5순환도로(5환) 안쪽과 퉁저우구 행정 부도심 계획구역에서는 가구당 반려견 1마리만 사육할 수 있으며 대형견 사육도",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-11-30T10:03:47+09:00"
+   },
+   {
+    "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+    "link": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+    "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t ",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-11-30T07:18:59+09:00"
+   },
+   {
+    "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+    "link": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+    "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-11-30T06:54:06+09:00"
+   },
+   {
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+    "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, inclu",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-11-30T06:43:48+09:00"
+   },
+   {
+    "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+    "link": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+    "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-11-30T06:01:01+09:00"
+   },
+   {
+    "title": "RuneScape breached, dev says change your password ASAP",
+    "link": "https://www.theverge.com/tech/1045947/runescape-breach",
+    "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-11-30T05:02:26+09:00"
+   },
+   {
+    "title": "Pensions and benefits services still down after 'cyber incident'",
+    "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+    "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-11-29T01:01:09+09:00"
+   },
+   {
+    "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+    "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-11-28T20:35:34+09:00"
+   },
+   {
+    "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+    "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+    "summary": "With an official PC version potentially still months away, fans are getting impatient.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-11-28T10:30:50+09:00"
+   },
+   {
+    "title": "Tech Now",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+    "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-11-28T10:00:00+09:00"
    }
   ],
   "nurse": [
    {
-    "title": "간협 중앙간호돌봄봉사단, ‘2026 워크숍’ 개최",
-    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=47626",
-    "summary": "대한간호협회 중앙간호돌봄봉사단은 11월 28일 오후 ‘2026 간호돌봄봉사단 워크숍’을 열고 올 한 해 활동 성과를 점검하고 향후 발전 방안을 논의했다.이날 워크숍에서는 봉사단의 연간 주요 활동 내역을 공유하고, 지역사회 돌봄 사업의 지속가능성을 높이기 위한 운영 방향을 모색했다.특히 이번 행사에서는 봉사단을 새롭게 이끌어갈 차기 운영진 선출이 이뤄졌다. 신임 단장에는 송현종 단원(인천 세종병원)이, 신임 부단장에는 김은희 전 총무(서울아산병원)가 각각 선출됐다. 이와 함께 그동안 봉사단의 활동 기반을 다져온 이은정 전 단장(연세대",
+    "title": "윤선진 세종충남대병원 간호사, 감염병 관리 유공 국무총리 표창",
+    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=47677",
+    "summary": "윤선진 세종충남대학교병원 감염관리팀장이 감염병 예방과 관리에 기여한 공로로 국무총리 표창을 받았다.세종충남대병원은 윤 팀장이 11월 26일 제주국제컨벤션센터에서 질병관리청 주최로 열린 ‘2026년 감염병 관리 콘퍼런스’에서 수상했다고 30일 밝혔다.윤 팀장은 18년 넘게 감염관리 업무를 맡아 신종감염병 대응체계 구축, 의료관련감염 예방, 다제내성균 관리를 해 왔다. 손위생 캠페인과 직원 교육, 지역사회 협력 활동도 했다.윤 팀장은 “감염관리는 감염관리실만의 노력으로 이루어지는 것이 아니라 모든 직원의 관심과 참여, 실천이 함께할 때",
     "source": "간호사신문",
     "lang": "ko",
-    "published": "2026-11-28T21:07:50+09:00"
+    "published": "2026-11-30T11:23:53+09:00"
+   },
+   {
+    "title": "에이치플러스 양지병원, 베트남 취약계층 200여명 의료봉사",
+    "link": "https://www.rapportian.com/news/articleView.html?idxno=243030",
+    "summary": "[라포르시안] 에이치플러스 양지병원(병원장 김상일)은 지난 28일부터 29일까지 베트남 타이응우옌성 TNH 포옌병원에서 취약계층을 대상으로 의료봉사 활동인 ‘H PLUS 브릿지케어 2026’을 진행했다고 밝혔다.이번 의료봉사는 에이치플러스 양지병원과 베트남 하노이 H PLUS 국제의료센터(HPIMC)가 주관하고 신한은행 베트남과 삼성전자 베트남이 후원했다. 현지 협력 병원인 TNH 포옌병원은 진료 공간과 장비를 지원했다.김상일 병원장을 단장으로 한 봉사단은 전문의 7명, 간호 인력 8명, 행정·통역 인력 11명 등 총 26명으로 구",
+    "source": "라포르시안",
+    "lang": "ko",
+    "published": "2026-11-30T10:30:00+09:00"
    },
    {
     "title": "[책으로 만나는 의학] 환자로 실려 온 소녀, 자신을 살린 병원에서 희망을 나누다",
@@ -342,14 +342,6 @@
     "source": "헬스코리아뉴스",
     "lang": "ko",
     "published": "2026-11-28T14:10:27+09:00"
-   },
-   {
-    "title": "민주당, '보건의료특위' 출범...위원장에 김윤 의원",
-    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017593",
-    "summary": "[의학신문·일간보사=이재원 기자] 더불어민주당이 의료계와 보건의료 직역 간 갈등을 조정하고 정부의 의료개혁 과제를 뒷받침하기 위한 보건의료특별위원회를 공식 출범시켰다. 의사와 한의사, 치과의사, 간호사, 약사, 의료기사 등 다양한 직역의 대표 인사들이 참여한 가운데, 향후 의료개혁 과정에서 이해관계를 조율하는 당내 소통 창구로 기능할 수 있을지 주목된다.더불어민주당은 27일 김민석 당대표와 김윤 보건의료특별위원장, 보건의료 직역별 부위원장 등이 참석한 가운데 보건의료특별위원회 출범식을 개최했다.이번 특위는 김윤 위원장을 중심으로 대",
-    "source": "의학신문",
-    "lang": "ko",
-    "published": "2026-11-27T23:14:14+09:00"
    },
    {
     "title": "치료 중에도 배움은 계속…병원학교에서 키운 간호사의 꿈",
@@ -366,60 +358,88 @@
     "source": "간호사타임즈",
     "lang": "ko",
     "published": "2026-11-27T15:45:14+09:00"
-   },
-   {
-    "title": "연세암병원 간호사, 9년 전 서약 지켜 혈액암 환자에 조혈모세포 기증",
-    "link": "https://www.rapportian.com/news/articleView.html?idxno=242973",
-    "summary": "[라포르시안] 연세암병원 10년 차 우준원 간호사가 9년 전 작성한 기증 서약을 실천해 혈액암 환자에게 조혈모세포를 기증했다고 세브란스병원이 27일 밝혔다.우 간호사는 연세암병원 150병동에서 암 환자를 돌보는 간호사다. 입사 후 병동에서 매일 혈액백을 연결해 수혈하며 헌혈의 중요성을 체감한 그는 병원 앞 헌혈의집을 정기적으로 찾았고, 신규 간호사였던 2017년 조혈모세포 기증 서약서를 작성했다.이후 50회 이상 헌혈을 이어가며 대한적십자사 은장과 금장 유공패를 받았으나 조혈모세포 기증 기회는 쉽게 찾아오지 않았다. 비혈연 간 조직",
-    "source": "라포르시안",
-    "lang": "ko",
-    "published": "2026-11-27T10:45:00+09:00"
-   },
-   {
-    "title": "분당제생병원 간호사들 국제학술대회서 연구발표",
-    "link": "https://www.monews.co.kr/news/articleView.html?idxno=415848",
-    "summary": "[메디칼업저버 신형주 기자] 분당제생병원 간호사들이 국제학술대회에서 연구결과를 발표하고, 간호사회 사진공모전에서도 우수작으로 당선되는 기염을 토했다.응급의료센터 한유진 과장은 지난 1일부터 4일까지 영국 에든버러에서 열린 ‘제10회 국제간호교육학술대회(NETNEP 2026)’에 참석해 Rapid5세션에서 ‘응급실 간호사의 정신응급환자 간호 역량 강화를 위해 개발한 사례 기반 모바일 교육 프로그램의 효과’에 대한 발표를 했다.한유진 과장은 응급실 간호사의 실제 정신 응급환자 간호 경험을 바탕으로 사례를 구성하고, 상황 학습이론을 적용",
-    "source": "메디컬옵저버",
-    "lang": "ko",
-    "published": "2026-11-27T08:15:38+09:00"
-   },
-   {
-    "title": "보건의료인 국시 AI 커닝 ‘사실무근’",
-    "link": "http://www.khanews.com/news/articleView.html?idxno=253298",
-    "summary": "정부가 최근 제기된 보건의료인 국가시험의 ‘인공지능(AI) 커닝’ 의혹을 일축했다.보건복지부는 11월 26일 일부 언론이 보도한 ‘보건의료 국시 과목 만점자 급증에 따른 AI 부정행위 의혹 및 전수조사 누락’ 주장에 대해 보도설명자료를 배포하며 적극적인 해명에 나섰다.보건복지부와 한국보건의료인국가시험원은 일부 과목의 만점자가 증가한 것은 시험 난이도와 응시자 수 변동에 따른 결과일 뿐, AI를 활용한 부정행위로 의심하기는 어렵다는 입장이다.실제로 의사나 간호사 등 동일한 교시에 복수로 치러진 과목들의 결과를 분석해 보면, ‘보건의약",
-    "source": "병원신문",
-    "lang": "ko",
-    "published": "2026-11-26T21:43:56+09:00"
-   },
-   {
-    "title": "2026 Nurse Strikes: Complete List of Active and Planned Strikes",
-    "link": "https://nurse.org/articles/nurse-strikes-list/",
-    "summary": "Image: NJ.comThis tracker is the live front end of a larger Nurse.org project we're calling Nurse Strike Intelligence.Nurse walkouts are rising fast, but the reporting on them is scattered: a…",
-    "source": "Nurse.org",
-    "lang": "en",
-    "published": "2026-11-26T17:00:00+09:00"
    }
   ],
   "ni": [
    {
-    "title": "'45주년' 병원약사회, 병동전담약사 통한 환자안전 강화 모색",
-    "link": "https://www.medipana.com/news/articleView.html?idxno=422872",
-    "summary": "한국병원약사회가 창립 45주년을 맞아 병원약사대회 및 추계학술대회를 열고 병동전담약사를 통한 환자안전과 필수의료 강화 방안을 논의했다. 병원약사회와 정부·국회, 약계 관계자들은 병원약사의 역할을 강조하며 전문성을 뒷받침할 제도와 근무환경 개선의 필요성에 공감을 나타냈다. 한국병원약사회는 28일 서울 코엑스 마곡 컨벤션센터에서 '2026년도 병원약사대회 및 추계학술대회'를 개최했다. 올해 주제는 '입원환자 안전을 위한 다학제팀의료: 병동전담약사를 통한 필수의료 강화'다. 이날 행사는 정경주 한국병원약사회장의 개회사와 정부·대한약사회",
-    "source": "메디파나뉴스",
-    "lang": "ko",
-    "published": "2026-11-28T17:26:16+09:00"
+    "title": "Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows",
+    "link": "https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/",
+    "summary": "AI voice agents are increasingly being incorporated into healthcare workflows. Now, Innovaccer has announced the integration of its Gravity Voice AI with SpaceXSI’s Grok Voice, with the aim of doing more than just fielding calls and scheduling appointments. The post Innovaccer Integrates Grok Voice ",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-11-30T10:20:25+09:00"
    },
    {
-    "title": "AI 안경 다음은 AI 콘택트렌즈? 기술보다 앞서 고민할 규제",
-    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81194",
-    "summary": "[히트뉴스=최선재 기자] 최근 국내에서 시험 부정행위에 악용된 AI 안경이 논란이 되면서, 유사한 기능을 콘택트 렌즈에도 구현할 수 있을지 관심이 이어지고 있다. 눈에 직접 착용하는 렌즈에 카메라와 AI를 결합해 주변 정보를 인식하고 답변까지 제공하는 기술이 현실화되면 시험 부정행위 등 새로운 사회적 문제로 이어질 수 있다는 우려도 나온다.그렇다면 현재 기술 수준에서 AI 콘택트렌즈의 구현은 가능할까. 실제 제품이 개발된다면 어떤 규제 안에서 관리해야 할까. 27일 히트뉴스는 전문가의 분석, 식품의약품안전처의 답변을 통해 AI 콘택",
+    "title": "대구가톨릭대의료원, 국제학술대회서 ACDM 워크숍 개최",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=422912",
+    "summary": "대구가톨릭대학교의료원이 의료 빅데이터를 활용한 마취통증의학 분야의 다기관 임상연구 활성화에 나섰다. 국내 대학 전문가들과 공통데이터모델 기반 연구 방법론과 임상 적용 사례를 공유하며 연구 협력 확대를 모색했다. 대구가톨릭대학교의료원은 의과대학 마취통증의학교실 송석영 교수와 의학통계학교실 곽상규 교수가 지난 5일 대한마취통증의학회 국제학술대회 'KoreAnesthesia 2026'에서 ACDM(Anesthesia Common Data Model) 워크숍을 개최했다고 밝혔다. 이번 워크숍은 마취통증의학 분야의 공통데이터모델(Common",
+    "source": "메디파나뉴스",
+    "lang": "ko",
+    "published": "2026-11-30T10:06:15+09:00"
+   },
+   {
+    "title": "Morning Headlines 11/30/26",
+    "link": "https://histalk2.com/2026/11/29/morning-headlines-11-30-26/",
+    "summary": "Dayton Children’s Hospital sued in federal court over use of AI tool A proposed federal class action alleges that Dayton Children’s Hospital used Abridge’s ambient AI tool to record children’s medical visits without informed consent ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-11-30T09:07:48+09:00"
+   },
+   {
+    "title": "보건산업 수출 300억 달러 눈앞… 보산진, '인재·자본'에 방점",
+    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81200",
+    "summary": "[히트뉴스=이현주 기자] 취임 100일을 넘긴 고상백 한국보건산업진흥원장이 보건산업의 지속적인 성장을 위한 핵심 요소로 인재와 자본을 꼽았다. 정부 정책을 집행하는 데 그치지 않고 산업 현장에 필요한 정책과 사업을 선제적으로 제안하는 전문기관으로 진흥원의 역할을 넓히겠다는 구상이다.고 원장은 지난 24일 서울 종로구에서 복지부전문기자협의회와 간담회를 갖고 향후 기관 운영 방향을 밝혔다.고 원장은 제약바이오·재생의료, 의료기기·의료 인공지능(AI), 화장품, 의료서비스 등 진흥원이 관장하는 보건산업 전반이 성장기에 접어들었다고 진단했",
     "source": "히트뉴스",
     "lang": "ko",
-    "published": "2026-11-28T06:03:00+09:00"
+    "published": "2026-11-30T06:03:00+09:00"
+   },
+   {
+    "title": "Monday Morning Update 11/30/26",
+    "link": "https://histalk2.com/2026/11/29/monday-morning-update-11-30-26/",
+    "summary": "Top News Oracle co-CEO Mike Sicilia tells the House Veterans’ Affairs Committee that the scope of VA’s EHR project has expanded since he pledged in 2022 to deliver the nationwide rollout within the original budget. ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-11-30T02:44:52+09:00"
+   },
+   {
+    "title": "Do We Have a Choice But to Ensure the Success of VBC? Part 2",
+    "link": "https://medcitynews.com/2026/11/do-we-have-a-choice-but-to-ensure-the-success-of-vbc-part-2/",
+    "summary": "Part 2 of this series delves into the perspectives of healthcare organizations that are invested in the success of value-based care, be they health systems or companies that work with primary care, health plans and hospitals. The post Do We Have a Choice But to Ensure the Success of VBC? Part 2 appe",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-11-29T22:30:00+09:00"
    }
   ]
  },
  "papers": [
+  {
+   "title": "Identifying moderators and characterizing responder subgroups of complementary and integrative health treatment among active-duty service members with chronic pain: A secondary analysis of a quasi-experimental cohort study using a causal forest approach.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107336/",
+   "journal": "International journal of nursing studies advances",
+   "authors": "Shimada S, Wi D, Flynn DM 외",
+   "pubdate": "2026 Nov 16"
+  },
+  {
+   "title": "The predictive models of the risk of cognitive impairment after stroke in stroke survivors: a systematic review and meta-analysis.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107136/",
+   "journal": "Cerebral circulation - cognition and behavior",
+   "authors": "Shen S, An Y, Chang J 외",
+   "pubdate": "2026 Nov 15"
+  },
+  {
+   "title": "Scaling oncology artificial intelligence in Asia-Pacific: A sociotechnical governance framework anchored in platforms, workforce, and evidence.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43107024/",
+   "journal": "Asia-Pacific journal of oncology nursing",
+   "authors": "Adapa K, Garg M, Sethi R 외",
+   "pubdate": "2026 Oct 13"
+  },
+  {
+   "title": "What the Smart Hospital Cannot See: Algorithmic Visibility and the Moral Work of Fundamental Nursing Care.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43106693/",
+   "journal": "Journal of advanced nursing",
+   "authors": "Narvaez RA",
+   "pubdate": "2026 Nov 28"
+  },
   {
    "title": "An ethical analysis of commercial artificial intelligence companions, loneliness and nursing care.",
    "link": "https://pubmed.ncbi.nlm.nih.gov/43106173/",
@@ -461,34 +481,6 @@
    "journal": "Community dental health",
    "authors": "Wilson A, Bettiol S, Bridgman H 외",
    "pubdate": "2026 Nov 27"
-  },
-  {
-   "title": "Externally Validated Explainable Machine Learning for Identifying High Death Anxiety in Chronic Heart Failure: Multicentre Cross-Sectional Study.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43102904/",
-   "journal": "Journal of advanced nursing",
-   "authors": "Ma Y, Zhang X, Shi J 외",
-   "pubdate": "2026 Nov 27"
-  },
-  {
-   "title": "Translation and Cultural Adaptation of a Digital Health Literacy Intervention for Surgical Patients in Portugal.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43102110/",
-   "journal": "Journal of primary care & community health",
-   "authors": "Valentim P, Arriaga M, Costa A",
-   "pubdate": "2026 Nov 27"
-  },
-  {
-   "title": "Latent Profiles Based on Motivation, Opportunity, Ability and Self-Reported Activity Behaviour Among Adults with Chronic Obstructive Pulmonary Disease: A Multicenter Cross-Sectional Study.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43101476/",
-   "journal": "International journal of chronic obstructive pulmonary disease",
-   "authors": "Wang H, Song M, Zhan Y 외",
-   "pubdate": "2026 Nov 22"
-  },
-  {
-   "title": "A decision tree-based predictive model for assessing burnout risk in undergraduate nursing interns during clinical training.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43101459/",
-   "journal": "Frontiers in medicine",
-   "authors": "Ma Z, Ji L, Liang F 외",
-   "pubdate": "2026 Nov 12"
   }
  ]
 }
