@@ -1,371 +1,483 @@
 {
- "date": "2026-12-03",
- "generatedAt": "2026-12-03T01:33:29.883553+09:00",
+ "date": "2026-12-04",
+ "generatedAt": "2026-12-04T05:50:15.805088+09:00",
  "articles": {
   "ai": [
    {
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
     "source": "TechCrunch AI",
     "lang": "en",
-    "published": "2026-12-03T01:00:00+09:00"
+    "published": "2026-12-04T04:59:55+09:00"
    },
    {
-    "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
-    "link": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-    "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article US security ha",
+    "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+    "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+    "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the Bri",
     "source": "The Decoder",
     "lang": "en",
-    "published": "2026-12-03T00:01:49+09:00"
+    "published": "2026-12-04T04:53:21+09:00"
    },
    {
-    "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-    "link": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
-    "summary": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start",
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-04T04:52:11+09:00"
+   },
+   {
+    "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+    "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+    "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both",
     "source": "The Decoder",
     "lang": "en",
-    "published": "2026-12-02T23:43:22+09:00"
+    "published": "2026-12-04T04:21:05+09:00"
    },
    {
-    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-    "source": "TechCrunch AI",
-    "lang": "en",
-    "published": "2026-12-02T23:35:00+09:00"
-   },
-   {
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-    "source": "TechCrunch AI",
-    "lang": "en",
-    "published": "2026-12-02T23:00:00+09:00"
-   },
-   {
-    "title": "서강대MOT-LG CNS, AI 시대 미래 인재 양성 협력",
-    "link": "https://www.etnews.com/20261202000532",
-    "summary": "서강대와 LG CNS가 인공지능(AI) 시대 산업 현장에서 요구하는 기술과 인재상을 공유하며 미래 인재 양성을 위한 산학협력을 강화한다. 서강대 기술경영전문대학원(MOT)은 LG CNS와 공동으로 'LG CNS 데이'를 개최했다고 2일 밝혔다. 이번 행사는 지난 9월 서강대와 LG CNS가 AI·기술경영 분야 교육 및 공동연구를 위해 체결한 업무협약(MOU)의 후속 조치로, 학생들의 AI 역량 강화와 기업의 미래 인재 확보를 위해 마련됐다. 행",
+    "title": "[KB유니콘클럽, 기술을 사업으로⑩·끝]직원 없어도 영업팀은 있게…두들의 AI 조력",
+    "link": "https://www.etnews.com/20261128000043",
+    "summary": "웹사이트 제작자가 작업에 몰두하는 사이 새 고객의 문의가 들어온다. 답이 늦으면 고객이 다른 곳을 찾을 수 있고, 상담에 시간을 쏟아도 예산이나 일정이 맞지 않아 계약으로 이어지지 않을 수 있다. 인공지능(AI)이 먼저 문의에 답하고 필요한 조건을 확인해 준다면 사업자는 상담 우선순위를 정하고 본업에 집중할 수 있다. AI 영업 서비스 기업 두들(대표 이준영)은 이처럼 직원 없이 일하는 1인 사업자와 브랜드의 고객 응대·견적 업무를 돕는다. 지",
     "source": "전자신문 SW·AI",
     "lang": "ko",
-    "published": "2026-12-02T22:42:08+09:00"
+    "published": "2026-12-04T04:00:00+09:00"
    },
    {
-    "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-    "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang ",
-    "source": "MIT Technology Review",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "summary": "Mid-conversation instruction and tool changes preview",
+    "source": "Google AI 블로그",
     "lang": "en",
-    "published": "2026-12-02T22:10:00+09:00"
+    "published": "2026-12-04T03:00:00+09:00"
    },
    {
-    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
     "source": "TechCrunch AI",
     "lang": "en",
-    "published": "2026-12-02T22:01:50+09:00"
+    "published": "2026-12-04T02:36:34+09:00"
    },
    {
-    "title": "Motional goes driverless in Las Vegas",
-    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
     "source": "TechCrunch AI",
     "lang": "en",
-    "published": "2026-12-02T22:00:00+09:00"
+    "published": "2026-12-04T01:40:08+09:00"
    },
    {
-    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
     "source": "TechCrunch AI",
     "lang": "en",
-    "published": "2026-12-02T22:00:00+09:00"
+    "published": "2026-12-04T01:27:49+09:00"
    },
    {
-    "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
-    "link": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
-    "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of ",
+    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+    "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-04T00:48:02+09:00"
+   },
+   {
+    "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+    "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+    "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew P",
     "source": "The Decoder",
     "lang": "en",
-    "published": "2026-12-02T21:59:04+09:00"
+    "published": "2026-12-03T23:21:39+09:00"
    },
    {
-    "title": "구루이엔티, 美 아이노스 AI와 피지컬 AI 공동 개발…산업안전부터 산림복원까지 글로벌 사업 확대",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43001",
-    "summary": "산업현장에서 수집한 영상과 센서 데이터를 인공지능(AI)이 종합적으로 분석해 위험 상황을 판단하고 대응을 지원하는 피지컬 AI(Physical AI) 솔루션 개발에 국내 산림환경 기술기업과 미국 AI 기업이 손을 잡았다.강원특별자치도 원주 소재 산림환경 기술기업 구루이엔티(대표 심재용)는 미국 AI 기업 아이노스 AI(AiNOS AI)와 산업현장 피지컬 AI 솔루션 공동 개발 및 산림복원 분야 해외 사업화를 위한 업무협약(MOU)을 체결했다고 2일 밝혔다.양사는 구루이엔티의 현장 관제 장비 ‘지유닛(G-UNIT)’과 기아 PV5 기",
+    "title": "Leading AI models are becoming increasingly difficult to monitor",
+    "link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+    "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of ",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-03T23:15:24+09:00"
+   },
+   {
+    "title": "\"대출 거절 이유부터 신용 개선 방법까지\"…어니스트AI, 금융 특화 ‘설명 가능한 AI’ 기술 확보",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43034",
+    "summary": "어니스트에이아이(대표 서상훈, 이하 어니스트AI)가 대출 심사 결과의 판단 근거뿐 아니라 고객이 신용도를 개선하기 위해 어떤 금융활동을 어떤 순서로 실행해야 하는지 안내하는 금융 특화 인공지능(AI) 기술을 확보했다.어니스트AI는 AI 신용평가 점수의 산출 근거를 표준 사유코드로 제공하는 기술 체계를 확정하고 금융기관 적용을 준비하고 있다고 3일 밝혔다.올해 1월 22일 시행된 AI기본법이 대출 심사 등 개인의 권리·의무에 중대한 영향을 미치는 AI를 고영향 AI로 규정하고 설명 의무를 부과하면서 금융권의 설명 가능한 AI(Expl",
     "source": "인공지능신문",
     "lang": "ko",
-    "published": "2026-12-02T21:50:51+09:00"
+    "published": "2026-12-03T23:09:21+09:00"
    },
    {
-    "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
-    "link": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
-    "summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU.",
+    "title": "Mistral AI applies language model architecture to vehicle crash physics",
+    "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+    "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be re",
     "source": "The Decoder",
     "lang": "en",
-    "published": "2026-12-02T21:43:38+09:00"
+    "published": "2026-12-03T23:00:08+09:00"
    },
    {
-    "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-    "link": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-    "summary": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-12-02T21:42:42+09:00"
-   },
-   {
-    "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-    "link": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-    "summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-12-02T21:41:00+09:00"
-   },
-   {
-    "title": "하나금융, 차기 하나은행장에 강성묵 부회장 추천…하나카드엔 오정택 부사장 발탁",
-    "link": "https://www.etnews.com/20261202000529",
-    "summary": "하나금융지주가 차기 하나은행장에 강성묵 하나금융지주 부회장 겸 하나증권 대표를, 차기 하나카드 사장에 오정택 하나금융지주 부사장 겸 하나은행 부행장을 각각 추천했다. 하나자산신탁과 하나손해보험 등 7개 관계회사 대표는 전원 연임이 결정됐다. 인공지능(AI) 확산과 대내외 불확실성 속에서 핵심 계열사는 검증된 리더십으로 재편하고, 나머지 비은행 계열사는 기존 체제를 유지하며 '안정 속 도약'에 방점을 찍은 인사로 풀이된다. 하나금융지주 그룹임원후",
-    "source": "전자신문 SW·AI",
-    "lang": "ko",
-    "published": "2026-12-02T20:51:06+09:00"
-   },
-   {
-    "title": "국민대 글로벌창업벤처대학원, 베트남 하노이수도대와 글로벌 AI 창업 인재 양성 협력 논의",
-    "link": "https://www.etnews.com/20261202000523",
-    "summary": "국민대학교 글로벌창업벤처대학원은 지난달 30일 국민대 경영관에서 베트남 하노이수도대학교 총장단을 맞이하고, 베트남 유학생 유치 및 양 대학 간 교육·연구 협력 방안을 논의했다고 2일 밝혔다. 간담회에는 하노이수도대학교 도 홍 끄엉 총장을 비롯한 방문단 5명과 국민대 글로벌창업벤처대학원 김종성 부원장, 김종택 주임교수 등 5명이 참석했다. 양측은 국민대 글로벌창업벤처대학원이 2027학년도 2학기 개설을 준비하고 있는 글로벌창업경영MBA 전공 내",
-    "source": "전자신문 SW·AI",
-    "lang": "ko",
-    "published": "2026-12-02T19:09:16+09:00"
-   },
-   {
-    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-    "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-    "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki",
+    "title": "Rethinking governance for AI at scale",
+    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
     "source": "MIT Technology Review",
     "lang": "en",
-    "published": "2026-12-02T19:00:00+09:00"
+    "published": "2026-12-03T23:00:00+09:00"
    },
    {
-    "title": "SKT, CIC 체제 1년 만에 폐지…KT도 직급·조직 손본다",
-    "link": "https://www.etnews.com/20261202000520",
-    "summary": "SK텔레콤이 통신(MNO)·인공지능(AI) 양대 사내회사(CIC) 체제를 1년 만에 사업부 체제로 개편하는 방안을 검토한다. KT도 대대적 직급·조직 체계 손질에 나섰다. 앞서 부문장을 전원 교체한 LG유플러스를 포함해 통신 3사의 조직개편 폭이 예상보다 클 전망이다. 2일 업계에 따르면 SK텔레콤은 오는 3일 진행하는 조직개편에서 MNO CIC와 AI CIC를 여러개 사업부 체제로 분리하는 것이 유력하다. 지난해 양대 CIC 체제로 재편한 데",
+    "title": "Building for two complementary modes of AI work",
+    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-03T23:00:00+09:00"
+   },
+   {
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+    "source": "Google AI 블로그",
+    "lang": "en",
+    "published": "2026-12-03T23:00:00+09:00"
+   },
+   {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "source": "OpenAI 뉴스",
+    "lang": "en",
+    "published": "2026-12-03T23:00:00+09:00"
+   },
+   {
+    "title": "과기정통부, 내년 세계 최고 수준 AI 확보에 9.4조 투입",
+    "link": "https://www.etnews.com/20261203000513",
+    "summary": "내년도 29조7000억원의 예산을 확정 지은 과학기술정보통신부가 3일 주요 편성 내역을 공개했다. 과기정통부는 인공지능(AI) 전환과 미래 첨단기술 확보, 연구 생태계 혁신 등을 중점 사항으로 두고, 역대 최대 규모의 예산을 편성했다. 과기정통부는 내년 세계 최고 수준 AI 풀스택 역량 확보에 9조4000억원을 투입한다. 그래픽처리장치(GPU)·데이터·인재를 집중 지원해 세계 빅테크 기업에 버금가는 프론티어 AI 개발에는 4조6000억원을 편성",
     "source": "전자신문 SW·AI",
     "lang": "ko",
-    "published": "2026-12-02T18:58:28+09:00"
+    "published": "2026-12-03T22:25:42+09:00"
    },
    {
-    "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218025",
-    "summary": "구글 딥마인드가 약물이나 유전자 변화에 따른 인간 세포의 반응을 예측하는 AI 모델을 공개했다. 100만회 이상의 가상 실험을 통해 기존 면역치료에 반응하지 않던 암세포를 치료에 민감하게 만드는 약물 후보를 찾아냈으며, 실제 세포 실험에서도 효과를 확인했다.구글 딥마인드는 1일(현지시간) 생물학 특화 오픈 모델 '셀젬마(CellGemma)'를 공개했다.셀젬마는 '젬마 4 E4B' 아키텍처를 기반으로 개발한 파운데이션 모델이다. 5억6400만개 이상의 세포 상태 데이터를 학습해 약물 투여나 유전자 조작에 따른 세포의 변화를 예측한다.",
-    "source": "AI타임스",
+    "title": "구글, 응답속도 0.5초 미만 음성 AI '제미나이4 라이브' 공개",
+    "link": "https://www.etnews.com/20261203000512",
+    "summary": "구글이 첫 음성 응답 속도를 이전 모델보다 3배 이상 높인 음성 특화 인공지능(AI) 모델 '제미나이4 라이브'를 개발했다. 응답 속도와 추론 성능을 동시에 개선하고 사용자 요청 없이도 주변 상황을 파악해 먼저 말을 건네는 기능을 구현했다. 사람과 AI 간 실시간 상호작용을 강화하며 음성 AI 시장 주도권 확보에 나섰다. 구글은 2일(현지시간) 공식 블로그를 통해 차세대 음성 AI 모델 '제미나이4 라이브'와 실시간 음성 통역 모델 '제미나이4",
+    "source": "전자신문 SW·AI",
     "lang": "ko",
-    "published": "2026-12-02T18:15:55+09:00"
+    "published": "2026-12-03T22:23:29+09:00"
    }
   ],
   "it": [
    {
-    "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-    "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-    "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitig",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-04T05:22:46+09:00"
+   },
+   {
+    "title": "6 key takeaways from Jensen Huang's Senate Banking Committee testimony",
+    "link": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/",
+    "summary": "\"I made statements that were truthful.\"",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-04T05:22:20+09:00"
+   },
+   {
+    "title": "Sony is selling preorders for refurbished PS5s — this is where we’re at",
+    "link": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+    "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must […]",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-04T05:13:23+09:00"
+   },
+   {
+    "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+    "summary": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
     "source": "BBC Technology",
     "lang": "en",
-    "published": "2026-12-03T01:12:07+09:00"
+    "published": "2026-12-04T05:11:57+09:00"
    },
    {
-    "title": "The tech that defined 2026, according to Verge Staff",
-    "link": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
-    "summary": "The end of year has arrived, and when we look back at 2026, there's plenty to remember. As The Verge's Hayden Field says in our video, this was the year of \"actually doing something real.\" Between RAMageddon, agentic coding, self-driving cars, and possible AI chip espionage, the biggest news of the ",
+    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+    "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+    "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo",
     "source": "The Verge",
     "lang": "en",
-    "published": "2026-12-03T01:03:10+09:00"
+    "published": "2026-12-04T04:49:36+09:00"
    },
    {
-    "title": "The latest iPads deals have erased their price increases",
-    "link": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
-    "summary": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new eight-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’ve seen them in months, following Apple’s late June price increase",
+    "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+    "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+    "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+    "source": "Ars Technica",
+    "lang": "en",
+    "published": "2026-12-04T04:28:02+09:00"
+   },
+   {
+    "title": "China seeks to regulate relationships between humans and robots",
+    "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+    "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-04T03:53:03+09:00"
+   },
+   {
+    "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+    "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+    "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, […]",
     "source": "The Verge",
     "lang": "en",
-    "published": "2026-12-03T00:55:28+09:00"
+    "published": "2026-12-04T03:42:42+09:00"
    },
    {
-    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI conten",
+    "title": "Meta won't rule out a phone-like device for Muse AI",
+    "link": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+    "summary": "The company increasingly sees Muse as the center of a constellation of devices.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-04T03:40:11+09:00"
+   },
+   {
+    "title": "YouTube TV's base plan now costs $90 per month after the latest price hike",
+    "link": "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/",
+    "summary": "The price of the standard plan last went up in December 2024.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-04T02:53:29+09:00"
+   },
+   {
+    "title": "My AI shopping agent failed me on Black Friday",
+    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autono",
     "source": "The Verge",
     "lang": "en",
-    "published": "2026-12-03T00:55:09+09:00"
+    "published": "2026-12-04T02:50:09+09:00"
    },
    {
-    "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
-    "link": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
-    "summary": "Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choruses, drops, and more",
+    "title": "What is the threat to online security and how worried should we be?",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-04T02:33:59+09:00"
+   },
+   {
+    "title": "LinkedIn still has a ton of AI posts",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, c",
     "source": "The Verge",
     "lang": "en",
-    "published": "2026-12-03T00:40:16+09:00"
+    "published": "2026-12-04T02:30:05+09:00"
    },
    {
-    "title": "Epic Games brings Fortnite to Linux, but not SteamOS",
-    "link": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
-    "summary": "After releasing a preview of its new Epic Games Launcher in October, the company announced today that the Windows version of Fortnite can now be installed and played on Linux using Valve's Proton compatibility later. Epic says that any Linux distro meeting the requirements it previously laid out wil",
-    "source": "The Verge",
+    "title": "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way",
+    "link": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
+    "summary": "The trove of data includes more than 400TB of new information about our galaxy and its surroundings.",
+    "source": "Engadget",
     "lang": "en",
-    "published": "2026-12-03T00:38:48+09:00"
+    "published": "2026-12-04T01:49:16+09:00"
    },
    {
-    "title": "비트코인 6만달러선 지킬까…바닥 지표 살펴보니",
-    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719961",
-    "summary": "[디지털투데이 이윤서 기자] 비트코인이 2024년 이후 지지선으로 작동해 온 5만4000~5만9000달러 구간을 재시험하고 있다는 분석이 나왔다. 2일(현지시간) 블록체인 매체 코인포스트에 따르면, 온체인 분석업체 글래스노드는 현재 비트코인 가격대가 유지되는 한 강세 쪽에 무게를 둘 수 있다고 진단했다.비트코인은 2021년 말 이 가격대를 밑돈 뒤 2024년 2월에야 종가 기준으로 회복했다. 이후 이 구간은 가격이 밀릴 때 지지선 역할을 했다.최근 비트코인의 주간 종가는 6만8000달러 부근에 형성된 200주 이동평균선을 크게 밑돌",
+    "title": "비트코인 언제 오르나…도지코인 공동창업자가 떠올린 2015년",
+    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720356",
+    "summary": "[디지털투데이 이윤서 기자] 비트코인이 6만1000달러선 안착에 실패한 가운데, 빌리 마커스 도지코인 공동 창업자가 현재 암호화폐 흐름을 2015~2018년과 닮은 침체 국면으로 평가했다. 2일(이하 현지시간) 블록체인 매체 유투데이에 따르면 마커스는 엑스(구 트위터)에서 암호화폐가 아예 존재하지 않는 것처럼 느껴진다는 반응에 답하며 2015~2018년 하락장을 언급했다.비트코인은 지난 1일 한때 6만1129달러까지 올랐으나 같은 날 5만7800달러선까지 밀렸다. 이후 다시 5만9000달러를 웃돌았다. 시장 논평 계정 오티즘 캐피털",
     "source": "디지털투데이",
     "lang": "ko",
-    "published": "2026-12-03T00:05:00+09:00"
+    "published": "2026-12-04T00:15:00+09:00"
    },
    {
-    "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
-    "link": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
-    "summary": "Pro and Plus users can also start using the company's redesigned mobile app.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-12-02T23:30:00+09:00"
-   },
-   {
-    "title": "OpenAI just dropped the cost of Dots by $80 a month",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-    "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots ",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-12-02T23:21:16+09:00"
-   },
-   {
-    "title": "Facebook adds Messenger support to CarPlay",
-    "link": "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/",
-    "summary": "Meta just boosted your CarPlay communications options with the addition of Facebook Messenger.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-12-02T23:13:02+09:00"
-   },
-   {
-    "title": "뉴소프트, RSNA 2026에서 풀 매트릭스 광자 계수 CT 포트폴리오와 AI 혁신 기술 공개",
-    "link": "https://zdnet.co.kr/view/?no=20261202231003",
-    "summary": "[지디넷코리아]시카고 2026년 12월 2일 /PRNewswire/ -- 디지털 지능 기술과 의료 영상을 결합해 의료 발전을 이끄는 글로벌 선도 기업 뉴소프트 메디컬 시스템즈(Neusoft Medical Systems)가 시카고에서 열린 RSNA 2026에서 '혁신하라. 연결하라. 관리하라.(Innovate. Connect. Care.)'라는 주제 아래 신제품 5종을 포함한 풀 매트릭스 광자 계수 CT(PCCT) 포트폴리오를 선보이고 있다. Neusoft Medical Systems showcases its full-matrix p",
-    "source": "ZDNet Korea",
-    "lang": "ko",
-    "published": "2026-12-02T23:10:03+09:00"
-   },
-   {
-    "title": "The Kindle Scribe is getting gesture navigation and a task switcher",
-    "link": "https://www.engadget.com/2332993/the-kindle-scribe-is-getting-gesture-navigation-and-task-switcher/",
-    "summary": "Amazon says the E Ink tablet will also support voice-dictated notes in 2027",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-12-02T23:00:00+09:00"
-   },
-   {
-    "title": "10년 전 실종된 美여성 4명, 한 집에서 모두 유골로…집주인 사망 후 드러난 비밀",
-    "link": "https://www.etnews.com/20261202000436",
-    "summary": "미국 미시간주의 한 주택에서 약 10년 전 실종된 여성 4명의 유골이 발견돼 지역사회가 충격에 빠졌다. 경찰은 여성 4명 모두 타살된 것으로 판단했으며 해당 주택의 전 소유주는 이미 2년 전 사망한 것으로 파악됐다. 1일(현지시각) 미국 뉴욕포스트와 폭스뉴스 등에 따르면 미시간주 경찰은 제네시카운티 포리스트타운십의 한 주택에서 발견된 여성 4명의 유골에 대한 신원 확인을 마쳤다고 밝혔다. 사건은 지난 3월 해당 주택의 새 소유주로부터 의뢰받아",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-12-02T22:30:00+09:00"
-   },
-   {
-    "title": "2026 Subaru Trailseeker Review: Everything's better as a wagon",
-    "link": "https://www.engadget.com/2333331/2026-subaru-trailseeker-ev-review/",
-    "summary": "Subaru's EV platform gets the long-roof treatment and is better for it.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-12-02T22:30:00+09:00"
-   },
-   {
-    "title": "Universal Credit back online six days after cyber attack hit DWP",
-    "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-    "summary": "Millions of people lost access to online services following the cyber attack.",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
     "source": "BBC Technology",
     "lang": "en",
-    "published": "2026-12-02T22:10:16+09:00"
+    "published": "2026-12-03T23:55:41+09:00"
    },
    {
-    "title": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes",
-    "link": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
-    "summary": "Spotify Wrapped has arrived on schedule to help you reflect on the music you listened to in 2026.",
+    "title": "Snap Specs review: Standalone AR glasses are neat, all the bugs are not",
+    "link": "https://www.engadget.com/2334218/snap-specs-review/",
+    "summary": "Hand tracking fails are incredibly frustrating on a product that costs over $2,000.",
     "source": "Engadget",
     "lang": "en",
-    "published": "2026-12-02T22:00:00+09:00"
+    "published": "2026-12-03T23:00:00+09:00"
    },
    {
-    "title": "Fujifilm's X-T6 camera finally arrives with faster autofocus and 8K video",
-    "link": "https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/",
-    "summary": "Fuijfilm has finally launched the X-T6 mirrorless camera four years after the debut of its popular X-T5.",
+    "title": "Motorola Signature 27 review: Technical superiority",
+    "link": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority/",
+    "summary": "Motorola's latest phone is crammed full of next-gen hardware its rivals won't get until next year.",
     "source": "Engadget",
     "lang": "en",
-    "published": "2026-12-02T21:35:43+09:00"
+    "published": "2026-12-03T23:00:00+09:00"
    },
    {
-    "title": "여야, 825조원 내년 예산안 합의…미래대응기금 자체 변경 한도 20%로",
-    "link": "https://www.etnews.com/20261202000328",
-    "summary": "여야가 예산안 법정 처리 시한인 2일 정부안보다 4조1000억원 늘어난 825조원 규모의 내년도 예산안에 합의했다. 최대 쟁점이던 미래대응기금은 신설하되 정부가 기금 운용계획을 자체적으로 변경할 수 있는 한도는 30%에서 20%로 낮추기로 했다. 예산 증액분은 추가 국채 발행 없이 기금 재원으로 충당한다. 한병도 더불어민주당 원내대표와 정점식 국민의힘 원내대표는 이날 국회에서 회동한 뒤 이 같은 내용의 합의안을 발표했다. 이에 따라 국회는 2년",
+    "title": "“강아지 엉덩이 닦은 걸레로 조리대까지 쓱쓱”…휴대전환 카메라에 딱 걸린 만두가게",
+    "link": "https://www.etnews.com/20261203000439",
+    "summary": "중국 상하이의 만두 가게 직원이 강아지의 엉덩이를 닦는 데 사용한 걸레로 조리 공간까지 청소하는 장면이 포착돼 파문이 일고 있다. 해당 점포는 운영을 멈췄으며, 프랜차이즈 본사는 가맹 계약을 해지하고 브랜드 명칭을 더 이상 사용하지 못하도록 조치했다. 3일(현지시간) 지무신문에 따르면 논란이 발생한 곳은 상하이 홍커우구 신스베이루에 자리한 만두 전문점 '첸리샹'(千里香)이다. 중국식 완탕인 훈둔을 판매하는 이 매장은 지난 1일 온라인을 통해 비",
     "source": "전자신문 IT",
     "lang": "ko",
-    "published": "2026-12-02T20:00:00+09:00"
+    "published": "2026-12-03T22:30:00+09:00"
    },
    {
-    "title": "“우리 얘기 같아, 한국과 상관 없는데도 자부심 느껴”…세계 시청자 울린 '100일의 거짓말'",
-    "link": "https://www.etnews.com/20261202000516",
-    "summary": "해외 시청자들이 한국의 아픈 근현대사에 자국의 역사를 투영하며 열광하고 있다. tvN 드라마 '100일의 거짓말'이 지난달 29일 막을 내렸지만, 글로벌 소셜미디어(SNS)에서는 한국의 독립 투쟁 역사를 재조명하는 해외 팬들의 목소리가 오히려 확산하는 추세다. 2일 SNS 데이터 및 해외 커뮤니티 반응에 따르면, 글로벌 시청자들은 이 작품을 단순한 킬링타임용 콘텐츠가 아닌 자국의 역사를 비추는 거울로 소비하고 있다. 극 중 주인공 이가경(김유정",
-    "source": "전자신문 IT",
+    "title": "[인사] 방송미디어통신위원회",
+    "link": "https://zdnet.co.kr/view/?no=20261203220945",
+    "summary": "[지디넷코리아]◇일반직고위공무원 승진▲방송통신이용자정책국 시장조사심의관 정영길- 2026년 12월4일자.",
+    "source": "ZDNet Korea",
     "lang": "ko",
-    "published": "2026-12-02T18:22:21+09:00"
-   },
-   {
-    "title": "“크고, 강하고, 좋은 회사”…삼성전자 '2만원'에 샀다 판 버핏, 얼마나 벌었을까",
-    "link": "https://www.etnews.com/20261202000515",
-    "summary": "1일(현지시간) 향년 96세로 별세한 워런 버핏 버크셔해서웨이 명예회장이 생전 삼성전자 주식을 주당 2만원(액면분할 환산 기준) 선에 매입해 막대한 수익을 올리는 등 한국 증시에서 남긴 가치투자 행적이 다시 주목받고 있다. '오마하의 현인'으로 불린 버핏은 2000년대 초반 글로벌 자본이 외면하던 한국 시장에서 극단적으로 저평가된 우량주를 선제적으로 발굴해 막대한 시세차익과 환차익을 거뒀다. 버핏의 한국 투자는 버크셔해서웨이를 통한 대형주 매수",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-12-02T18:22:12+09:00"
+    "published": "2026-12-03T22:09:45+09:00"
    }
   ],
   "nurse": [
    {
-    "title": "The Florida Nurse Honor Guard Collaborative",
-    "link": "https://www.myamericannurse.com/the-florida-nurse-honor-guard-collaborative/",
-    "summary": "Above, members of the Southwest Florida Nurse Honor Guard gather for their first Final Tribute, honoring Nurse Audrey Child-Tomie, BSN, RNC-OB. The SWFNHG was established in her honor, making this service especially meaningful to the chapter. Nurses Honoring Nurses There is something very special ab",
-    "source": "American Nurse Journal",
-    "lang": "en",
-    "published": "2026-12-03T01:33:35+09:00"
-   },
-   {
-    "title": "Respectful Maternity Care Is Mental Health Care",
-    "link": "https://www.myamericannurse.com/respectful-maternity-care-is-mental-health-care/",
-    "summary": "After more than two decades in nursing, I have learned that childbirth is not only a physical event—it is a defining emotional and psychological experience. While we often focus on clinical outcomes, the way a patient is treated during labor and delivery can shape her mental health for years to come",
-    "source": "American Nurse Journal",
-    "lang": "en",
-    "published": "2026-12-03T01:28:27+09:00"
-   },
-   {
-    "title": "Medication Safety in Group Homes: New Jersey Nurses Must Raise Their Voices",
-    "link": "https://www.myamericannurse.com/medication-safety-in-group-homes-new-jersey-nurses-must-raise-their-voices/",
-    "summary": "Medication safety should not depend on where a person lives. Yet individuals with intellectual and developmental disabilities (IDD) who reside in New Jersey group homes may receive medications without the level of nursing oversight expected for such a vulnerable population. The New Jersey Office of ",
-    "source": "American Nurse Journal",
-    "lang": "en",
-    "published": "2026-12-03T01:01:12+09:00"
-   },
-   {
-    "title": "MPs call for workforce plan timeline to tackle nursing ‘crisis’",
-    "link": "https://www.nursingtimes.net/policies-and-guidance/mps-call-for-workforce-plan-timeline-to-tackle-nursing-crisis-02-12-2026/",
-    "summary": "MPs have urged the government to set a release date for the long-awaited 10-year NHS workforce plan to address a “crisis” facing UK nurses. The post MPs call for workforce plan timeline to tackle nursing ‘crisis’ appeared first on Nursing Times .",
+    "title": "Vaccination plea as hospitals hit by early flu wave",
+    "link": "https://www.nursingtimes.net/public-health/vaccination-plea-as-hospitals-hit-by-early-flu-wave-03-12-2026/",
+    "summary": "Hospitals across England are facing winter pressures early thanks to a record-breaking wave of influenza sweeping across the country. The post Vaccination plea as hospitals hit by early flu wave appeared first on Nursing Times .",
     "source": "Nursing Times",
     "lang": "en",
-    "published": "2026-12-03T00:56:59+09:00"
+    "published": "2026-12-04T02:43:03+09:00"
    },
    {
-    "title": "More Than Alphabet Soup: Making Nursing Credentials Matter",
-    "link": "https://www.myamericannurse.com/more-than-alphabet-soup-making-nursing-credentials-matter/",
-    "summary": "Nurses invest significant time and effort in earning academic degrees, maintaining licensure, obtaining specialty certifications, and achieving professional recognition. These credentials reflect expertise, scope of practice, and professional accomplishments to patients, colleagues, employers, and t",
+    "title": "Northern Ireland nurses begin action short of strike",
+    "link": "https://www.nursingtimes.net/workforce/northern-ireland-nurses-begin-action-short-of-strike-03-12-2026/",
+    "summary": "Nursing staff in Northern Ireland have commenced industrial action short of strike, whereby they are withdrawing their “goodwill” and working strictly to their contracts. The post Northern Ireland nurses begin action short of strike appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-04T02:33:40+09:00"
+   },
+   {
+    "title": "The Power of Saying Yes",
+    "link": "https://www.myamericannurse.com/the-power-of-saying-yes/",
+    "summary": "President’s Message The American Nurses Association (ANA) is the national voice for nurses, and ANA-Michigan is proud to serve as its state affiliate. We represent all Michigan nurses. With that privilege comes both an opportunity and a responsibility: to elevate the needs of our patients, our commu",
     "source": "American Nurse Journal",
     "lang": "en",
-    "published": "2026-12-03T00:53:34+09:00"
+    "published": "2026-12-04T00:59:26+09:00"
+   },
+   {
+    "title": "The Power of Becoming: Every Nurse Has the Potential to Be a Change Agent",
+    "link": "https://www.myamericannurse.com/the-power-of-becoming-every-nurse-has-the-potential-to-be-a-change-agent/",
+    "summary": "Who can a nurse become? It’s a simple question, but one with extraordinary possibilities. Throughout my career, I’ve come to believe that one of the most remarkable things about nursing is that it is a profession without limits. Nurses are caregivers, educators, advocates, innovators, mentors, execu",
+    "source": "American Nurse Journal",
+    "lang": "en",
+    "published": "2026-12-04T00:53:50+09:00"
+   },
+   {
+    "title": "Why Nursing Advocacy Matters",
+    "link": "https://www.myamericannurse.com/why-nursing-advocacy-matters/",
+    "summary": "As nurses, we are caregivers, educators, and patient advocates. While those roles are central to our profession, they represent only part of our influence. Nurses are uniquely positioned to shape health policy and drive meaningful change in our healthcare system: we are solution-oriented professiona",
+    "source": "American Nurse Journal",
+    "lang": "en",
+    "published": "2026-12-04T00:46:35+09:00"
+   },
+   {
+    "title": "Staffing pressures remain high despite falling nurse vacancy rates",
+    "link": "https://www.nursingtimes.net/workforce/staffing-pressures-remain-high-despite-falling-nurse-vacancy-rates-03-12-2026/",
+    "summary": "Nursing and midwifery vacancy rates have dropped across the NHS in England for the fourth year in a row, although leaders warn that frontline pressures remain high. The post Staffing pressures remain high despite falling nurse vacancy rates appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-04T00:38:31+09:00"
+   },
+   {
+    "title": "ANA-Michigan Legislative Platform 2026-2028",
+    "link": "https://www.myamericannurse.com/ana-michigan-legislative-platform-2026-2028/",
+    "summary": "Purpose The American Nurses Association-Michigan (ANA-Michigan) advocates for public policies that improve the health of Michigan residents, strengthen the nursing profession, and ensure nurses can practice to the fullest extent of their education, experience, and licensure. This Legislative Platfor",
+    "source": "American Nurse Journal",
+    "lang": "en",
+    "published": "2026-12-04T00:37:08+09:00"
+   },
+   {
+    "title": "Nursing Times Awards 2026: Ingrid Fuchs Cancer Nursing Award winner and shortlist",
+    "link": "https://www.nursingtimes.net/cancer/nursing-times-awards-2026-ingrid-fuchs-cancer-nursing-award-winner-and-shortlist-03-12-2026/",
+    "summary": "Find out more about the winner and shortlisted entries in the Ingrid Fuchs Cancer Nursing Award category at the 2026 Nursing Times Awards. The post Nursing Times Awards 2026: Ingrid Fuchs Cancer Nursing Award winner and shortlist appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-04T00:34:23+09:00"
+   },
+   {
+    "title": "What Nurses Can and Can't Do When ICE Shows Up at the Hospital",
+    "link": "https://nurse.org/news/nurses-ice-hospital-immigration-attorney-podcast/",
+    "summary": "When ICE agents brought a detained patient into the emergency department on HBO Max's The Pitt this spring, the episode ended with nurse Jesse Van Horn, played by real-life ER…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-04T00:00:14+09:00"
+   },
+   {
+    "title": "Beyond the Bedside: Why Nurses Belong on a Board",
+    "link": "https://www.myamericannurse.com/beyond-the-bedside-why-nurses-belong-on-a-board/",
+    "summary": "Your Voice. Your Leadership. Your Profession. Nurses have always been leaders. Whether advocating for patients, improving healthcare quality, influencing policy, or strengthening professional practice, we demonstrate leadership every day. Yet one of the most important places where nurses can shape t",
+    "source": "American Nurse Journal",
+    "lang": "en",
+    "published": "2026-12-03T23:57:36+09:00"
+   },
+   {
+    "title": "Nursing School Quality: The Measures That Matter, According to NCSBN",
+    "link": "https://nurse.org/articles/nursing-school-quality-indicators/",
+    "summary": "Whether nursing school is in your rear-view mirror or you just graduated, the quality of the nursing education you and your colleagues received matters long after the diploma is framed.…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-03T23:50:48+09:00"
+   },
+   {
+    "title": "The Courage to Explore Something New",
+    "link": "https://www.myamericannurse.com/the-courage-to-explore-something-new/",
+    "summary": "The Wizard of Oz reminds me that each main character often feels as many nurses do; novice and experienced nurses’ encountering challenges in today’s turbulent health care environment. What I know for sure is that it takes courage, knowledge, and heart to make decisions at work. Nurses embracing cha",
+    "source": "American Nurse Journal",
+    "lang": "en",
+    "published": "2026-12-03T23:38:06+09:00"
+   },
+   {
+    "title": "Call for community nurse funding amid Scotland reforms scrutiny",
+    "link": "https://www.nursingtimes.net/community-nursing/call-for-community-nurse-funding-amid-scotland-reforms-scrutiny-03-12-2026/",
+    "summary": "A nursing union has called for investment in community nurses alongside NHS Scotland’s reorganisation, after a spending watchdog found the reform plans lacked detail on staffing and resourcing. The post Call for community nurse funding amid Scotland reforms scrutiny appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-03T22:44:50+09:00"
+   },
+   {
+    "title": "한양대학교병원, 제16회 뇌신경계질환 연구회 심포지엄 개최",
+    "link": "https://www.fornurse.co.kr/news/articleView.html?idxno=21705",
+    "summary": "한양대학교병원(원장 이형중)은 오는 12월 11일 본관 3층 이음홀에서 ‘2026년 제16회 뇌신경계질환 연구회 심포지엄’을 개최한다.2008년 발족한 뇌신경계질환 연구회(회장 김현영 한양대병원 신경과 교수)는 한양대학교병원 신경과학교실과 함께 2009년부터 매년 심포지엄을 개최하며, 뇌신경계질환의 연구 및 진료 발전을 위한 학술 교류와 연구 지원을 이어오고 있다.이번 심포지엄은 이러한 학술 활동의 일환으로, 신경계 질환의 최신 진단 및 치료 동향을 공유하고 다양한 진료 분야의 임상 경험과 연구 성과를 나누기 위해 마련됐다. 특히",
+    "source": "간호사타임즈",
+    "lang": "ko",
+    "published": "2026-12-03T18:06:18+09:00"
+   },
+   {
+    "title": "간질환약 ‘실리마린’ 만성간염·간경변 건보 퇴출 위기",
+    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=48047",
+    "summary": "대표적인 간질환 치료 성분인 ‘실리마린’이 만성 간염과 간경변 치료에 대한 건강보험 급여 퇴출 위기에 놓였다. 반면 중증 크론병 치료제 ‘스카이리치’와 재발성 요로감염 예방약 ‘유로렉스’는 건강보험 신규 등재를 위한 첫 관문을 통과했다.건강보험심사평가원은 12월 3일 ‘2026년 제12차 약제급여평가위원회(약평위)’를 개최하고, 올해 급여적정성 재평가 대상 3개 성분과 신규 결정신청 약제 4개 품목군, 위험분담계약(RSA) 약제 3개 품목군에 대한 심의 결과를 공개했다.이번 급여적정성 재평가에서는 성분별·적응증별로 평가 결과가 엇갈",
+    "source": "간호사신문",
+    "lang": "ko",
+    "published": "2026-12-03T17:53:25+09:00"
+   },
+   {
+    "title": "‘We can make a difference to the narrative surrounding organ donation’",
+    "link": "https://www.nursingtimes.net/policies-and-guidance/we-can-make-a-difference-to-the-narrative-surrounding-organ-donation-03-12-2026/",
+    "summary": "Anna Ruiz-Pardos shares her experience of witnessing organ donation and retrieval while on a critical care placement. The post ‘We can make a difference to the narrative surrounding organ donation’ appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-03T17:00:55+09:00"
+   },
+   {
+    "title": "전문간호사 따로, 전담간호사 따로?…“자격 신설보다 교육 정비부터”",
+    "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045139",
+    "summary": "교육체계가 정비되지 않은 상태에서 진료지원(PA) 업무를 수행하는 전담간호사를 국가 자격으로 인정하면 기존 전문간호사 제도가 약화될 수 있다는 우려가 간호계 내부에서 나왔다.젊은간호사회는 3일 전담간호사와 전문간호사 교육과정을 연계해 “전문간호사 제도를 중심으로 교육체계를 정비해 달라”는 의견을 보건복지부에 전달했다고 밝혔다. 대한간호협회는 전담간호사 국가 자격제도 도입을 골자로 한 ‘간호법 개정안’의조속한 국회 통과를 촉구했지만 젊은간호사회는 사회적 합의와 하위법령 마련 이후로 법 시행 시기를 늦춰야 한다는 입장이다.젊은간호사회는",
+    "source": "청년의사",
+    "lang": "ko",
+    "published": "2026-12-03T15:22:40+09:00"
+   },
+   {
+    "title": "순천향대서울병원, 급성기 정신질환 집중 치료병원 지정",
+    "link": "https://www.rapportian.com/news/articleView.html?idxno=243206",
+    "summary": "[라포르시안] 순천향대서울병원(병원장 이성진)이 보건복지부로부터 '급성기 정신질환 집중 치료병원'으로 지정돼 급성기 정신질환자에 대한 집중 치료 체계를 가동한다.병원은 정신건강 전문요원과 전담간호사를 배치하고, 보호 병동 21개 병상 가운데 8개를 집중 치료 병상으로 운영하기 시작했다고 3일 밝혔다.집중 치료 대상은 자·타해 위험이 있는 정신질환자와 치료 효과성 및 우선순위가 높은 초발 환자, 응급실을 통해 내원한 정신질환자 등이다. 순천향대서울병원은 이들 급성기 정신질환자에게 적기에 집중 치료를 제공해 신속한 치료와 환자 안전 확",
+    "source": "라포르시안",
+    "lang": "ko",
+    "published": "2026-12-03T10:29:25+09:00"
+   },
+   {
+    "title": "서울시 어린이집 영유아 방문건강관리사업 첫 성과발표회",
+    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416068",
+    "summary": "[메디칼업저버 이인복 기자]서울특별시간호사회(회장 박정선) 서울시 어린이집 영유아 방문건강관리사업단(단장 김은순)은 최근 서울시청에서 첫 성과발표회를 개최했다고 3일 밝혔다.'서울시와 함께하는 건강한 성장, 아이들의 미래를 열다'를 주제로 열린 이번 행사에는 조영창 서울시 시민건강국장, 오원옥 고려대 간호대학장, 유일영 연세대 간호학과 교수를 비롯해 유관기관 및 어린이집연합회 관계자, 방문간호사 등이 참석했다. 이번 행사는 사업 시작 16년 만에 처음 열린 성과발표회로 건강사정과 건강교육, 전문기관 연계 등 그간의 사업 성과와 사회",
+    "source": "메디컬옵저버",
+    "lang": "ko",
+    "published": "2026-12-03T09:30:56+09:00"
    },
    {
     "title": "Texas Children's Nurse Wins New Car on Giving Tuesday, but That's Not All",
@@ -374,121 +486,81 @@
     "source": "Nurse.org",
     "lang": "en",
     "published": "2026-12-03T00:07:25+09:00"
-   },
-   {
-    "title": "Portland Trail Blazers Nurse Nights: Vote for Nurses To Be Honored, Buy Discount Tickets",
-    "link": "https://nurse.org/news/portland-trailblazers-nurse-appreciation/",
-    "summary": "🏀 2027 Event DetailsAbout Portland Trail Blazers Nurse NightsDate & Time: Sat, Jan 2 and Tue, Jan 12, 2027. Both games at 7pm PT.Location: Moda Center in Portland, OregonTeams: Portland…",
-    "source": "Nurse.org",
-    "lang": "en",
-    "published": "2026-12-03T00:00:00+09:00"
-   },
-   {
-    "title": "Strengthening Lung Cancer Screening Through Navigation and Patient Outreach",
-    "link": "https://www.myamericannurse.com/strengthening-lung-cancer-screening-through-navigation-and-patient-outreach/",
-    "summary": "Lung cancer screening with low-dose computed tomography (LDCT) provides an opportunity to identify lung cancer earlier among adults at increased risk. However, screening requires more than identifying eligible patients. In a study by Fedewa et al. (2021), LDCT screening varied across states, with fe",
-    "source": "American Nurse Journal",
-    "lang": "en",
-    "published": "2026-12-02T23:49:22+09:00"
-   },
-   {
-    "title": "Leadership failures at Humber trusts left nursing staff unsupported",
-    "link": "https://www.nursingtimes.net/hospital-nursing/leadership-failures-at-humber-trusts-left-nursing-staff-unsupported-02-12-2026/",
-    "summary": "“Serious and systemic” failures in leadership at Humber Health Partnership trusts have resulted in nurses and other staff feeling unsupported, according to the health and care system regulator. The post Leadership failures at Humber trusts left nursing staff unsupported appeared first on Nursing Tim",
-    "source": "Nursing Times",
-    "lang": "en",
-    "published": "2026-12-02T23:42:32+09:00"
-   },
-   {
-    "title": "Baby Boom! 14 Nurses on the Same Cardiac Unit Have Had or Are Expecting Babies",
-    "link": "https://nurse.org/news/nurse-baby-boom-cardiac-unit/",
-    "summary": "Image source: KMOVIf you've ever worked on a nursing unit where pregnancy announcements seem to come in waves, you've probably heard someone jokingly warn their coworkers not to drink the…",
-    "source": "Nurse.org",
-    "lang": "en",
-    "published": "2026-12-02T23:37:03+09:00"
-   },
-   {
-    "title": "일산백병원 장혜연 간호사, 대한장기이식코디네이터협회 제15대 회장 선출",
-    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017956",
-    "summary": "[의학신문·일간보사=오인규 기자] 인제대학교 일산백병원 장혜연 장기이식코디네이터가 대한장기이식코디네이터협회 제15대 회장으로 선출됐다. 임기는 2027년부터 2028년까지 2년간이다.2009년부터 일산백병원 장기이식센터에서 근무해 온 장혜연 간호사는 풍부한 실무 경험과 지속적인 대내외 활동을 통해 국내 장기기증 및 이식 분야의 발전에 힘써왔다.장혜연 코디네이터는 2024년부터 보건복지부 국립장기조직혈액관리원 신·췌장 전문자문단 위원으로 활동하고 있으며, 보건복지부의 '장기등 기증 및 이식에 관한 종합계획' 수립에 참여했다. 현재는",
-    "source": "의학신문",
-    "lang": "ko",
-    "published": "2026-12-02T22:12:51+09:00"
-   },
-   {
-    "title": "심평원, 진료비 심사에 AI 어디까지 쓸지 논의…단계별 도입 검토",
-    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=47959",
-    "summary": "건강보험심사평가원(심평원)이 건강보험 진료비 심사에 인공지능(AI)을 활용할 범위와 도입 순서를 논의했다. 국민이 의료기관을 선택할 때 참고할 수 있도록 진료의 질을 평가한 결과를 더 폭넓게 공개하는 방안도 다뤘다.심평원은 12월 2일 미래혁신통합위원회와 진료심사평가위원회 합동 워크숍을 열었다고 밝혔다. 심평원 임원과 부서장, 두 위원회 위원 등 100여 명이 참석했다.지난 7월 출범한 미래혁신통합위원회와 심사·평가 업무를 맡은 진료심사평가위원회는 이날 AI 심사, 성과 중심 적정성 평가, 지역·필수·공공의료 등 세 주제로 나눠 토",
-    "source": "간호사신문",
-    "lang": "ko",
-    "published": "2026-12-02T18:03:45+09:00"
-   },
-   {
-    "title": "‘Suddenly, you’re not the professional, you’re the patient, waiting, hoping and trusting’",
-    "link": "https://www.nursingtimes.net/workforce/suddenly-youre-not-the-professional-youre-the-patient-waiting-hoping-and-trusting-02-12-2026/",
-    "summary": "Chrissla Davis on how her experience of stepping onto the other side of healthcare reshaped her understanding of why compassion matters. The post ‘Suddenly, you’re not the professional, you’re the patient, waiting, hoping and trusting’ appeared first on Nursing Times .",
-    "source": "Nursing Times",
-    "lang": "en",
-    "published": "2026-12-02T16:00:41+09:00"
-   },
-   {
-    "title": "서울형 어린이집 방문건강관리사업 16년…\"전국 확대·제도화 필요\"",
-    "link": "https://www.rapportian.com/news/articleView.html?idxno=243179",
-    "summary": "[라포르시안] 서울특별시간호사회(회장 박정선) 운영 서울시 어린이집 영유아 방문건강관리사업단(단장 김은순)은 지난달 25일 서울시청 서소문청사 1동 대회의실에서 ‘2026년 서울시 어린이집 영유아 방문건강관리사업 성과발표회’를 열었다고 2일 밝혔다. ‘서울시와 함께하는 건강한 성장, 아이들의 미래를 열다’를 주제로 열린 이번 행사에는 조영창 서울시 시민건강국장, 오원옥 고려대학교 간호대학장, 유일영 연세대학교 간호학과 교수를 비롯해 유관기관 및 어린이집연합회 관계자, 방문간호사 등이 참석했다. 이번 행사는 사업 시작 16년 만에 처",
-    "source": "라포르시안",
-    "lang": "ko",
-    "published": "2026-12-02T14:50:00+09:00"
-   },
-   {
-    "title": "서울시 어린이집 영유아 방문건강관리사업, 16년 만에 첫 성과발표회 개최",
-    "link": "https://www.fornurse.co.kr/news/articleView.html?idxno=21696",
-    "summary": "서울특별시간호사회(회장 박정선) 운영 서울시 어린이집 영유아 방문건강관리사업단(단장 김은순)은 지난 11월 25일(수) 서울시청 서소문청사 1동 대회의실에서 ‘2026년 서울시 어린이집 영유아 방문건강관리사업 성과발표회’를 성황리에 열었다. ‘서울시와 함께하는 건강한 성장, 아이들의 미래를 열다’를 주제로 열린 이번 행사에는 조영창 서울시 시민건강국장, 오원옥 고려대학교 간호대학장, 유일영 연세대학교 간호학과 교수를 비롯해 유관기관 및 어린이집연합회 관계자, 방문간호사 등이 참석했다.이번 행사는 사업 시작 16년 만에 처음 열린 성",
-    "source": "간호사타임즈",
-    "lang": "ko",
-    "published": "2026-12-02T14:26:46+09:00"
-   },
-   {
-    "title": "한림대강남성심병원, 제24회 의료서비스 질 향상(QI) 경진대회 개최",
-    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416041",
-    "summary": "[메디칼업저버 이지현 기자] 한림대강남성심병원은 지난달 26일 본관 3동 미카엘홀에서 '제24회 의료서비스 질 향상(QI) 경진대회'를 개최했다고 2일 밝혔다. 이번 대회는 부서별 개선 사례를 공유해 의료서비스의 질을 높이고 환자안전 문화를 확산하기 위해 마련됐다.구연 발표에 10팀, 포스터 발표에 8팀이 참여했다. 각 부서는 진료, 간호, 검사, 환자 지원 등 업무 현장에서 발견한 문제를 해결하기 위해 추진한 질 향상(QI) 활동과 성과를 공유했다.간호교육전담팀은 신규 간호사의 실무 적응을 돕는 현장 학습 지원 체계 구축 사례를",
-    "source": "메디컬옵저버",
-    "lang": "ko",
-    "published": "2026-12-02T14:17:59+09:00"
-   },
-   {
-    "title": "Improving respiratory health for people with learning disabilities",
-    "link": "https://www.nursingtimes.net/learning-disabilities/improving-respiratory-health-for-people-with-learning-disabilities-02-12-2026/",
-    "summary": "To address the health inequalities faced by people with learning disabilities, a team implemented a respiratory pathway and digital resource hub. The post Improving respiratory health for people with learning disabilities appeared first on Nursing Times .",
-    "source": "Nursing Times",
-    "lang": "en",
-    "published": "2026-12-02T12:39:12+09:00"
-   },
-   {
-    "title": "Nursing Times Awards 2026: Continence Promotion and Care winner and shortlist",
-    "link": "https://www.nursingtimes.net/bladder-and-bowel/nursing-times-awards-2026-continence-promotion-and-care-winner-and-shortlist-01-12-2026/",
-    "summary": "Find out more about the winner and shortlisted entries in the Continence Promotion and Care category at the 2026 Nursing Times Awards. The post Nursing Times Awards 2026: Continence Promotion and Care winner and shortlist appeared first on Nursing Times .",
-    "source": "Nursing Times",
-    "lang": "en",
-    "published": "2026-12-02T08:01:18+09:00"
-   },
-   {
-    "title": "Before the Crash: A Nurse-Led Safe Driving Initiative",
-    "link": "https://www.myamericannurse.com/before-the-crash-a-nurse-led-safe-driving-initiative/",
-    "summary": "Every emergency department in Florida knows the reality of motor vehicle crashes. They arrive without warning, often late at night or on weekends, bringing injuries that are sudden, severe and life-altering. For nurses working in emergency and trauma settings, these cases are among the most difficul",
-    "source": "American Nurse Journal",
-    "lang": "en",
-    "published": "2026-12-02T03:55:38+09:00"
-   },
-   {
-    "title": "NICE recommends staff look out for signs of domestic abuse",
-    "link": "https://www.nursingtimes.net/policies-and-guidance/nice-recommends-staff-look-out-for-signs-of-domestic-abuse-01-12-2026/",
-    "summary": "Nurses in health and care should receive training on recognising and responding to domestic abuse, including in children, according to draft guidance from the National Institute for Health and Care Excellence (NICE). The post NICE recommends staff look out for signs of domestic abuse appeared first ",
-    "source": "Nursing Times",
-    "lang": "en",
-    "published": "2026-12-02T03:30:59+09:00"
    }
   ],
   "ni": [
+   {
+    "title": "News 12/4/26",
+    "link": "https://histalk2.com/2026/12/03/news-12-4-26/",
+    "summary": "Top News The House Veterans’ Affairs Committee releases Oracle’s breakdown of the proposed $17 billion increase in its VA EHR contract ceiling. The breakdown lists: $6 billion for deployment. $4 billion for sustainment. $3.3 billion ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-04T05:47:47+09:00"
+   },
+   {
+    "title": "Digital Health Is Growing Up — It’s Time To Prove It Can Be Trusted",
+    "link": "https://medcitynews.com/2026/12/digital-health-is-growing-up-its-time-to-prove-it-can-be-trusted/",
+    "summary": "Digital health shouldn’t aspire merely to be another category of healthcare vendor. It has the potential to become a fundamental part of how healthcare is delivered. The post Digital Health Is Growing Up — It’s Time To Prove It Can Be Trusted appeared first on MedCity News .",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-03T23:38:00+09:00"
+   },
+   {
+    "title": "EPtalk by Dr. Jayne 12/3/26",
+    "link": "https://histalk2.com/2026/12/03/eptalk-by-dr-jayne-12-3-26/",
+    "summary": "The HLTH conference is a couple of weeks behind us, and I’m still receiving networking requests from attendees and exhibitors. Some of them clearly reflect the fact that the conference is in the past, with ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-03T21:59:30+09:00"
+   },
+   {
+    "title": "쓰리빌리언, 세계 3대 AI 학회서 신약 표적 탐색 기술 공개",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=423308",
+    "summary": "쓰리빌리언이 환자 유전체 데이터와 인공지능(AI) 기술을 결합해 신규 치료 표적 발굴 역량을 강화하고 있다. 쓰리빌리언은 오는 6일부터 12일까지 호주 시드니에서 열리는 세계 3대 AI 학회 중 하나인 '뉴립스 2026(NeurIPS 2026)'에서 신약 표적 탐색 AI 에이전트 '모디파인더(MODIFINDER)'의 연구 성과를 발표한다고 3일 밝혔다. 올해 국제머신러닝학회(ICML)에 이어 세계적인 AI 학술무대에서 신약개발 연구 성과를 잇따라 공개하는 것이다. 모디파인더는 방대한 생명과학 문헌에 분산된 과학적 근거를 연결해 질환",
+    "source": "메디파나뉴스",
+    "lang": "ko",
+    "published": "2026-12-03T18:46:35+09:00"
+   },
+   {
+    "title": "식약처, 내년 예산 8850억 확정…의약품 AI 심사 확대",
+    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81359",
+    "summary": "[히트뉴스=최선재 기자] 식품의약품안전처는 내년도 예산이 올해보다 530억원(6.4%) 증가한 8850억원이며, 이중 의약품 분야는 1167억원이라고 3일 밝혔다. 식약처에 따르면 의약품 허가·심사 보조 시스템 구축에 63억원이 편성됐다. 올해 예산 80억원보다 감소했지만 적용 대상은 확대된다.올해 제네릭의약품을 대상으로 추진한 시스템 구축 사업을 내년에는 바이오의약품과 자료제출의약품까지 넓힌다. 2028년에는 신약까지 적용할 계획이다.바이오의약품 분야에서는 원부자재 품질 인증 기반 구축을 위한 연구개발(R&D)에 신규 예산 49억",
+    "source": "히트뉴스",
+    "lang": "ko",
+    "published": "2026-12-03T17:44:26+09:00"
+   },
+   {
+    "title": "Morning Headlines 12/3/26",
+    "link": "https://histalk2.com/2026/12/02/morning-headlines-12-3-26/",
+    "summary": "Oracle breakdown of VA EHRM contract increase released by House panel The House Veterans Affairs’ Committee releases monetary details of the VA’s Oracle Health EHR contract, including a breakdown of the $17 billion ceiling increase. ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-03T11:20:26+09:00"
+   },
+   {
+    "title": "Can Care Orchestration Do For Ambience Healthcare What Ambient Scribing Couldn’t?",
+    "link": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/",
+    "summary": "In an in-depth interview, Nikhil Buduma, CEO of Ambience, explained why the company is different from its competitors and how its deep integration with Epic, along with AI heft will make it thrive in health systems. The post Can Care Orchestration Do For Ambience Healthcare What Ambient Scribing Cou",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-03T09:31:05+09:00"
+   },
+   {
+    "title": "Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality Workers",
+    "link": "https://medcitynews.com/2026/12/startup-raises-3-3m-to-expand-access-to-health-benefits-for-hospitality-workers/",
+    "summary": "OS BENEFiTS’ $3.3 million seed round was led by The Artemis Fund, with participation from 1834 Ventures, Emmeline Ventures, ResilienceVC, Symphonic Capital, Benson Capital, The Idea Village’s Momentum Fund and Boot64. The post Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality ",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-03T07:46:23+09:00"
+   },
+   {
+    "title": "Healthcare AI News 12/2/26",
+    "link": "https://histalk2.com/2026/12/02/healthcare-ai-news-12-2-26/",
+    "summary": "This column is presented by InterSystems. Learn how InterSystems helps healthcare organizations turn fragmented data into trusted, AI-ready information with solutions for interoperability, analytics, and real-time action. News Bloomberg Law reports that Assort Health is ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-03T02:26:26+09:00"
+   },
    {
     "title": "This Week in Health Tech 12/2/26",
     "link": "https://histalk2.com/2026/12/02/this-week-in-health-tech-12-2-26/",
@@ -514,157 +586,85 @@
     "published": "2026-12-02T21:30:00+09:00"
    },
    {
-    "title": "AI 심사부터 가치 중심 평가까지…심평원 혁신의 밑그림",
-    "link": "https://www.medipana.com/news/articleView.html?idxno=423216",
-    "summary": "건강보험심사평가원이 인공지능(AI)을 활용한 심사체계 구축과 환자·가치 중심의 적정성 평가 전환, 지역·필수·공공의료 강화를 위한 구체적인 실행 방안 모색에 나섰다. 기관의 중장기 발전 전략과 심사·평가 분야의 의학적 전문성을 접목해 보건의료 환경 변화에 대응한다는 구상이다. 심평원은 2일 미래혁신통합위원회와 진료심사평가위원회 합동 워크숍을 개최했다. 지난 7월 출범한 미래혁신통합위원회와 심사·평가 분야의 전문성을 갖춘 진료심사평가위원회 간 상호 이해를 높이고 지속 가능한 협력체계를 구축하기 위해 마련된 자리다. 이날 워크숍에는 심",
-    "source": "메디파나뉴스",
-    "lang": "ko",
-    "published": "2026-12-02T19:45:33+09:00"
-   },
-   {
-    "title": "커넥츠-휴젤, AI 활용 보툴리눔 톡신 첨가제 후보 발굴 협력",
-    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81315",
-    "summary": "[히트뉴스=황재선 기자] 커넥츠와 휴젤이 AI를 활용한 보툴리눔 톡신 첨가제 후보물질 발굴 협력에 나선다. 이번 협력은 '2026년 강원 첨단바이오 오픈이노베이션 프로그램' 선정 차원에서 이뤄졌다. 커넥츠 관계자는 2일 \"커넥츠의 AI 신약개발 플랫폼 '큐리어스'를 활용해 보툴리눔 톡신 제제에 적용할 첨가제 후보물질을 탐색하고, 실제 연구 환경에서 플랫폼의 활용 가능성을 검증하는 것이 목적\"이라며 \"현재 AI를 활용한 후보 소재 설계를 진행하는 초기 탐색 단계에 있다. 이후 설계 결과를 바탕으로 검증할 후보물질을 선별할 계획\"이라고",
-    "source": "히트뉴스",
-    "lang": "ko",
-    "published": "2026-12-02T17:31:30+09:00"
-   },
-   {
     "title": "New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools",
     "link": "https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/",
     "summary": "Aidoc’s blinded, peer-review-style evaluation of First Read looked at more than 20,000 CT and chest X-ray images. Results showed that when First Read was used to help draft imaging reports, there were 45% fewer clinically significant discrepancies for CT scans and 31% fewer for chest X-rays. The pos",
     "source": "MedCity News",
     "lang": "en",
     "published": "2026-12-02T09:04:28+09:00"
-   },
-   {
-    "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
-    "link": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
-    "summary": "Carrot launched Good Answers, an AI agent providing evidence-based support for pregnancy and postpartum. The post Carrot Launches AI Agent to Support Pregnancy and Postpartum appeared first on MedCity News .",
-    "source": "MedCity News",
-    "lang": "en",
-    "published": "2026-12-02T08:08:55+09:00"
-   },
-   {
-    "title": "Morning Headlines 12/2/26",
-    "link": "https://histalk2.com/2026/12/01/morning-headlines-12-2-26/",
-    "summary": "Healthcare Unicorn Faces Second Security Incident in Months Bloomberg reports that Assort Health, which sells AI voice agents to healthcare providers, is investigating what data an intruder accessed on November 9 and which customers were ...",
-    "source": "HIStalk",
-    "lang": "en",
-    "published": "2026-12-02T07:57:52+09:00"
-   },
-   {
-    "title": "News 12/2/26",
-    "link": "https://histalk2.com/2026/12/01/news-12-2-26/",
-    "summary": "Top News Bloomberg reports that Assort Health, which sells AI voice agents to healthcare providers, is investigating what data an intruder accessed on November 9 and which customers were affected. A third-party investigation found that ...",
-    "source": "HIStalk",
-    "lang": "en",
-    "published": "2026-12-02T05:55:23+09:00"
-   },
-   {
-    "title": "Will 2027 Be the Turning Point for FHIR Adoption?",
-    "link": "https://medcitynews.com/2026/12/will-2027-be-the-turning-point-for-fhir-adoption/",
-    "summary": "The ultimate measure of success will be whether authorization requests can move seamlessly without redundant manual entry, if external clinical data is trusted and actively utilized, and whether staff spend less time chasing missing information. The post Will 2027 Be the Turning Point for FHIR Adopt",
-    "source": "MedCity News",
-    "lang": "en",
-    "published": "2026-12-01T23:27:00+09:00"
-   },
-   {
-    "title": "Infinitus Systems CEO Shares Vision for AI to Reduce Prior Authorization Obstacles to Get Prescription Drugs to Patients",
-    "link": "https://medcitynews.com/2026/12/infinitus-systems-ceo-shares-vision-for-ai-to-reduce-prior-authorization-obstacles-to-get-prescription-drugs-to-patients/",
-    "summary": "In an interview at HLTH, Infinitus Systems CEO Ankit Jain talked about new partnerships with Google and Open AI and the value it provides to pharma companies. The post Infinitus Systems CEO Shares Vision for AI to Reduce Prior Authorization Obstacles to Get Prescription Drugs to Patients appeared fi",
-    "source": "MedCity News",
-    "lang": "en",
-    "published": "2026-12-01T21:40:00+09:00"
-   },
-   {
-    "title": "Morning Headlines 12/1/26",
-    "link": "https://histalk2.com/2026/11/30/morning-headlines-12-1-26/",
-    "summary": "Investigation continues into disruptive ‘cyber incident’ at Monadnock Community Hospital Monadnock Community Hospital (NH) continues to recover from a week-long server outage that occurred earlier this month. VillageMD Enters into Definitive Agreements to Sell Substantially ...",
-    "source": "HIStalk",
-    "lang": "en",
-    "published": "2026-12-01T10:30:52+09:00"
-   },
-   {
-    "title": "HIStalk’s Monthly Health Tech Market Snapshot – November 2026",
-    "link": "https://histalk2.com/2026/11/30/histalks-monthly-health-tech-market-snapshot-november-2026/",
-    "summary": "A monthly breakdown of health IT’s most notable mergers and acquisitions, capital raises, and private equity buyout transactions largely based on announcements featured in HIStalk between November 1 and November 20. Featured transactions are selected ...",
-    "source": "HIStalk",
-    "lang": "en",
-    "published": "2026-12-01T10:15:10+09:00"
    }
   ]
  },
  "papers": [
   {
-   "title": "Evidence Summary for Postpartum Care and Breastfeeding in Patients with Systemic Lupus Erythematosus.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43121620/",
-   "journal": "Journal of multidisciplinary healthcare",
-   "authors": "Jiayu Z, Cuifen Z, Yuan F 외",
-   "pubdate": "2026 Nov 26"
+   "title": "Bedside assessment versus digital imaging of hard-to-heal wounds: validation of wound assessment characteristics.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43130142/",
+   "journal": "Journal of wound care",
+   "authors": "Teixeira P, Coimbra M, Sousa P",
+   "pubdate": "2026 Dec 3"
   },
   {
-   "title": "Profiles and candidate educational targets of large language model dependence among Chinese nursing students: a cross-sectional study.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43120475/",
+   "title": "Function-oriented rehabilitation nursing pathways for older adults with multimorbidity: A narrative review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43129960/",
+   "journal": "Advances in clinical and experimental medicine : official organ Wroclaw Medical University",
+   "authors": "Wang T, Xue J, Zhang B",
+   "pubdate": "2026 Dec 3"
+  },
+  {
+   "title": "Reducing 30-Day Unplanned Postoperative Emergency Department Visits in Pediatric Orthopaedics.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43129857/",
+   "journal": "JB & JS open access",
+   "authors": "Geagea E, Shriver CL, Dahlin TE 외",
+   "pubdate": "2026 Dec 7"
+  },
+  {
+   "title": "The human side of innovation: Artificial intelligence and the future of oncology nursing practice.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43129811/",
+   "journal": "Canadian oncology nursing journal = Revue canadienne de nursing oncologique",
+   "authors": "Hyman J",
+   "pubdate": "2026 Jul 1"
+  },
+  {
+   "title": "eHealth literacy profiles and their associations with self-efficacy among patients with coronary heart disease: a latent profile analysis.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43129194/",
+   "journal": "Frontiers in public health",
+   "authors": "Yin H, Yuxuan W, Zhoumin S 외",
+   "pubdate": "2026 Nov 18"
+  },
+  {
+   "title": "Effects of Digital Application and Physical Training Interventions on Knowledge and Skills of Cardiopulmonary Resuscitation among Undergraduate Nursing Students in Southwestern Nigeria.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43129104/",
+   "journal": "Nigerian medical journal : journal of the Nigeria Medical Association",
+   "authors": "Olofin-Samuel MA, Olanipekun OA, Bamidele FI 외",
+   "pubdate": "2026 Nov 19"
+  },
+  {
+   "title": "Big data analysis of news related to generative artificial intelligence and dementia care: A topic modeling study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127761/",
+   "journal": "Journal of Korean gerontological nursing",
+   "authors": "Jeong M",
+   "pubdate": "2026 Nov 30"
+  },
+  {
+   "title": "Artificial intelligence-related patient safety risks in nursing practice: a scoping review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43127554/",
    "journal": "BMC nursing",
-   "authors": "Deng Y, Liao L, Wang X 외",
-   "pubdate": "2026 Sep 11"
+   "authors": "Zhang P, Li Z, She S 외",
+   "pubdate": "2026 Sep 12"
   },
   {
-   "title": "Corrigendum to \"Development and validation of a comprehensive attitude toward artificial intelligence in nursing scale: Addressing gaps in existing instruments\" [Applied Nursing Research 92 (2026) 152163].",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43120257/",
-   "journal": "Applied nursing research : ANR",
-   "authors": "Althobaiti FM, Almalki MS, Alilyyani B 외",
-   "pubdate": "2026 Oct 21"
+   "title": "The Personalized Patient Large Language Model (PLLM): A framework for patient-level inference-layer adaptation in clinical AI.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43126393/",
+   "journal": "Journal of biomedical informatics",
+   "authors": "Michalowski M, Ronquillo CE, Pruinelli L 외",
+   "pubdate": "2026 Dec 2"
   },
   {
-   "title": "Clinician Perspectives on Integrating Wearable-Derived Functional Assessment Into Geriatric Care.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43119775/",
-   "journal": "Journal of the American Geriatrics Society",
-   "authors": "Patel RA, Gross DC, Liang X 외",
-   "pubdate": "2026 Dec 1"
-  },
-  {
-   "title": "Construction of evaluation framework for artificial intelligence literacy of undergraduate nursing students: A Delphi study.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43119512/",
-   "journal": "Applied nursing research : ANR",
-   "authors": "Shi M, Hu X, Zhu X",
-   "pubdate": "2026 Nov 12"
-  },
-  {
-   "title": "Mapping artificial intelligence research in nursing risk prediction: A bibliometric analysis, January 2021-June 2026.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43119504/",
-   "journal": "Applied nursing research : ANR",
-   "authors": "Shi YQ, Zhang YF, Mo TW 외",
-   "pubdate": "2026 Nov 3"
-  },
-  {
-   "title": "Development and validation of a comprehensive attitude toward artificial intelligence in nursing scale: Addressing gaps in existing instruments.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43119491/",
-   "journal": "Applied nursing research : ANR",
-   "authors": "Althobaiti FM, Almalki MS, Alilyyani B 외",
-   "pubdate": "2026 Oct 8"
-  },
-  {
-   "title": "Nursing informatics competency and nurses' attitudes toward Artificial Intelligence: The associative role of AI ethical awareness-A cross-sectional study.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43119488/",
-   "journal": "Applied nursing research : ANR",
-   "authors": "Amin SM, Almagharbeh WT, Mohamed HS 외",
-   "pubdate": "2026 Oct 7"
-  },
-  {
-   "title": "Perceptions and expectations of nurses toward artificial intelligence technology in nursing care: A cross-sectional study in Palestine.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43119486/",
-   "journal": "Applied nursing research : ANR",
-   "authors": "Marawaa A, Kassabry M, Khalid H 외",
-   "pubdate": "2026 Oct 10"
-  },
-  {
-   "title": "When the algorithm and the bedside disagree: Nurses' critical experiences of overreliance, override, deskilling, and accountability in AI-enabled and algorithmic clinical practice-A multicentre qualitative study.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43119481/",
-   "journal": "Applied nursing research : ANR",
-   "authors": "Badawy W, Shaban M",
-   "pubdate": "2026 Sep 25"
+   "title": "Construction of a Risk Evaluation Index System for Digital Nursing Software Based on Risk Management Theory: Delphi Study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43125637/",
+   "journal": "JMIR medical informatics",
+   "authors": "Zhang C, Wang X, Zhu Z 외",
+   "pubdate": "2026 Dec 2"
   }
  ]
 }
