@@ -1,0 +1,590 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T18:18:31.093860+09:00",
+ "articles": {
+  "ai": [
+   {
+    "title": "아모데이 \"출시하기에 너무 위험한 AI 모델은 아직 없어\"",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218442",
+    "summary": "다리오 아모데이 앤트로픽 CEO가 지금까지 개발한 AI 모델 중 출시하기에 너무 위험하다고 판단한 모델은 없다고 밝혔다. 또 엔비디아와 메타 등 주요 기술 기업의 경영진들이 AI의 예측 불가능성과 위험성을 제대로 이해하지 못하고 있다고 비판했다.아모데이 CEO는 13일(현지시간) 방송된 미국 CBS의 시사 프로그램 '60분(60 Minutes)'에 출연해 지금까지 개발한 모델 중 출시하기에 너무 위험하거나 예측 불가능하다고 판단한 모델이 있느냐는 질문에 \"없다\"라고 답했다. 앤트로픽은 차세대 모델 개발에 따른 위험을 평가하기 위해",
+    "source": "AI타임스",
+    "lang": "ko",
+    "published": "2026-12-14T17:50:00+09:00"
+   },
+   {
+    "title": "한국경영연구원, 17일 'AI 시대의 금융 사이버보안 트라이앵글' 세미나 개최",
+    "link": "https://www.etnews.com/20261214000485",
+    "summary": "한국경영연구원(KMDI)은 오는 17일 오후 2시 서울 남산 그랜드 하얏트 서울에서 'AI 시대의 금융 사이버보안 트라이앵글: 거버넌스·운영·기술의 연결과 책임'을 주제로 세미나를 개최한다고 14일 밝혔다. 세미나는 올해 시중은행에서 시작해 저축은행·캐피탈사·온라인투자연계금융업체로까지 확산된 금융권 연쇄 침해사고를 계기로 마련됐다. 세미나에서는 금융보안을 뒷받침하는 거버넌스·운영·기술 삼중체제의 유기적 결합을 강조할 예정이다. 첫 번째 세션에서",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-14T17:46:54+09:00"
+   },
+   {
+    "title": "대한민국, 전 국민 에이전틱 AI 시대 연다…SKT·카카오·KT ‘모두의 AI’ 출격",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43214",
+    "summary": "국민 누구나 일상에서 인공지능(AI)을 이용하고 복잡한 생활 업무까지 AI에 맡길 수 있는 대국민 에이전틱 AI(Agentic AI) 서비스가 본격적으로 시작된다. 국산 AI 모델과 민간기업의 서비스 역량, 정부의 공공서비스를 결합해 AI 기술 경쟁력을 국민이 체감할 수 있는 생활 속 가치로 전환한다는 구상이다.과학기술정보통신부(부총리 겸 장관 배경훈, 이하 과기정통부)는 14일 서울 광진구 파이팩토리에서 SK텔레콤(SKT), 카카오, KT와 함께 ‘모두의 AI’ 출시 행사를 개최했다. 이날 행사에는 정부와 국회, 참여 기업 및 유",
+    "source": "인공지능신문",
+    "lang": "ko",
+    "published": "2026-12-14T17:24:44+09:00"
+   },
+   {
+    "title": "솔트룩스, 오픈AI·MS 등 주도 '글로벌 AI 표준화 협력체' 합류",
+    "link": "https://www.etnews.com/20261214000482",
+    "summary": "솔트룩스가 오픈AI·마이크로소프트(MS)·엔비디아·노션이 주도하는 글로벌 인공지능(AI) 표준화 협력체 '인터오퍼러블 컨텍스트'에 합류했다고 14일 밝혔다. 인터오퍼러블 컨텍스트는 AI 모델과 에이전트 간 상호운용성 확보를 위한 AI 표준화 협력체로 지난 7일 출범했다. 세일즈포스·드롭박스·캔바·아사나 등이 공식 지원 기업으로 참여한다. 국내 AI 기업 중에서는 솔트룩스가 유일하게 이름을 올렸다. 협력체는 사용자가 AI 모델을 교체하더라도 기존",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-14T17:23:43+09:00"
+   },
+   {
+    "title": "BGF리테일, AI 발주로 결품 20.8% 줄여…기업혁신대상 대통령상",
+    "link": "https://www.etnews.com/20261214000481",
+    "summary": "BGF리테일이 인공지능(AI) 기반 상품 발주와 물류 자동화로 점포 운영 효율을 높인 성과를 인정받아 기업혁신대상 대통령상을 수상했다. 전국 1만8000여개 CU 편의점에 AI·데이터 기술을 적용하고, 대규모 스마트 물류센터를 구축하는 등 유통업의 디지털 전환을 추진한 점이 높은 평가를 받았다. 대한상공회의소와 산업통상부는 14일 서울 중구 상의회관에서 '제33회 기업혁신대상' 시상식을 개최하고 경영혁신 우수기업 23개사를 시상했다. 대통령상은",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-14T17:01:07+09:00"
+   },
+   {
+    "title": "[사설] 국민 누구나 똑똑한 AI비서 갖는다",
+    "link": "https://www.etnews.com/20261214000412",
+    "summary": "15일 SK텔레콤, KT, 카카오 컨소시엄이 전국민을 대상으로 '모두의AI' 공식 서비스를 시작한다. 이는 국민 누구나 차별 없이 AI 혜택을 누리는 '국민 AI 활용 시대'의 본격적인 개막을 뜻한다. 스마트폰이나 PC 사용이 익숙하지 않은 고령층과 디지털 취약계층까지도 전화, 문자, TV, 메신저 등 평소 친숙한 매체를 통해 AI를 손쉽게 쓸 수 있는 길이 열린다. 지난 초고속인터넷, 스마트폰 보급 등 정보통신기술(ICT) 혁명의 파도 맨 앞",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-14T17:00:00+09:00"
+   },
+   {
+    "title": "에스엠티비전, AI·로봇 기반 다크팩토리 기술 개발 강화",
+    "link": "https://www.etnews.com/20261214000228",
+    "summary": "에스엠티비전이 중소 제조기업의 인력난과 숙련인력 고령화에 대응하기 위해 인공지능(AI)과 로봇을 활용한 다크팩토리 기술 개발을 강화한다. 숙련공의 작업 경험을 데이터로 축적하고 생산관리와 품질검사에 활용해 제조 현장의 인력 의존도를 낮추는 데 주력한다. 에스엠티비전(대표 김동윤)은 생산관리 소프트웨어와 비전 검사 장비, 로봇, 설비 제어 장치를 연계하는 스마트 제조 플랫폼을 기반으로 중소 제조기업의 단계적인 다크팩토리 전환을 지원한다고 14일",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-14T17:00:00+09:00"
+   },
+   {
+    "title": "[2026 우수 정보보호 기술 성과] 안랩클라우드메이트, 생성형 AI 보안 기술로 대기업 잇단 수주",
+    "link": "https://www.etnews.com/20261214000204",
+    "summary": "안랩클라우드메이트가 인공지능(AI) 보안 솔루션 '시큐어브리지'를 앞세워 대기업 고객을 잇달아 확보했다. 안랩클라우드메이트는 시큐어브리지가 과학기술정보통신부의 '2026년 우수 정보보호 기술'로 지정된 이후 글로벌 제조사와 유통 대기업, 보안 전문기업, 종합 정보기술(IT) 서비스 기업 등과 공급 계약을 체결했다. 현재 다수의 대기업·공공기관과 시큐어브리지 기술검증(PoC)도 논의하고 있다. '제21회 대한민국 인터넷대상'에서는 디지털 혁신성과",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-14T17:00:00+09:00"
+   },
+   {
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-14T06:51:05+09:00"
+   },
+   {
+    "title": "Claude users’ biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-14T04:33:17+09:00"
+   },
+   {
+    "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+    "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+    "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article Pe",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-14T04:15:52+09:00"
+   },
+   {
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-14T01:00:00+09:00"
+   },
+   {
+    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+    "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+    "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The co",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-14T00:08:42+09:00"
+   },
+   {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-14T00:00:00+09:00"
+   },
+   {
+    "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+    "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+    "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-13T23:35:39+09:00"
+   },
+   {
+    "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+    "link": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+    "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems co",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-13T22:22:12+09:00"
+   },
+   {
+    "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+    "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+    "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT ",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-13T20:22:52+09:00"
+   },
+   {
+    "title": "How decades of human management research could guide the design of AI agent teams",
+    "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+    "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it als",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-13T19:41:16+09:00"
+   },
+   {
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-13T05:50:56+09:00"
+   },
+   {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-13T03:00:00+09:00"
+   }
+  ],
+  "it": [
+   {
+    "title": "전화·TV·카톡으로 만나는 '모두의 AI'…전 국민 AI 시대 개막",
+    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722455",
+    "summary": "[디지털투데이 이진호 기자] 전 국민 AI 시대가 열린다. 국산 AI 모델을 기반으로 개발한 '모두의 AI'가 베일을 벗고 15일부터 서비스를 지작한다. 참여 컨소시엄은 각사 사업 기반을 활용한 생활 밀착형 기능을 경쟁력으로 내세웠다. 정부는 이용 실적 등에 따라 지원 규모를 차등화하는 한편 향후 특화 서비스의 유료화 가능성도 열어뒀다.과학기술정보통신부는 14일 서울 광진구 파이팩토리에서 모두의 AI 출시 행사를 개최했다. 배경훈 부총리 겸 과기정통부 장관과 정재헌 SK텔레콤 대표, 박윤영 KT 대표, 정신아 카카오 대표 등이 참석",
+    "source": "디지털투데이",
+    "lang": "ko",
+    "published": "2026-12-14T18:06:50+09:00"
+   },
+   {
+    "title": "[모두의 AI③] 대국민 AI 시대 개막, SKT·KT·카카오 에이전트 경쟁 본격화",
+    "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411185",
+    "summary": "[테크월드=김승기 기자] 정부의 대국민 인공지능(AI) 서비스 ‘모두의 AI(모두아이)’가 15일 정식 출시되는 가운데 SK텔레콤(SKT)과 KT, 카카오가 일상 업무를 대신 수행하는 AI 에이전트를 공개하고 이용자 확보 경쟁에 나선다.과학기술정보통신부(과기정통부)는 14일 서울 광진구 파이팩토리에서 ‘AI는 가까이, 기회는 모두에게’를 주제로 모두의 AI 출시(언팩) 행사를 개최했다.이날 행사에는 배경훈 부총리 겸 과기정통부 장관과 송기헌 국회 과학기술정보방송통신위원장, 정재헌 SKT 대표, 박윤영 KT 대표, 정신아 카카오 대표",
+    "source": "테크월드뉴스",
+    "lang": "ko",
+    "published": "2026-12-14T18:00:00+09:00"
+   },
+   {
+    "title": "호요버스 '붕괴: 스타레일', '젠레스존제로'와 협업",
+    "link": "https://zdnet.co.kr/view/?no=20261214170046",
+    "summary": "[지디넷코리아]호요버스가 서브컬처 게임 지식재산권(IP) 협업을 통해 신규 콘텐츠를 선보인다. '붕괴: 스타레일'에 '젠레스 존 제로'의 인기 캐릭터를 추가하고 두 캐릭터가 함께 참여하는 특수 연계 공격도 구현했다.호요버스는 은하 판타지 RPG 붕괴: 스타레일의 4.8 버전 '필름에서 온 여행객'을 오는 23일 업데이트한다고 밝혔다.이번 업데이트에서는 젠레스 존 제로와의 협업을 통해 엘렌과 아스트라 야오가 플레이어블 캐릭터로 합류한다. 두 캐릭터는 뉴에리두에서 이상 낙원으로 여행을 떠나 개척자와 함께 블랙홀과 통제 불능 상태의 진령",
+    "source": "ZDNet Korea",
+    "lang": "ko",
+    "published": "2026-12-14T17:58:01+09:00"
+   },
+   {
+    "title": "“203만원 내고 5400만원 수령” 국민연금 초창기 가입자 '26배' 대박…2006년생은 얼마 받을까",
+    "link": "https://www.etnews.com/20261214000487",
+    "summary": "국민연금 제도 초창기 가입자들이 납부한 보험료의 26배가 넘는 연금을 받은 것으로 나타났다. 반면 보험료율 인상과 소득대체율 변화 등으로 미래 세대는 납부액 대비 상대적으로 적은 연금을 받을 것으로 전망되면서 세대 간 형평성을 고려한 후속 연금개혁이 필요하다는 지적이 나온다. 14일 국회 보건복지위원회 소속 최보윤 국민의힘 의원이 국민연금공단으로부터 제출받은 자료에 따르면 출생연도별 평균 연금 수급 기간이 300개월(25년)을 넘는 1928~1",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-14T17:52:57+09:00"
+   },
+   {
+    "title": "런던·도쿄·뉴욕·파리 다음은 '서울'…도시경쟁력, 17년 만에 싱가포르 밀어냈다",
+    "link": "https://www.etnews.com/20261214000483",
+    "summary": "서울이 일본 모리기념재단의 세계 도시 경쟁력 평가에서 싱가포르를 앞지르고 사상 처음으로 5위에 올랐다. 14일 서울시에 따르면 모리기념재단 도시전략연구소가 공개한 '2026 세계 도시 종합경쟁력지수(GPCI)'에서 서울은 평가 대상인 세계 주요 도시 48곳 가운데 5위를 기록했다. 런던과 도쿄, 뉴욕, 파리가 1~4위를 차지했다. 서울은 2008년 첫 조사 당시 13위였으며, 지난해에는 6위에 머물렀다. 2024년만 해도 서울은 싱가포르에 98",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-14T17:36:30+09:00"
+   },
+   {
+    "title": "풍선 609개 달린 작은 집이 '두둥실'… 애니메이션 '업' 현실로",
+    "link": "https://www.etnews.com/20261214000458",
+    "summary": "수백개의 알록달록한 풍선을 매단 집이 하늘 위로 두둥실 떠오르는 픽사 애니메이션 '업'(Up)의 한 장면이 현실에서 재현됐다. 13일(현지시간) 영국 가디언에 따르면 지난 11일 오전 미국 캘리포니아주 리버사이드 카운티 상공에 헬륨 풍선 609개를 매단 집 한 채가 모습을 드러냈다. 하늘을 나는 집에는 구독자 500만명 이상을 보유한 유튜버 미셸 카레와 영화 제작자 개럿 케널, 다중 풍선 비행 전문가 조너선 트래프, 독일인 풍선 조종사 베니 아",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-14T17:00:00+09:00"
+   },
+   {
+    "title": "적도 인근서 이례적 '사이클론' 발생… 동아시아는 12월에 30도 '이상고온'",
+    "link": "https://www.etnews.com/20261214000369",
+    "summary": "인도양에서 기상 관측 역사상 이례적인 열대성 사이클론이 발생한 가운데 중국과 일본, 대만 등 동아시아에서는 한겨울에 봄과 여름을 방불케 하는 영상의 날씨가 이어지는 등 전 세계적으로 이상기후가 나타나고 있다. 11일(현지시간) 영국 가디언에 따르면 최근 인도양에서 발달한 열대성 사이클론 '베르트랑'(Bertrand)는 기상 관측 이래 남반구에서 적도에 가장 가까운 곳까지 접근한 강력한 열대성 사이클론으로 기록됐다. 지난 7일 베르트랑은 적도에서",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-14T17:00:00+09:00"
+   },
+   {
+    "title": "1400만명 개인정보 털린 호주 대형마트…“엿새간 1500억 매출 날렸다”",
+    "link": "https://www.etnews.com/20261214000352",
+    "summary": "호주 최대 슈퍼마켓 업체 울워스가 크리스마스 쇼핑 시즌을 앞두고 잇따라 발생한 해킹 사태로 엿새 동안 1500억원이 넘는 매출 피해를 입은 것으로 집계됐다. 14일(현지시간) 로이터통신에 따르면 울워스는 이날 호주증권거래소(ASX)에 제출한 공시에서 두 번째 사이버 침입이 확인된 지난 8일부터 13일까지 그룹 전체 매출 감소액이 약 1억8000만 호주달러(약 1560억원)에 달할 것으로 추산했다. 사업 부문별로는 호주 식품 유통 사업에서 발생한",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-14T17:00:00+09:00"
+   },
+   {
+    "title": "中, AR용 풀컬러 마이크로LED 경량화·소형화 속도…“韓 속도 차 커”",
+    "link": "https://www.etnews.com/20261214000311",
+    "summary": "차세대 디스플레이 격전지로 꼽히는 증강현실(AR) 안경용 마이크로 발광다이오드(LED) 시장에서 중국 업체들이 풀컬러 광학엔진을 소형화·경량화한 제품을 선보이며 상용화를 주도하고 있다. 14일 업계에 따르면 중국 썬더버드는 최근 마이크로 LED 기반 0.15cc 초소형 풀컬러 광학엔진을 탑재한 AR 글라스 'iO+'를 공개했다. 핵심은 광학모듈 부피의 획기적 축소다. 썬더버드 측은 풀컬러 디스플레이를 구현하면서도 광학엔진 부피를 기존 모델 대비",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-14T17:00:00+09:00"
+   },
+   {
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+    "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-14T13:45:19+09:00"
+   },
+   {
+    "title": "How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone",
+    "link": "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/",
+    "summary": "A hidden tool can help you locate spots your network doesn't reach.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-14T10:30:00+09:00"
+   },
+   {
+    "title": "What personal computers looked like in the '80s vs. today",
+    "link": "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/",
+    "summary": "PC pricing, power and aesthetics have changed drastically since the 1980s.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-14T10:00:00+09:00"
+   },
+   {
+    "title": "One leftover folder could be hogging gigabytes after a Windows 11 update",
+    "link": "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/",
+    "summary": "Windows.old is likely the culprit.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-14T09:45:00+09:00"
+   },
+   {
+    "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
+    "link": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
+    "summary": "Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-14T09:30:00+09:00"
+   },
+   {
+    "title": "Never do these 10 things while on public Wi-Fi",
+    "link": "https://www.engadget.com/2337722/never-do-these-things-on-public-wifi/",
+    "summary": "Before using public Wi-Fi, you should know how to check for basic signs of security and configure your devices for safety.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-14T09:15:00+09:00"
+   },
+   {
+    "title": "What happens when you plug too many things into your USB ports",
+    "link": "https://www.engadget.com/2339216/usb-ports-what-happens-when-you-plug-too-many-things/",
+    "summary": "You'll want to use powered USB hubs if you have a lot of devices to connect.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-14T09:00:00+09:00"
+   },
+   {
+    "title": "Should India's bank customers be worried about their money?",
+    "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+    "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-14T08:34:11+09:00"
+   },
+   {
+    "title": "Justice made more music for GTA VI than the rest of their albums combined",
+    "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+    "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk ab",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-14T04:43:13+09:00"
+   },
+   {
+    "title": "My favorite albums of 2026",
+    "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+    "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely ",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-14T03:13:48+09:00"
+   },
+   {
+    "title": "Why I’m returning the hottest cameras of the year",
+    "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+    "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Poc",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-14T02:56:33+09:00"
+   }
+  ],
+  "nurse": [
+   {
+    "title": "해외 자산가 ‘건보 무임승차’ 차단… 국외재산 신고 의무화",
+    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=48699",
+    "summary": "해외에서 고액의 소득을 올리거나 상당한 자산을 보유하고도 국내 과세자료에 잡히지 않는 점을 악용해 건강보험 피부양자 자격을 유지하는 이른바 ‘건보 무임승차’를 막기 위한 입법이 추진된다.국회 보건복지위원장인 이만희 국민의힘 의원은 피부양자 자격 심사 기준에 국외소득과 국외재산을 명시하고, 이에 대한 신고 및 자료 제출 의무를 부과하는 내용의 ‘국민건강보험법 일부개정법률안’을 대표 발의했다고 12월 14일 밝혔다.현행법에 따르면 직장가입자에게 주로 생계를 의존하면서 소득과 재산이 일정 기준 이하인 경우 건강보험료 납부 의무가 면제되는",
+    "source": "간호사신문",
+    "lang": "ko",
+    "published": "2026-12-14T18:09:32+09:00"
+   },
+   {
+    "title": "Nursing Times Awards 2026: Technology and Data in Nursing winner and shortlist",
+    "link": "https://www.nursingtimes.net/digital-and-technology/nursing-times-awards-2026-technology-and-data-in-nursing-winner-and-shortlist-14-12-2026/",
+    "summary": "Find out more about the winner and shortlisted entries in the Technology and Data in Nursing category at the 2026 Nursing Times Awards. The post Nursing Times Awards 2026: Technology and Data in Nursing winner and shortlist appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-14T17:31:33+09:00"
+   },
+   {
+    "title": "[동정] 한강성심병원 이미화 간호부장, 'KJ국제 자랑스러운 전문병원인상'",
+    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416412",
+    "summary": "[메디칼업저버 이지현 기자] 한림대한강성심병원은 이미화 간호부장이 11일 서울 중구 롯데호텔서울에서 열린 '제7회 KJ국제 자랑스러운 전문병원인상' 시상식에서 간호부문 수상의 영예를 안았다고 14일 밝혔다. 이미화 간호부장은 34년간 간호 현장에 몸담으며 화상 전문간호체계 발전과 전문간호 인력 양성, 환자 중심 의료서비스 향상에 기여한 공로를 인정받았다.KJ국제 자랑스러운 전문병원인상은 대한전문병원협회와 국제약품이 2020년 공동 제정한 상으로, 전문병원 발전과 국민건강 증진에 기여한 유공자에게 수여한다.이 부장은 1992년 4월",
+    "source": "메디컬옵저버",
+    "lang": "ko",
+    "published": "2026-12-14T16:41:59+09:00"
+   },
+   {
+    "title": "Best PMHNP Programs in Georgia for 2026",
+    "link": "https://nurse.org/education/pmhnp-programs-georgia/",
+    "summary": "The best psychiatric-mental health nurse practitioner (PMHNP) programs in Georgia are at Kennesaw State University, Emory University, and Mercer University, based on our scoring of academic quality, affordability, online flexibility,…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-13T03:00:00+09:00"
+   },
+   {
+    "title": "Denver Nuggets Nurse Appreciation 2027! Nominate a Nurse to Be Honored!",
+    "link": "https://nurse.org/articles/denver-nuggets-nurse-appreciation-night/",
+    "summary": "🏀 2027 Event DetailsAbout Denver Nuggets Nurse Appreciation NightDate: March 1, 2027 at 7:00pmGame: Denver Nuggets vs. Brooklyn Nets Nurse discount tickets: Click here to shop!Nurse Honors! THREE nurses nominated…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-12T17:00:00+09:00"
+   },
+   {
+    "title": "How Much Is Medical Billing and Coding School? Cost, Length, and Outcomes",
+    "link": "https://nurse.org/healthcare/medical-billing-coding-school-cost/",
+    "summary": "If you're thinking about a career in medical billing and coding, the first questions are usually practical ones: how much is medical billing and coding school, how long will it…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-12T08:40:46+09:00"
+   },
+   {
+    "title": "Nurse Workplace Violence Bill Passes Massachusetts Unanimously: What It Would Change",
+    "link": "https://nurse.org/news/massachusetts-workplace-violence-bill-nurses/",
+    "summary": "Massachusetts lawmakers passed a bill on Dec. 10 that would require hospitals to plan for workplace violence with their staff, give health care workers injured in assaults on the job…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-12T07:50:05+09:00"
+   },
+   {
+    "title": "Top 10 Online Accredited Medical Billing and Coding Schools With Financial Aid",
+    "link": "https://nurse.org/healthcare/medical-billing-coding-schools-financial-aid/",
+    "summary": "The top online accredited medical billing and coding schools with financial aid for 2026 are Rasmussen University, Collin College, the University of Cincinnati Online, Everett Community College, and Northwest Technical…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-12T04:26:00+09:00"
+   },
+   {
+    "title": "10 Best Low-Cost Medical Coding and Billing Online Programs",
+    "link": "https://nurse.org/healthcare/low-cost-medical-billing-coding-programs/",
+    "summary": "Medical billing and coding is a fast-growing field offering remote work opportunities and solid income potential. For those looking to break into the industry without breaking the bank, low-cost online…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-12T02:45:00+09:00"
+   },
+   {
+    "title": "‘Victory’ as visa protections granted for nursing support workers",
+    "link": "https://www.nursingtimes.net/policies-and-guidance/victory-as-visa-protections-granted-for-nursing-support-workers-11-12-2026/",
+    "summary": "A “scandal” has been avoided after the government bowed to pressure to address a looming deportation threat against migrant nursing support workers. The post ‘Victory’ as visa protections granted for nursing support workers appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-12T02:08:53+09:00"
+   },
+   {
+    "title": "Caring for justice-involved patients, from a nurse who was one",
+    "link": "https://www.myamericannurse.com/caring-for-justice-involved-patients-from-a-nurse-who-was-one/",
+    "summary": "Handcuffs tell you someone is in custody. They don’t tell you whether that person is frightened, in pain, embarrassed, or struggling to ask for help. The first thing I notice isn’t the handcuffs. It’s the way patients under guard often scan the room before speaking, measuring what feels safe to say ",
+    "source": "American Nurse Journal",
+    "lang": "en",
+    "published": "2026-12-12T01:20:55+09:00"
+   },
+   {
+    "title": "Wales latest to announce care closer to home ambitions",
+    "link": "https://www.nursingtimes.net/community-nursing/wales-latest-to-announce-care-closer-to-home-ambitions-11-12-2026/",
+    "summary": "A new 10-year plan for the NHS in Wales will focus on shifting care into the community and better preventative care, the Welsh Government has announced. The post Wales latest to announce care closer to home ambitions appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-12T00:11:43+09:00"
+   },
+   {
+    "title": "When simulation becomes survival: The power of CPR",
+    "link": "https://www.myamericannurse.com/when-simulation-becomes-survival-the-power-of-cpr/",
+    "summary": "On July 22, I renewed my Basic Life Support (BLS) certification—about 2 months after resuscitating a man at my local tennis club. Sitting in the recertification class, going through the familiar motions of chest compressions and automated external defibrillator (AED) pad placement, I couldn’t help b",
+    "source": "American Nurse Journal",
+    "lang": "en",
+    "published": "2026-12-12T00:06:53+09:00"
+   },
+   {
+    "title": "Interest in nursing courses rises but mature students dwindle",
+    "link": "https://www.nursingtimes.net/education-and-training/interest-in-nursing-courses-rises-but-mature-students-dwindle-11-12-2026/",
+    "summary": "The number of students accepted onto nursing courses in the UK has grown in the last year in all countries except Wales, new data has shown. The post Interest in nursing courses rises but mature students dwindle appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-11T21:57:35+09:00"
+   },
+   {
+    "title": "Our investment in you: nursing careers at HCA Healthcare UK",
+    "link": "https://www.nursingtimes.net/hospital-nursing/our-investment-in-you-nursing-careers-at-hca-healthcare-uk-11-12-2026/",
+    "summary": "For nurses looking to build rewarding, impactful and progressive careers, finding the right environment is essential. It’s not only about where you work today, but where your career can take you tomorrow. The post Our investment in you: nursing careers at HCA Healthcare UK appeared first on Nursing ",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-11T20:54:51+09:00"
+   }
+  ],
+  "ni": [
+   {
+    "title": "휴이노, '메모큐' 고정형 게이트웨이 제조신고 완료",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=424101",
+    "summary": "휴이노가 실시간 환자 모니터링 솔루션 '메모큐'에 병상용 고정형 게이트웨이를 추가하며 제품 구성을 확대했다. 환자 이동 특성과 의료기관별 병동 운영 환경에 따른 선택지를 넓혀 원내 환자 모니터링 시장 경쟁력을 강화한다는 전략이다. 휴이노는 메모큐(MEMO CUE)에 새롭게 추가되는 고정형 게이트웨이 모델 'MEMO Link ES'에 대한 한국의료기기안전정보원 의료기기 제조신고를 지난 9일 완료했다고 14일 밝혔다. MEMO Link ES(모델명 PLA-G01ES)는 1등급 유헬스케어 게이트웨이(A90010.01)로, 의료기기에서 측",
+    "source": "메디파나뉴스",
+    "lang": "ko",
+    "published": "2026-12-14T17:44:51+09:00"
+   },
+   {
+    "title": "한미약품, 퇴직 임직원 개인정보 유출…주민번호·계좌번호 등",
+    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81675",
+    "summary": "[히트뉴스=이우진 기자] 한미약품그룹을 노린 사이버 공격으로 고객에 이어 퇴직 임직원의 개인정보까지 외부로 빠져나간 것으로 확인됐다.14일 한미약품 측은 '개인정보 유출 안내 및 사과' 공지를 통해 지난 10일 오전 3시께 외부 비인가자가 비정상적인 시스템 호출로 회사 시스템에 무단 접근해 개인정보가 담긴 문서를 외부로 유출했으며 회사는 이튿날인 11일 유출 사실을 확인했다고 밝혔다.유출됐을 가능성이 있는 항목은 성명, 전화번호, 성별, 생년월일, 이메일, 소속, 직위, 주소, 주민등록번호, 면허번호, 건강·의료정보, 거래 금액,",
+    "source": "히트뉴스",
+    "lang": "ko",
+    "published": "2026-12-14T17:31:59+09:00"
+   },
+   {
+    "title": "Is This the DEA Rule that Telemedicine Advocates Have Been Waiting For?",
+    "link": "https://medcitynews.com/2026/12/is-this-the-dea-rule-that-telemedicine-advocates-have-been-waiting-for/",
+    "summary": "The DEA’s permanent telehealth prescribing rule is a major win for advocates, although some concerns remain about its implementation and impact on patient access. The post Is This the DEA Rule that Telemedicine Advocates Have Been Waiting For? appeared first on MedCity News .",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-14T11:49:22+09:00"
+   },
+   {
+    "title": "한의원 혈액검사 위탁 기준 마련하라…한의협, 고시 개정 요구",
+    "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045432",
+    "summary": "한의계가 한의원에서도 간기능검사 등 검체검사를 외부 기관에 맡길 수 있도록 기준을 마련해 달라고 요구하고 나섰다. 정부가 검체검사 위·수탁과 검사료 지급체계를 개편하면서 한의원을 적용 대상에서 뺐다는 이유에서다.대한한의사협회는 지난 11일 성명을 내고 보건복지부가 검체검사 위·수탁 계약 신고와 검사료 구분 지급 등 관련 제도를 정비하면서 한의원의 검체검사 위탁 가능 범위와 구체적인 의뢰·청구 기준을 제시하지 않았다고 지적했다.한의원도 의료법 제3조에 따른 의원급 의료기관이자 국민건강보험법 제42조에 따른 요양기관이며 현행 '검체검사",
+    "source": "청년의사",
+    "lang": "ko",
+    "published": "2026-12-14T11:27:29+09:00"
+   },
+   {
+    "title": "Morning Headlines 12/14/26",
+    "link": "https://histalk2.com/2026/12/13/morning-headlines-12-14-26/",
+    "summary": "Kaiser Permanente nurses give notice they plan to hold two-day strike over unsafe AI Kaiser Permanente nurses at 22 California locations will stage a two-day strike later this month over the company’s failure to meet ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-14T07:26:29+09:00"
+   },
+   {
+    "title": "Monday Morning Update 12/14/26",
+    "link": "https://histalk2.com/2026/12/13/monday-morning-update-12-14-26/",
+    "summary": "Top News An internal Oracle memo that Rep. Mark Takano entered into the House Committee on Veterans’ Affairs hearing record argues that Oracle is a better choice than Epic for the VA’s EHR modernization project. ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-14T00:40:13+09:00"
+   },
+   {
+    "title": "In Consumer Telehealth, the Most Important Line Is One Patients Never See",
+    "link": "https://medcitynews.com/2026/12/in-consumer-telehealth-the-most-important-line-is-one-patients-never-see/",
+    "summary": "The hard part is no longer convincing consumers but building the infrastructure to support them, and the most important piece of that infrastructure is one the patient never sees: the line between the business and the clinical decision. The post In Consumer Telehealth, the Most Important Line Is One",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-13T23:53:00+09:00"
+   },
+   {
+    "title": "Pinnacle Medicines Takes Its Oral Peptide Push Public in Reverse Merger With Artiva",
+    "link": "https://medcitynews.com/2026/12/pinnacle-medicines-artiva-reverse-merger-oral-peptide-macrocyclic-tslp-asthma-copd-artv/",
+    "summary": "Along with the merger with Artiva Biosciences, Pinnacle Medicines will raise $190 million in a private placement. The company will apply the capital toward clinical development of its pipeline of internally discovered and developed oral peptides addressing targets validated by injectable biologic dr",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-12T10:11:54+09:00"
+   }
+  ]
+ },
+ "papers": [
+  {
+   "title": "Application of digital health interventions in bladder cancer care: A scoping review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180587/",
+   "journal": "Digital health",
+   "authors": "Wu X, Chen M, Chen L 외",
+   "pubdate": "2026 Dec 7"
+  },
+  {
+   "title": "A bibliometric analysis of nursing simulation education research: Louvain community detection in keyword networks.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180305/",
+   "journal": "Journal of professional nursing : official journal of the American Association of Colleges of Nursing",
+   "authors": "Ryu D",
+   "pubdate": "2026 Oct 7"
+  },
+  {
+   "title": "Competency-based nursing education at a higher education inflection point: A strategic response to demographic, workforce, and market disruption.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180281/",
+   "journal": "Journal of professional nursing : official journal of the American Association of Colleges of Nursing",
+   "authors": "Smith S, Hallowell S",
+   "pubdate": "2026 Sep 7"
+  },
+  {
+   "title": "Supporting clinical adjunct faculty in implementing the AACN essentials: Development and validation of the FRAME Guide.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180274/",
+   "journal": "Journal of professional nursing : official journal of the American Association of Colleges of Nursing",
+   "authors": "Salguero R, Hunt K, Schuler M",
+   "pubdate": "2026 Aug 31"
+  },
+  {
+   "title": "Generative AI in professional nursing education: Implications for learning, assessment, clinical preparation, and AI literacy.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180270/",
+   "journal": "Journal of professional nursing : official journal of the American Association of Colleges of Nursing",
+   "authors": "Ibrahim FM, Shahrour G",
+   "pubdate": "2026 Sep 2"
+  },
+  {
+   "title": "Competency-based assessment in simulation-based education: Practical applications for faculty with AI support.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180267/",
+   "journal": "Journal of professional nursing : official journal of the American Association of Colleges of Nursing",
+   "authors": "Rutherford-Hemming T",
+   "pubdate": "2026 Aug 31"
+  },
+  {
+   "title": "Current approaches to nursing informatics education: Implications for curriculum, assessment, and clinical judgment.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180262/",
+   "journal": "Journal of professional nursing : official journal of the American Association of Colleges of Nursing",
+   "authors": "Muehlbauer MK, Calonder S, Husson N 외",
+   "pubdate": "2026 Aug 28"
+  },
+  {
+   "title": "Interprofessional collaboration training in nursing through technology-enhanced learning methods: A scoping review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43180248/",
+   "journal": "Journal of professional nursing : official journal of the American Association of Colleges of Nursing",
+   "authors": "Wong JS, Cheung J, Chow PP 외",
+   "pubdate": "2026 Aug 6"
+  },
+  {
+   "title": "Maternal factors and neonatal intensive care unit admission: development and preliminary evaluation of a Mamdani-type fuzzy inference system.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43179843/",
+   "journal": "Journal of pediatric nursing",
+   "authors": "Ünal E, Lekesiz Ö",
+   "pubdate": "2026 Dec 12"
+  },
+  {
+   "title": "Prospective real-world evaluation of large language model-assisted triage compared with nurse assessment and expert adjudication.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43179822/",
+   "journal": "International emergency nursing",
+   "authors": "Taş O, Yorgun M",
+   "pubdate": "2026 Dec 12"
+  }
+ ]
+}
