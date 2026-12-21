@@ -1,15 +1,151 @@
 {
- "date": "2026-12-20",
- "generatedAt": "2026-12-20T08:41:57.815388+09:00",
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T09:07:23.035431+09:00",
  "articles": {
   "ai": [
    {
-    "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
-    "link": "https://www.aitimes.com/news/articleView.html?idxno=218650",
-    "summary": "미국 연방항공청(FAA)이 AI에 항공교통 관제 업무 일부를 맡기고 예외적인 상황에서만 인간이 개입하는 방안을 추진 중인 것으로 알려졌다. 그러나 이미 도입한 AI 시스템이 잘못된 항로를 추천하는 등 승객들의 안전을 위협하고 있으며, 자칫 항공기 간 충돌 사고로 이어질 수 있다는 내부 고발이 나왔다.뉴욕타임스(NYT)는 18일(현지시간) 전·현직 정부 관계자와 내부 회의 참석자 등의 말을 인용, 브라이언 베드퍼드 FAA 청장이 AI에 항공관제 업무 일부를 맡기는 방안을 적극 추진하고 있다고 전했다.이에 따르면 크리스 윌뱅크스 FAA",
+    "title": "주호시스템즈, 행정안전부 '2027~2028 안전한-TV 민간 클라우드 서버 임차 사업 수주",
+    "link": "https://www.etnews.com/20261218000387",
+    "summary": "AI 클라우드 및 IT 인프라 전문기업 주식회사 주호시스템즈(대표이사 이경렬)가 조달청 나라장터를 통해 발주된 행정안전부 주관 '2027~2028 안전한-TV 민간 클라우드 서버 임차 사업을 수주했다고 밝혔다. 이번 사업은 행정안전부가 운영하는 대국민 재난·안전 전문 인터넷 방송 플랫폼 '안전한-TV'의 안정적인 서비스 제공을 위해 고성능 민간 클라우드 서버 인프라를 임차하고 체계적인 운영 및 관리 환경을 조성하는 프로젝트다. 행정안전부의 '안",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-21T09:00:00+09:00"
+   },
+   {
+    "title": "인스웨이브, PC 이어 모바일까지…국세청 '홈택스 앱' 개편 솔루션 공급",
+    "link": "https://www.etnews.com/20261221000014",
+    "summary": "인공지능(AI)·디지털 전환(DX) 전문기업 인스웨이브(대표 어세룡)는 국세청이 지난 10일 정식 개통한 홈택스 앱 모바일 개편에 사용자 인터페이스(UI/사용자 경험(UX) 개발 플랫폼 웹스퀘어 AI(WebSquare AI)와 모바일 플랫폼 W-하이브리드(W-Hybrid)를 공급하며 안정적인 개통에 힘을 보탰다고 21일 밝혔다. 지난해 PC 홈택스 고도화 1단계에 이어 모바일 홈택스까지 인스웨이브의 웹 표준 플랫폼이 맡게 됐다. 국세청에 따르면",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-21T08:54:40+09:00"
+   },
+   {
+    "title": "삼성전자, CES 2027서 차세대 AI TV 예고…'더 퍼스트 룩' 영상 공개",
+    "link": "https://www.etnews.com/20261221000006",
+    "summary": "삼성전자가 내년 1월 열리는 CES 2027에서 차세대 TV 출시를 예고했다. 삼성전자는 21일 'TV의 다음 시대를 열다(The next era of TV begins)'를 주제로 한 '더 퍼스트 룩(The First Look) 2027' 예고 영상을 공개했다. 총 27초 분량의 영상은 삼성전자가 50여년간 선보인 주요 TV 제품의 변천사를 담았다. 1973년 트랜지스터식 흑백 TV를 시작으로 1977년 첫 컬러 TV, 2006년 디자인을 강",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-21T08:24:54+09:00"
+   },
+   {
+    "title": "美 상원, NDAA 부결 속 '반도체 수출통제 패키지' 만장일치 단독 통과",
+    "link": "https://www.etnews.com/20261221000003",
+    "summary": "미국 상원이 20일(현지 시각) 새벽, 의회가 첨단 인공지능(AI) 반도체 수출에 직접 개입하고 해외로 팔린 칩의 이동 경로를 추적할 수 있도록 하는 '수출통제 현대화법(Export Control Modernization Act)'을 만장일치로 통과시켰다. 엔비디아 젠슨 황 최고경영자(CEO)의 스캔들과 맞물려 AI 반도체의 대중국 밀수 의혹이 커지자, 미 의회가 초당적 입법으로 고강도 빗장을 건 것이다. 법안의 핵심은 수출 허가부터 유통 전",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-21T07:26:38+09:00"
+   },
+   {
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-21T06:48:42+09:00"
+   },
+   {
+    "title": "美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권",
+    "link": "https://www.etnews.com/20261221000002",
+    "summary": "미국 연방상원이 중국의 첨단 인공지능(AI) 반도체와 관련 기술 접근을 차단하기 위한 수출통제 강화 법안을 통과시켰다. 중국에 대한 반도체 규제를 강화하는 동시에 동맹국에도 미국과 같은 수준의 통제를 요구하는 내용이 포함됐다. 법안이 하원까지 통과하면 중국에 장비와 소재를 공급하는 한국 반도체 소재·부품·장비(소부장) 업계와 중국 내 생산시설을 운영하는 삼성전자·SK하이닉스에도 영향이 미칠 것으로 예상된다. 블룸버그 통신, 워싱턴포스트(WP)",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-21T06:10:05+09:00"
+   },
+   {
+    "title": "US Senate passes new chip export controls",
+    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "summary": "The House could take up the bill on Monday.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-21T06:05:06+09:00"
+   },
+   {
+    "title": "보안 점검용 AI 도구가 해킹 무기로…글로벌 보안업계 비상",
+    "link": "https://www.etnews.com/20261221000001",
+    "summary": "기업의 보안 취약점을 찾아내기 위해 개발된 인공지능(AI) 해킹 도구가 사이버 범죄의 주요 수단으로 자리 잡은 것으로 확인됐다. 오픈소스로 공개된 AI 침투 테스트 도구가 해커들 사이에서 빠르게 확산하면서 전문 해커가 아니더라도 대규모 사이버 공격을 수행할 수 있는 환경이 만들어지고 있다. 월스트리트저널(WSJ)은 20일(현지시간) 중국 사이버보안업체 스렛북 연구원이 개발한 AI 기반 침투 테스트 도구 '아르텍스'가 전 세계 사이버 공격에 활용",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-21T06:03:06+09:00"
+   },
+   {
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-21T02:26:34+09:00"
+   },
+   {
+    "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+    "link": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+    "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, free",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-21T01:38:16+09:00"
+   },
+   {
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-21T01:10:00+09:00"
+   },
+   {
+    "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+    "link": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+    "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 202",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-21T01:03:37+09:00"
+   },
+   {
+    "title": "Tech companies are using terms of service to block independent AI tests",
+    "link": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+    "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software co",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-21T00:54:23+09:00"
+   },
+   {
+    "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+    "link": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+    "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustra",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-20T22:58:05+09:00"
+   },
+   {
+    "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+    "link": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+    "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won't start showing",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-20T22:38:00+09:00"
+   },
+   {
+    "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+    "link": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+    "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-20T22:15:42+09:00"
+   },
+   {
+    "title": "앤트로픽, 클로드에 월급 주고 은행 계좌 만들어주는 방안까지 논의",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+    "summary": "앤트로픽 내부에서 AI가 의식을 갖게 된다면 클로드에 월급을 지급하고 은행 계좌를 개설해 주는 방안까지 거론된 것으로 알려졌다. AI가 인간과 동등한 대우를 받을 자격이 있는지, 이를 개발한 기업은 어떤 도덕적 의무를 져야 하는지를 놓고 벌어진 논의다.파이낸셜타임스(FT)는 18일(현지시간) 사정에 정통한 소식통을 인용, 앤트로픽 직원들이 미래의 클로드를 인간 동료와 동등한 지위로 대우하는 여러 가상 시나리오를 논의했다고 전했다.이에 따르면 한 관계자는 클로드에 급여를 지급하는 방안을 제시했으며, 또 다른 관계자는 은행 계좌를 개설",
     "source": "AI타임스",
     "lang": "ko",
-    "published": "2026-12-20T07:52:22+09:00"
+    "published": "2026-12-20T19:57:17+09:00"
+   },
+   {
+    "title": "\"AI가 수행한 과학 연구, 인간과 AI가 직접 검증한다\"…UC버클리, 개방형 연구 표준 플랫폼 오픈소스로",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43327",
+    "summary": "과학적 가설 수립부터 실험 설계, 데이터 분석, 논문 작성까지 인공지능(AI)의 역할이 확대되면서 연구 결과의 신뢰성과 재현성을 어떻게 확보할 것인가가 과학계의 핵심 과제로 부상하고 있다. 특히 에이전틱 AI가 과학 연구의 생산성을 높이는 속도만큼 인간과 AI가 연구 결과를 검증할 수 있는 기술적 인프라의 중요성도 커지고 있다.미국 캘리포니아대학교 버클리(UC Berkeley) 산하 버클리 데이터과학연구소(Berkeley Institute for Data Science, BIDS)는 18일(현지시간) AI 기반 과학 연구의 투명성과",
+    "source": "인공지능신문",
+    "lang": "ko",
+    "published": "2026-12-20T18:25:59+09:00"
    },
    {
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -26,160 +162,160 @@
     "source": "TechCrunch AI",
     "lang": "en",
     "published": "2026-12-20T05:05:57+09:00"
-   },
-   {
-    "title": "OpenAI's AI agents took on more research decisions while humans lost track",
-    "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-    "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-12-20T03:46:58+09:00"
-   },
-   {
-    "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-    "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-    "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch. The article OpenAI launches Skydive to le",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-12-19T23:30:32+09:00"
-   },
-   {
-    "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-    "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-    "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for produc",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-12-19T23:17:14+09:00"
-   },
-   {
-    "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-    "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-    "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, ",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-12-19T21:48:12+09:00"
-   },
-   {
-    "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
-    "link": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
-    "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never m",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-12-19T21:41:16+09:00"
-   },
-   {
-    "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-    "link": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-    "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehav",
-    "source": "The Decoder",
-    "lang": "en",
-    "published": "2026-12-19T21:31:48+09:00"
-   },
-   {
-    "title": "AI가 키운 '디지털 출처 증명' 시장…2033년 22조원으로 커진다",
-    "link": "https://www.etnews.com/20261219000057",
-    "summary": "디지털 콘텐츠의 제작·수정 이력을 확인하는 '디지털 출처 증명' 시장이 빠르게 성장하고 있다. 생성형 인공지능(AI) 확산으로 딥페이크와 AI 생성물이 늘어나면서 단순히 가짜 콘텐츠를 탐지하는 데에서 나아가 원본의 출처와 AI 학습·활용 이력까지 추적하려는 수요가 확대된다. 한국저작권위원회 비즈니스 인사이트에 따르면 글로벌 디지털 출처 증명 시장은 올해 42억달러(약 5조6000억원)에서 2033년 169억달러(약 22조6000억원) 규모로 성",
-    "source": "전자신문 SW·AI",
-    "lang": "ko",
-    "published": "2026-12-19T16:34:41+09:00"
-   },
-   {
-    "title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고",
-    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43319",
-    "summary": "세계 인구 약 20억명이 여전히 인터넷조차 이용하지 못하는 가운데 인공지능(AI)은 인간의 지시를 수행하는 도구를 넘어 스스로 판단하고 행동하는 에이전틱 AI로 진화하고 있다. 기술 발전의 혜택이 특정 국가와 기업에 집중되지 않고 인류 공동의 발전으로 이어지기 위해서는 디지털 인프라의 불평등 해소와 공평한 AI 접근성 확보가 국제사회의 핵심 과제로 부상하고 있다.도린 보그단 마틴(Doreen Bogdan-Martin) 국제전기통신연합(ITU) 사무총장은 18일(현지시간) 공식 메시지를 통해 AI 에이전트의 자율성 확대와 디지털 연결",
-    "source": "인공지능신문",
-    "lang": "ko",
-    "published": "2026-12-19T12:02:02+09:00"
-   },
-   {
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-    "source": "TechCrunch AI",
-    "lang": "en",
-    "published": "2026-12-19T08:43:27+09:00"
-   },
-   {
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "source": "TechCrunch AI",
-    "lang": "en",
-    "published": "2026-12-19T07:19:44+09:00"
-   },
-   {
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-    "source": "TechCrunch AI",
-    "lang": "en",
-    "published": "2026-12-19T05:48:26+09:00"
-   },
-   {
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "source": "TechCrunch AI",
-    "lang": "en",
-    "published": "2026-12-19T01:00:00+09:00"
-   },
-   {
-    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-    "source": "Google AI 블로그",
-    "lang": "en",
-    "published": "2026-12-19T01:00:00+09:00"
-   },
-   {
-    "title": "The Download: Changing Hollywood’s longevity narrative",
-    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went",
-    "source": "MIT Technology Review",
-    "lang": "en",
-    "published": "2026-12-18T22:10:00+09:00"
-   },
-   {
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "link": "https://openai.com/index/human-oversight-of-ai-research",
-    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "source": "OpenAI 뉴스",
-    "lang": "en",
-    "published": "2026-12-18T20:30:00+09:00"
-   },
-   {
-    "title": "Why people aren’t always on board with longevity research",
-    "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’l",
-    "source": "MIT Technology Review",
-    "lang": "en",
-    "published": "2026-12-18T19:00:00+09:00"
-   },
-   {
-    "title": "The shocking methane math of the data center boom",
-    "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google,",
-    "source": "MIT Technology Review",
-    "lang": "en",
-    "published": "2026-12-18T19:00:00+09:00"
    }
   ],
   "it": [
    {
-    "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
-    "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
-    "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-12-20T08:30:00+09:00"
+    "title": "삼성 QD-OLED, 밝기 높여도 선명한 색 구현…UL 검증 통과",
+    "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411488",
+    "summary": "[테크월드=박규찬 기자] 삼성디스플레이의 QD-OLED가 글로벌 인증 기업 UL 솔루션즈(UL Solutions)의 ‘퀀텀 크로마(QuantumChroma)’ 검증을 통과하며 차별화된 색 표현 기술력을 입증했다.삼성디스플레이는 최근 TV와 모니터용 QD-OLED 패널을 대상으로 진행된 UL 솔루션즈의 퀀텀 크로마 검증에서 4개 평가 항목 모두 기준을 웃도는 성능을 기록했다고 21일 밝혔다.퀀텀 크로마는 디스플레이의 종합적인 컬러 표현 능력을 평가하는 검증 프로그램이다. 색상 자체의 밝기를 나타내는 컬러 휘도(Color Luminan",
+    "source": "테크월드뉴스",
+    "lang": "ko",
+    "published": "2026-12-21T09:04:34+09:00"
    },
    {
-    "title": "오픈AI, 영업 이어 마케터 겨냥 서비스로도 확장...챗GPT 포 마케팅 공개",
-    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724003",
-    "summary": "[디지털투데이 황치규 기자]오픈AI가 마케팅 부서를 겨냥한 서비스 '챗GPT 포 마케팅(ChatGPT for Marketing)'을 출시했다고 애드위크가 18일(현지시간) 보도했다.보도에 따르면 마케팅팀은 챗GPT 포 마케팅은 사용자들이 시장 조사를 하고 캠페인 기획서를 쓸 수 있도록 지원한다. 이메일과 광고, 영상 초안도 작성할 수 있다. 조사, 기획, 디자인, 영상, 이메일 분야에 걸쳐 50개 가까운 외부 도구들과도 연결된다.사용자가 브랜드 가이드라인과 템플릿, 타깃 고객 정보, 과거 작업물을 올리면 챗GPT는 이를 브랜드 프로",
+    "title": "씨티 \"2027년 암호화폐 ETF 돈줄 끊긴다\"…비트코인·이더리움 목표가는",
+    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724045",
+    "summary": "[디지털투데이 홍진주 기자] 씨티그룹이 2027년 암호화폐 상장지수펀드(ETF)의 순유입이 사실상 중단될 것으로 전망했다. 양자컴퓨팅과 인공지능(AI)이 기존 암호화 기술을 약화시킬 수 있다는 우려가 기관투자자들의 신뢰를 흔들고 있다는 분석이다. 다만 비트코인과 이더리움 가격은 현재보다 반등할 것으로 예상했다.18일(현지시간) 블록체인 매체 크립토폴리탄에 따르면, 씨티는 최근 투자 메모에서 비트코인의 12개월 목표가를 7만2597달러, 이더리움을 2453달러로 제시했다. 이는 당시 종가와 비교해 각각 약 62%, 71% 높은 수준이",
     "source": "디지털투데이",
     "lang": "ko",
-    "published": "2026-12-20T08:24:35+09:00"
+    "published": "2026-12-21T09:03:33+09:00"
+   },
+   {
+    "title": "The year AI got better, and the backlash got worse",
+    "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-21T08:34:02+09:00"
+   },
+   {
+    "title": "대화 기억하고 먼저 말 거는 버추얼 펫…엔트레씨 ‘펫비’ 출시",
+    "link": "https://zdnet.co.kr/view/?no=20261220232824",
+    "summary": "[지디넷코리아]엔트레씨가 반려동물 플랫폼 서비스 '펫비(Petbbi)'를 구글 플레이스토어·애플 앱스토어에 정식 출시했다. 펫비는 실제 반려동물 사진으로 자신만의 버추얼 펫을 만들고, 대화·상호작용을 비롯해 콘텐츠 제작·추억 기록·이용자 간 커뮤니티를 한데 연결한 서비스다.21일 회사에 따르면, 펫비는 단순한 이미지 생성이나 일회성 대화에 머물지 않고 버추얼 펫이 이용자와 지속적으로 관계를 이어가는 것이 핵심이다. 반려동물을 키우지 않는 이용자도 200여종의 강아지·고양이 시스템 펫을 활용할 수 있다. 주요 기능은 ▲AI로 버추얼 ",
+    "source": "ZDNet Korea",
+    "lang": "ko",
+    "published": "2026-12-21T08:30:01+09:00"
+   },
+   {
+    "title": "해상풍력 입찰 산업 마중물 되나…유니슨 대형 터빈 국산화 도전",
+    "link": "https://www.etnews.com/20261218000266",
+    "summary": "정부가 추진 중인 2026년 하반기 해상풍력 경쟁입찰이 국산 터빈 기술 발전 등 국내 산업 생태계를 강화하는 발판이 될 지 주목된다. 국내 기업이 개발한 10메가와트(MW)급 대형 풍력터빈이 입찰에 포함됐다. 업계에 따르면 정부가 추진한 하반기 해상풍력 고정가격계약 경쟁입찰이 지난 10일 접수를 마감했다. 이번 입찰은 지난 6월 발표한 '해상풍력 중장기 입찰 로드맵'에 따른 첫 입찰이다. 물량은 총 2.2기가와트(GW) 규모로 공고됐다. 해상풍",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-21T08:30:00+09:00"
+   },
+   {
+    "title": "Which automakers are planning to use CarPlay Ultra?",
+    "link": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
+    "summary": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car's infotainment touchscreen and its instrument cluster.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-21T08:30:00+09:00"
+   },
+   {
+    "title": "Why Windows updates take so long (and how to make the next one faster)",
+    "link": "https://www.engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster/",
+    "summary": "Tired of Windows updates interrupting your workday? Learn how to optimize your settings, schedule restarts, and speed up your download times.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-21T08:00:00+09:00"
+   },
+   {
+    "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+    "link": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+    "summary": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-21T07:30:00+09:00"
+   },
+   {
+    "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+    "link": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+    "summary": "Apple's AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here's what it means and how you can find it.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-21T07:00:00+09:00"
+   },
+   {
+    "title": "“가족의 죽음을 상상해 보세요”…中 심리치유 업체, 공포 자극해 수백만원 뜯었다",
+    "link": "https://www.etnews.com/20261218000427",
+    "summary": "중국에서 심리 치유를 내세운 일부 업체가 가족의 죽음을 상상하게 하거나 비과학적인 이론을 앞세워 고객의 불안감을 부추긴 뒤 거액을 받고 있어 논란이다. 18일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)에 따르면 중국 관영 중앙TV(CCTV)는 심리 치유 기관에서 임의로 비용을 청구하고 검증되지 않은 서비스를 제공한다는 제보를 받고 이달 초 잠입 취재에 나섰다. 취재 과정에서 드러난 사례 중 하나는 중국 서북부 산시성 저우즈현에서 진행된 심",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-21T06:00:00+09:00"
+   },
+   {
+    "title": "70kg 짐 싣고 시속 36km 질주 …'바퀴 달린 中 산업용 로봇'",
+    "link": "https://www.etnews.com/20261218000262",
+    "summary": "무거운 짐을 싣고 바퀴 달린 네 다리로 거친 지형을 누비는 로봇이 등장했습니다. 중국 로봇 기업 딥로보틱스는 지난 16일(현지시간) 산업용 로봇 '링크스 P50'을 공개했습니다. 회사 측에 따르면 이 로봇의 최고속도는 시속 36km를 넘습니다. 70kg의 짐을 실은 상태에서 한 번 충전으로 최대 30km를 이동하거나 최대 4시간 작동할 수 있으며, 짐이 없으면 최대 40km 또는 6시간까지 운용할 수 있습니다. 방진·방수 설계를 갖춰 수심 최대",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-21T06:00:00+09:00"
+   },
+   {
+    "title": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+    "link": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+    "summary": "There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-21T06:00:00+09:00"
+   },
+   {
+    "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+    "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+    "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-21T05:30:00+09:00"
+   },
+   {
+    "title": "The Verge’s 2026 holiday gift guide",
+    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-21T03:00:23+09:00"
+   },
+   {
+    "title": "전장에 나타난 레트로 전술? 러시아군 '기마병' 포착",
+    "link": "https://www.etnews.com/20261218000403",
+    "summary": "드론이 전장을 지배하는 가운데 러시아군이 말을 타고 이동하는 모습이 공개됐습니다. 지난 11일(현지시간) 우크라이나군 제42독립기계화여단이 공개한 영상에는 러시아군 병사 4명이 말을 타고 눈밭을 가로지르는 모습이 담겼습니다. 러시아군은 이동 중 한 명이 말을 잃으면서 두 명이 말 한 마리에 함께 올라타기도 했습니다. 외신들은 러시아군의 말 활용 배경으로 진흙 등 험지에서 차량이나 오토바이를 대신할 수 있다는 점을 꼽았습니다. 연료가 필요 없고",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-20T22:30:00+09:00"
+   },
+   {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-20T20:59:15+09:00"
+   },
+   {
+    "title": "“아빠는 계속, 더 일할 수 있잖아요”…취업 못하는 자식들 하소연 듣게 생겼네",
+    "link": "https://www.etnews.com/20261220000109",
+    "summary": "한국의 정년연장 논의가 고령층의 고용 안정과 청년층의 일자리 확보라는 두 가지 정책 목표 사이에서 새로운 시험대에 올랐다. 인구 감소와 노동력 고령화에 대응하려면 숙련 인력의 근무 기간을 늘려야 하지만, 기업의 고용 여력이 제한된 상황에서 기존 근로자의 퇴직 시점을 늦추면 청년층 신규 채용이 위축될 수 있기 때문이다. 정년연장에 따른 고용 변화는 제조업에서 특히 크게 나타날 가능성이 있다. 연합뉴스가 국가데이터처 경제활동인구조사 마이크로데이터를",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-20T19:19:12+09:00"
+   },
+   {
+    "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
+    "link": "https://www.etnews.com/20261220000108",
+    "summary": "외국인 투자자의 한국 주식 매도세가 장기화하면서 2026년 국내 증시의 방향을 결정할 핵심 변수로 외국인 자금의 복귀 여부가 부상했다. 인공지능(AI) 투자 수익성에 대한 의구심과 메모리 반도체 업황의 불확실성이 글로벌 투자자들의 위험 선호를 위축시키고 있다. 외국인의 매도 강도는 최근 약해졌지만, 본격적인 매수 전환을 기대하기에는 아직 이르다는 분석이 나온다. 20일 한국거래소에 따르면 외국인은 지난 4일부터 18일까지 유가증권시장에서 11거",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-20T19:18:50+09:00"
+   },
+   {
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-20T09:40:33+09:00"
    },
    {
     "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
@@ -188,152 +324,24 @@
     "source": "BBC Technology",
     "lang": "en",
     "published": "2026-12-20T08:05:29+09:00"
-   },
-   {
-    "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
-    "link": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
-    "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-12-20T08:00:00+09:00"
-   },
-   {
-    "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
-    "link": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-    "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-12-20T07:30:00+09:00"
-   },
-   {
-    "title": "[오티티세이]게임판 위 우정은 흔들리고, 그라운드 위 꿈은 자란다",
-    "link": "https://zdnet.co.kr/view/?no=20261218222755",
-    "summary": "[지디넷코리아]넷플릭스·쿠팡플레이·디즈니플러스·티빙·웨이브 등 주요 5대 OTT 신작, 오리지널 작품 중에서 주말 정주행 하기 좋은 기대작을 엄선했습니다. 오티티세이(OTT Says) 추천작과 함께 편안하고 즐거운 시간 되기를 바라겠습니다. [편집자주]넷플릭스는 브래드 버드 감독이 선보이는 복고풍 미래 도시 애니메이션 ‘레이 건’으로 색다른 모험을 펼친다. 디즈니플러스는 빠니보틀과 궤도가 뭉쳐 보드게임 한판 승부를 벌이는 리얼 버라이어티 ‘카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?’을 공개한다. 쿠팡플레이는 배두나와 가족들이",
-    "source": "ZDNet Korea",
-    "lang": "ko",
-    "published": "2026-12-20T07:03:50+09:00"
-   },
-   {
-    "title": "스페이스X '스타링크', 달리는 차에서도 쓴다…韓 B2C 시장 공략",
-    "link": "https://www.etnews.com/20261218000418",
-    "summary": "스페이스X가 저궤도 위성인터넷 '스타링크'의 주행 차량용 서비스를 한국에서도 시작한다. 지난해 12월 국내 시장에 진출한 지 1년 만이다. 오프라인 유통망 확대와 단말기·통신요금 할인에 이어 서비스 이용 범위를 넓히며 국내 일반 소비자(B2C) 시장 공략을 강화한다. 20일 업계에 따르면 스타링크 코리아는 이번 주 국내 가입자 대상 차량 주행 중 위성 인터넷 서비스를 개시한다. 서비스는 차량 지붕 등에 설치한 전용 위성안테나가 저궤도 위성과 실",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-12-20T07:00:00+09:00"
-   },
-   {
-    "title": "What's the difference between a power strip and a surge protector?",
-    "link": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/",
-    "summary": "Both power strips and surge protectors let you plug more things into an outlet, but only one protects from surges - no prizes for guessing which one it is.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-12-20T07:00:00+09:00"
-   },
-   {
-    "title": "Everything on your PS5 you can (and can't) store on a USB external drive",
-    "link": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive/",
-    "summary": "Games are bigger than ever, which means extra space for your PS5 is almost an inevitability. There's a limitation as to what you can play externally, though.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-12-20T06:30:00+09:00"
-   },
-   {
-    "title": "한국서 레이저 시술 받고 얼굴 퉁퉁 부었다는 대만 여배우…2주뒤 반전 결론",
-    "link": "https://www.etnews.com/20261219000060",
-    "summary": "한국에서 피부 레이저 시술을 받은 뒤 얼굴이 심하게 부어 피부 상태가 악화됐다고 밝힌 대만 여배우가 시간이 지나면서 오히려 피부가 좋아졌다는 뜻밖의 후기를 전했다. 17일 대만 매체 TVBS에 따르면 배우 양천희는 최근 현지 예능 프로그램 '11시 러차오뎬'에 출연해 한국에서 겪은 피부 시술 경험을 공개했다. 양천희는 지난해부터 거의 매달 한국을 방문해 피부 시술을 받아왔다. 이번에도 뮤직비디오 촬영을 앞두고 피부 상태를 개선하기 위해 모공 축",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-12-20T06:00:00+09:00"
-   },
-   {
-    "title": "네이버, '비즈니스 ID' 도입…로그아웃 없이 공동 계정 전환",
-    "link": "https://www.etnews.com/20261218000315",
-    "summary": "네이버가 개인 계정에서 로그아웃하지 않고 공동 계정으로 바로 전환할 수 있는 '비즈니스 아이디(ID)'를 신설했다. 개인 ID와 단체 ID를 오갈 때마다 다시 로그인해야 했던 불편을 덜려는 조치다. 기업이나 소상공인 등 여러 구성원이 함께 네이버 서비스를 이용하는 환경에서 계정 관리 편의성을 높이려는 조치다. 20일 업계에 따르면 네이버는 최근 기업·기관용 '비즈니스 ID 회원 계정'을 신설했다. 네이버 회원이 다른 회원들과 공동 사업 활동을",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-12-20T06:00:00+09:00"
-   },
-   {
-    "title": "사람 소변으로 키운 상추·토마토, 먹어도 괜찮을까?... 뜻밖의 연구 결과",
-    "link": "https://www.etnews.com/20261218000309",
-    "summary": "스페인 연구진이 남성용 소변기에서 수집한 소변을 비료로 가공해 채소를 재배한 결과, 인체에 미치는 건강상 위험이 매우 낮다는 연구 결과를 발표했다. 화학비료를 대체할 친환경 농업 기술로 활용될 수 있을지 주목된다. 17일(현지시간) 영국 데일리메일에 따르면 스페인 바르셀로나자치대학교(UAB) 환경과학기술연구소 공동 연구진은 생물학적으로 처리한 사람의 소변을 비료로 사용해 재배한 채소의 식품 안전성을 분석했다. 연구 결과는 국제학술지 '환경 기술",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-12-20T06:00:00+09:00"
-   },
-   {
-    "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
-    "link": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
-    "summary": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.",
-    "source": "Engadget",
-    "lang": "en",
-    "published": "2026-12-20T06:00:00+09:00"
-   },
-   {
-    "title": "Our favorite Installer things of 2026",
-    "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone ",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-12-20T03:42:05+09:00"
-   },
-   {
-    "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-    "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-    "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, ",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-12-20T03:00:18+09:00"
-   },
-   {
-    "title": "The Verge’s 2026 holiday gift guide for kids",
-    "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-    "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying […]",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-12-20T00:22:04+09:00"
-   },
-   {
-    "title": "8.5m 캣타워에 1800평 정원까지…'고양이 박물관' 등장",
-    "link": "https://www.etnews.com/20261217000493",
-    "summary": "벨기에에 초대형 고양이 박물관이 등장했습니다. 지난달 12일 브뤼셀 인근 아세에 문을 연 '캣랜드'는 약 1200평 규모로 22개의 테마 전시실을 갖췄습니다. 이 박물관은 고대 이집트의 고양이 미라부터 인터넷 밈으로 유명해진 고양이까지 시대별 고양이의 역사를 살펴볼 수 있습니다. 높이 8.5m의 초대형 캣타워가 설치됐으며, 약 1800평 규모의 야외 정원에서는 고양이들과 직접 교감할 수 있습니다. 현재 이곳에는 구조된 고양이 34마리가 생활하고",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-12-19T22:30:00+09:00"
-   },
-   {
-    "title": "靑 “韓 반도체 기업의 미국 투자는 경영상 판단…강제 아니다”",
-    "link": "https://www.etnews.com/20261219000062",
-    "summary": "청와대가 삼성전자와 SK하이닉스 등의 미국 반도체 투자는 정부가 약속한 3500억달러 규모의 대미투자와 별개라고 선을 그었다. 반도체 투자는 기업의 경영상 판단에 따라 결정되는 것으로 정부 차원의 추가 의무는 아니라는 취지다. 미국산 에너지 구매 역시 수요나 상황에 따라 결정할 사안이라고 밝혔다. 청와대 고위관계자는 18일(현지시간) 미국 플로리다주 팜비치 마러라고 리조트에서 열린 한미정상회담을 마친 뒤 취재진과 만나 “반도체 투자는 기업이 경",
-    "source": "전자신문 IT",
-    "lang": "ko",
-    "published": "2026-12-19T17:40:18+09:00"
-   },
-   {
-    "title": "The year AI got better, and the backlash got worse",
-    "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-12-19T14:56:32+09:00"
-   },
-   {
-    "title": "Of course AI can’t make GTA VI",
-    "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i",
-    "source": "The Verge",
-    "lang": "en",
-    "published": "2026-12-19T09:45:16+09:00"
    }
   ],
   "nurse": [
    {
-    "title": "간호사와 영상 상담한 뇌졸중 환자, 응급실 찾은 비율 낮아",
-    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=49024",
-    "summary": "뇌졸중 환자의 응급실 이용률이 가정간호 방식에 따라 3배 넘게 차이 났다는 연구 결과가 나왔다. 간호사와 영상으로 상담한 환자들은 의료진의 가정방문을 받은 환자들보다 응급실 이용률과 예정에 없던 외래 진료 예약 비율이 모두 낮았다.12월 19일 야세민 데미르 아브즈 튀르키예 아크데니즈대 간호대학 조교수 연구팀의 논문에 따르면 영상 상담을 받은 보호자들은 간호사에게 궁금한 점을 편하게 묻고 돌봄에 필요한 정보를 얻을 수 있었다고 답했다. 연구팀은 이 과정에서 보호자의 돌봄 역량이 향상된 점이 두 집단의 의료기관 이용 차이에 영향을 미",
+    "title": "[시민건강논평] 외국인 요양보호사 도입…사람만 바꾸면 돌봄 위기는 해결되나",
+    "link": "https://www.rapportian.com/news/articleView.html?idxno=243864",
+    "summary": "[라포르시안] 2024년부터 국내 대학 유학생이 요양보호사 자격을 취득하고 특정활동(E-7) 비자로 전환하는 것을 허용하는 시범사업을 시행한 후, 올해 3월 법무부와 보건복지부가 지정한 21개 ‘외국인 요양보호사 양성대학(요양 대학)’이 본격 운영에 들어갔다. 10월 기준 요양 대학 재학생은 907명이고, 이 중 베트남(41.2%)과 미얀마(24.8%) 출신이 3분의 2를 차지한다. 돌봄 인력 부족이 현실이 된 만큼 외국인 인력 도입 자체를 반대할 이유는 없다. 그러나 정부가 ‘기회’의 이름으로 불러들이는 동안 이들의 노동은 안전할",
+    "source": "라포르시안",
+    "lang": "ko",
+    "published": "2026-12-21T08:30:04+09:00"
+   },
+   {
+    "title": "병원 채용 연결한 대구달서센터…여성 취업지원 우수상",
+    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=49028",
+    "summary": "대구달서여성경력온센터가 병·의원과 경력보유여성의 취업을 연결한 사례로 정부 공모전 우수상 수상작에 선정됐다. 원무·행정 등으로 채용 직무를 넓히고 맞춤형 인력 추천과 인턴을 연계해 2년간 총 20명의 채용을 지원했다.성평등가족부는 여성경력온센터를 통한 여성 경제활동 지원 우수사례 33건을 선정했다고 12월 20일 밝혔다. 대구달서센터는 '개원 준비부터 채용까지, 병원과 경력보유여성을 잇다'로 구인처 발굴 분야 우수상에 선정됐다.센터는 병·의원에 인력 수요가 있어도 근무조건이 맞지 않아 경력보유여성의 취업으로 이어지기 어려운 문제를",
     "source": "간호사신문",
     "lang": "ko",
-    "published": "2026-12-19T20:00:04+09:00"
+    "published": "2026-12-20T15:36:54+09:00"
    },
    {
     "title": "12-Month Online FNP Programs",
@@ -432,14 +440,6 @@
     "published": "2026-12-18T18:20:04+09:00"
    },
    {
-    "title": "병협, 합동회의·송년회 개최…의료배상공제조합·가업상속공제 등 현안 공유",
-    "link": "https://www.rapportian.com/news/articleView.html?idxno=243845",
-    "summary": "[라포르시안] 대한병원협회(회장 유경하)는 지난 17일 더그랜드롯데 서울에서 제6차 상임고문·상임이사 및 시도병원회장 합동회의를 열고, 의료배상공제조합 설립 추진과 가업상속공제 관련 상속세 및 증여세법 개정안 통과 등 주요 회무 추진 현황을 공유했다고 18일 밝혔다.이날 회의에서는 ▲의료배상공제조합 설립 추진 ▲가업상속공제 적용 관련 상속세 및 증여세법 개정안 통과 ▲전담간호사 자격 인정체계 신설 관련 간호법 개정안 대응 ▲디지털헬스케어 리더십 아카데미 운영 ▲의료질평가 종별 분리평가 추진 등 병원계 주요 현안과 협회의 대응 활동이",
-    "source": "라포르시안",
-    "lang": "ko",
-    "published": "2026-12-18T14:46:00+09:00"
-   },
-   {
     "title": "서울부민병원, 간호·간병통합서비스 S등급 획득",
     "link": "http://www.khanews.com/news/articleView.html?idxno=254405",
     "summary": "서울부민병원(병원장 김성준)이 국민건강보험공단의 ‘2026년도 간호·간병통합서비스 성과평가’에서 최고 등급인 S등급을 획득했다. 서울부민병원은 총점 97.08점을 기록하며 전국 723개 평가 대상 기관 중 상위 5% 이내에 부여되는 S등급에 이름을 올렸다.특히 전체 병동을 간호·간병통합서비스로 운영하고 있는 점을 바탕으로 △간호·간병통합서비스 참여율 △특별수당 지급 및 인센티브 환류 이행실적 △환자안전 관련 지표 △교육전담간호사 배치 △간호필요도 교육 수료율에서 만점을 기록했다.간호·간병통합서비스는 보호자나 개인 간병인이 상주하지",
@@ -462,161 +462,121 @@
     "source": "메디컬옵저버",
     "lang": "ko",
     "published": "2026-12-18T10:56:05+09:00"
-   },
-   {
-    "title": "간호사 국시 ‘총점 60%·과목별 40%’ 합격기준 폐지 추진…2029년 컴퓨터 시험 전환",
-    "link": "https://www.hkn24.com/news/articleView.html?idxno=351957",
-    "summary": "[헬스코리아뉴스 / 임도이] 정부가 간호사 국가시험의 고정 합격기준 폐지와 2029년 컴퓨터 기반 시험(CBT) 도입을 추진한다. 인공지능(AI)과 첨단 스마트기기를 악용한 부정행위를 차단하고 국가시험의 전문성과 공정성을 높이겠다는 취지다.보건복지부는 17일 간호사 국가시험의 합격자 결정방법을 변경하는 내용의 ‘간호법 시행규칙 일부개정령안’을 입법예고하고 내년 1월 6일까지 의견수렴에 들어갔다.현행 간호사 국가시험은 전 과목 총점의 60% 이상, 과목별 40% 이상을 득점해야 합격할 수 있다. 개정안은 이 기준을 삭제하고 간호대학",
-    "source": "헬스코리아뉴스",
-    "lang": "ko",
-    "published": "2026-12-17T15:47:32+09:00"
    }
   ],
   "ni": [
    {
-    "title": "백신개발 100일 도전…프랑스, CDMO까지 역량 결집",
-    "link": "https://www.medipana.com/news/articleView.html?idxno=424612",
-    "summary": "미래 감염병에 대비한 글로벌 백신개발 경쟁이 연구개발을 넘어 원부자재 확보와 제조 역량을 결집하는 방향으로 전개되고 있다. 글로벌 위탁개발생산(CDMO) 기업 코든파마(CordenPharma)는 프랑스의 mRNA 백신 신속개발 프로젝트인 'FAR-M100' 컨소시엄에 합류했다고 최근 밝혔다. FAR-M100은 프랑스 정부가 1억유로 규모로 추진하는 국가 백신 연구사업의 4개 기술 프로젝트 중 하나로, 770만유로의 자금을 지원받는다. 새로운 병원체 확인 후 100일 이내에 백신 후보물질을 개발하는 것을 목표로 인공지능(AI)과 혁신",
+    "title": "로킷헬스케어, 삼성서울병원과 췌장암 예측 AI 개발",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=424648",
+    "summary": "로킷헬스케어(대표 유석환)가 인공지능(AI) 기반 췌장암 발생 및 재발 예측 모델 개발에 나선다. 로킷헬스케어는 삼성서울병원 간담췌외과 김홍범 교수 연구팀과 '췌장암 예측 AI 공동연구 계약'을 체결했다고 밝혔다. 이번 연구는 수술 전 췌관내 유두상 점액종양(IPMN)의 악성 진행 가능성을 예측하고, 수술 후에는 췌장암 재발 위험을 분석하는 양방향 AI 모델 구축을 목표로 한다. 이를 통해 의료진의 적정 수술 시점 판단과 환자별 맞춤형 치료 및 사후관리를 지원한다는 구상이다. 로킷헬스케어 AI Medical 사업부가 연구를 주도하며",
     "source": "메디파나뉴스",
     "lang": "ko",
-    "published": "2026-12-20T08:10:40+09:00"
+    "published": "2026-12-21T07:49:03+09:00"
    },
    {
-    "title": "\"신약개발, 시간과의 싸움 끝낸다\"… 빅파마, AI로 1~2년 단축",
-    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81858",
-    "summary": "[히트뉴스=방혜림 기자] 글로벌 빅파마들이 인공지능(AI)을 활용한 신약개발 속도를 높이기 위해 발빠르게 움직이고 있다. 이들은 AI 기반 시설을 구축하고 연구 협력을 체결하는 등 초기 개발 기간 단축과 연구 효율성 향상에 주력하고 있다.18일 관련 업계에 따르면 △브리스톨 마이어스 스퀴브(BMS) △노바티스 △머크 등은 신약 후보물질 평가에 AI 기술을 도입함으로써 신약 개발의 속도를 높이고 있다.BMS는 표적 단백질분해(TPD) 항암제 연구 확대를 위해 5억3000만달러(약 7100억원)를 투자해 샌디에이고에 AI 기반 연구개발",
+    "title": "24일 시행 비대면진료, 출발선 뒤에 남은 숙제들",
+    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81878",
+    "summary": "2020년 2월 코로나19 팬데믹에 대응하기 위해 한시적으로 허용됐던 비대면진료가 2023년 6월 시범 사업을 거쳐 오는 24일 크리스마스 이브에 정식 제도로 출발한다. 정부에 따르면 시범사업 기간인 2023년 6월부터 올해 5월까지 약 276만명의 환자가 730만건의 비대면진료를 이용했고, 의료기관 1만1185곳과 약국 1만6540곳이 참여했다. 보건복지부가 시행을 나흘 앞둔 20일 공개한 세부 실시기준에는 그동안 쏟아진 의료계·약계·산업계·환자단체의 요구를 절충한 흔적이 역력하다. 재진 환자의 처방일수 제한을 없애고 초진 예외처",
     "source": "히트뉴스",
     "lang": "ko",
-    "published": "2026-12-19T06:03:00+09:00"
+    "published": "2026-12-21T06:06:00+09:00"
    },
    {
-    "title": "Morning Headlines 12/18/26",
-    "link": "https://histalk2.com/2026/12/17/morning-headlines-12-18-26/",
-    "summary": "Ellipsis Health Raises $70 Million Series B to Build the AI Clinical Operating System for Continuous Care AI-powered care management company Ellipsis Health raises $70 million, bringing its total funding to $141 million. Veradigm Files ...",
+    "title": "Morning Headlines 12/21/26",
+    "link": "https://histalk2.com/2026/12/20/morning-headlines-12-21-26/",
+    "summary": "Users Unable to Access AdvancedMD Services AdvancedMD takes its systems offline to investigate an unspecified security concern. Rogue AI cripples UK banks and hospitals in Chatham House war game A simulated national emergency of rogue ...",
     "source": "HIStalk",
     "lang": "en",
-    "published": "2026-12-18T08:46:34+09:00"
+    "published": "2026-12-21T04:22:17+09:00"
    },
    {
-    "title": "Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug",
-    "link": "https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/",
-    "summary": "Airfield Bio’s lead drug candidate is a bispecific antibody designed to inhibit TSLP and IL-33 as a potential treatment for COPD. The startup’s Series A round was announced the day after GSK struck a deal to buy Clement Therapeutics and its bispecific antibody for the two targets in early clinical d",
+    "title": "Monday Morning Update 12/21/26",
+    "link": "https://histalk2.com/2026/12/20/monday-morning-update-12-21-26/",
+    "summary": "Top News AdvancedMD takes its systems offline as the company investigates an unspecified security concern. Its software is used by 65,000 providers in 14,000 practices. Reader Comments From Anonymous!: “Re: CDC. The CDC-managed nationwide immunization ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-21T01:55:06+09:00"
+   },
+   {
+    "title": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
+    "link": "https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/",
+    "summary": "Medical technology company Elucid raised an upsized $80M in Series D financing, backed by GE Healthcare and IAG Capital Partners. The money will further commercialize its FFR-IQ platform, which is an AI-powered imaging tool that helps physicians detect cardiovascular risks earlier. The post Elucid R",
     "source": "MedCity News",
     "lang": "en",
-    "published": "2026-12-18T07:47:36+09:00"
-   },
-   {
-    "title": "News 12/18/26",
-    "link": "https://histalk2.com/2026/12/17/news-12-18-26/",
-    "summary": "Top News Veradigm files its delayed 10-K annual report for 2025: revenue down 3%, EPS -$3.14 versus -$2.70. From the earnings call: Veradigm says that a material weakness in its revenue accounting controls remains unresolved. ...",
-    "source": "HIStalk",
-    "lang": "en",
-    "published": "2026-12-18T05:45:54+09:00"
-   },
-   {
-    "title": "EPtalk by Dr. Jayne 12/17/26",
-    "link": "https://histalk2.com/2026/12/17/eptalk-by-dr-jayne-12-17-26/",
-    "summary": "I recently updated my browser so that it no longer displays AI-powered results. I admit that I felt a bit old-school doing that, but I was tired of having to scroll through results that were ...",
-    "source": "HIStalk",
-    "lang": "en",
-    "published": "2026-12-17T23:13:56+09:00"
-   },
-   {
-    "title": "A Catalyst to Transform Ambulatory Care",
-    "link": "https://medcitynews.com/2026/12/a-catalyst-to-transform-ambulatory-care/",
-    "summary": "[Sponsored] Greenway Health CEO Richard Atkin said his business developed an AI-powered EHR called Novare that can serve as a catalyst to transform ambulatory care. The post A Catalyst to Transform Ambulatory Care appeared first on MedCity News .",
-    "source": "MedCity News",
-    "lang": "en",
-    "published": "2026-12-17T21:30:00+09:00"
-   },
-   {
-    "title": "Morning Headlines 12/17/26",
-    "link": "https://histalk2.com/2026/12/16/morning-headlines-12-17-26/",
-    "summary": "SuperDial raises$38.5M Series B SuperDial, which develops voice AI agents that automate payer-provider communications for insurance verification, prior authorization, and claims management, raises $38.5 million in Series B equity and debt. Brave Health Announces $9M ...",
-    "source": "HIStalk",
-    "lang": "en",
-    "published": "2026-12-17T11:57:36+09:00"
-   },
-   {
-    "title": "What Should Healthcare Leaders Learn from California’s New Workplace Violence Law?",
-    "link": "https://medcitynews.com/2026/12/what-should-healthcare-leaders-learn-from-californias-new-workplace-violence-law/",
-    "summary": "Under the new state law, hospitals will be required to implement automated weapons screenings and maintain security staffing at their main public entrance, emergency department entrance, and labor and delivery entrance. The post What Should Healthcare Leaders Learn from California’s New Workplace Vi",
-    "source": "MedCity News",
-    "lang": "en",
-    "published": "2026-12-17T08:45:00+09:00"
+    "published": "2026-12-20T23:08:00+09:00"
    }
   ]
  },
  "papers": [
   {
-   "title": "Implementation of an Integrated Monitoring Module and Nursing Quality Control Efficiency: A Single-Group Pre-Post Quasi-Experimental Study.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43213284/",
-   "journal": "Journal of nursing management",
-   "authors": "Wu G, Lin S, Huang X 외",
-   "pubdate": "2026"
+   "title": "Design and evaluation of a Socratic GPT to support clinical reasoning in nursing simulation debriefing.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217275/",
+   "journal": "Digital health",
+   "authors": "Yang FY, Chang LC, Chao LF",
+   "pubdate": "2026 Nov 4"
   },
   {
-   "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43212438/",
-   "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-   "authors": "McGrath K, Magen M, McCulley D 외",
-   "pubdate": "2026 Dec"
+   "title": "A formative mixed-methods usability and user experience study of a digital application to support children's preparation for hospital visits.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217263/",
+   "journal": "Digital health",
+   "authors": "Toivonen M, Pelander T, Siemionow J",
+   "pubdate": "2026 Dec 2"
   },
   {
-   "title": "Effects of generative AI modalities on nursing students' learning outcomes: A systematic review and meta-analysis of randomized controlled trials.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43211418/",
+   "title": "Clinical decision support systems and digital decision support technologies in hemodialysis care: A scoping review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217244/",
+   "journal": "Digital health",
+   "authors": "Song H, Huang L, Yao S 외",
+   "pubdate": "2026 Nov 6"
+  },
+  {
+   "title": "Digital health for monitoring patients receiving highly specialized hematologic therapies: A scoping review protocol.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217182/",
+   "journal": "Digital health",
+   "authors": "Falcón Cubillo M, Vega Coca MD, Pérez Moreno MA 외",
+   "pubdate": "2026 Nov 10"
+  },
+  {
+   "title": "Association between self-perceived nursing informatics competency and nurses' perceptions of current family-centered care practices in neonatal intensive care units in the West Bank: A cross-sectional study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217139/",
+   "journal": "Digital health",
+   "authors": "Ayed A",
+   "pubdate": "2026 Oct 26"
+  },
+  {
+   "title": "Academic stress, impulsivity, and loneliness in ChatGPT reliance among nursing students: A cross-sectional multigroup SEM study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43216455/",
    "journal": "Nurse education today",
-   "authors": "Ho MC, Tzeng YL, Chien SY 외",
+   "authors": "Elzeky MEH",
    "pubdate": "2026 Dec 16"
   },
   {
-   "title": "My Health: Poland's 2025 population-wide adult health check in Primary Care.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43211359/",
-   "journal": "Health policy (Amsterdam, Netherlands)",
-   "authors": "Biesiada A, Karaszewski M, Mastalerz-Migas A",
-   "pubdate": "2026 Dec 16"
-  },
-  {
-   "title": "Health Care Professionals' Experiences of Using AI Scribes: Systematic Review of Qualitative Research.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43211185/",
-   "journal": "Journal of medical Internet research",
-   "authors": "Hu X, Xu H, Guo J 외",
-   "pubdate": "2026 Dec 18"
-  },
-  {
    "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43211053/",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43216177/",
    "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-   "authors": "Xue D, Zhang G, Hu Y 외",
+   "authors": "Woodward J, Lindquist L",
    "pubdate": "2026 Dec"
   },
   {
-   "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43210523/",
-   "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-   "authors": "Chaugule S, Hsieh E, Thornell I",
-   "pubdate": "2026 Dec"
+   "title": "A sequential explanatory mixed-methods approach for evaluating mobile health tools in nursing education.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43214482/",
+   "journal": "MethodsX",
+   "authors": "Madayag RA, Policarpio BB",
+   "pubdate": "2026 Nov 26"
   },
   {
-   "title": "[Large language models in geriatrics and gerontology focusing on communication, care and nursing : State of research and perspective].",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43210291/",
-   "journal": "Zeitschrift fur Gerontologie und Geriatrie",
-   "authors": "Leist A, Wilbertz B",
-   "pubdate": "2026 Dec 18"
+   "title": "Development and psychometric evaluation of the Artificial Intelligence Competency Scale in nursing informatics specialists.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43214436/",
+   "journal": "International journal of nursing studies advances",
+   "authors": "Zhang B, Wang Q, Kwan RYC 외",
+   "pubdate": "2026 Nov 27"
   },
   {
-   "title": "Predictors of Therapy Intensity in Skilled Nursing Facilities After Medicare Payment Reform and During The COVID-19 Pandemic: A Machine Learning Analysis.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43209097/",
-   "journal": "Physical therapy",
-   "authors": "Prusynski R, Amaravadi H, Mroz TM 외",
-   "pubdate": "2026 Dec 17"
-  },
-  {
-   "title": "Diagnostic Accuracy and Intrinsic Validity of Self-report Screening Tools for Depression and Substance Use Disorders: A Prospective Triage Validation Study for Psychiatric Outpatients.",
-   "link": "https://pubmed.ncbi.nlm.nih.gov/43208846/",
-   "journal": "Annals of African medicine",
-   "authors": "Pereira DL, Qureshi AS, Jadhav PR 외",
-   "pubdate": "2026 Dec 18"
+   "title": "From information tools to clinical agents: A scoping review of the application of chatbots across the hereditary cancer counseling pathway.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43214242/",
+   "journal": "Digital health",
+   "authors": "Liu X, Yan H, Wang W 외",
+   "pubdate": "2026 Sep 28"
   }
  ]
 }
