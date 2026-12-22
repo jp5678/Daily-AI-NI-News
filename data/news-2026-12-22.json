@@ -1,0 +1,614 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T11:31:25.054892+09:00",
+ "articles": {
+  "ai": [
+   {
+    "title": "블랙스톤 투자 퓨트로닉, CES서 휴머노이드용 액추에이터 첫 공개",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218737",
+    "summary": "액추에이터·모션제어 전문 퓨트로닉이 내년 미국 라스베이거스에서 열리는 'CES 2027'에 참가해 차세대 휴머노이드 로봇용 액추에이터 라인업을 처음 공개한다고 22일 밝혔다.퓨트로닉은 자동차 산업에서 쌓은 정밀 구동·전자제어 기술을 바탕으로 로보틱스를 새 성장축으로 키운다는 전략이다.전시 제품은 유성 감속·하모닉 드라이브·사이클로이드 감속 액추에이터 제품군 등이다. 하모닉 드라이브는 정밀 제어에, 사이클로이드는 고부하 구동에 적합하다. 모터와 감속기, 제어기를 통합한 일체형 구조가 특징이다. 회사는 각 제품을 실제 휴머노이드 로봇에",
+    "source": "AI타임스",
+    "lang": "ko",
+    "published": "2026-12-22T11:22:57+09:00"
+   },
+   {
+    "title": "오픈AI, 내부 프런티어 AI 외부에 개방…‘보이저’ 발표, 첫 모델 ‘GPT-에이다’ 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43357",
+    "summary": "프런티어 인공지능(AI) 경쟁이 범용 모델의 성능 향상을 넘어 기존 기술로 해결하기 어려웠던 과학적·산업적 난제를 해결하는 단계로 진입하고 있다. 오픈AI가 내부 연구개발에 활용해 온 고성능 AI 모델을 외부 기업과 연구기관에 제한적으로 개방하며 새로운 기술 협력 생태계 구축에 나섰다.오픈AI(OpenAI)는 21일(현지시간) 기업 및 연구기관과 최첨단 AI 역량을 공유하고 새로운 기술을 공동 개발하는 프로그램 ‘오픈AI 보이저(OpenAI Voyager)’를 발표했다. 첫 번째 제공 모델은 세계 최초의 컴퓨터 프로그래머로 평가받는",
+    "source": "인공지능신문",
+    "lang": "ko",
+    "published": "2026-12-22T11:12:36+09:00"
+   },
+   {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-22T06:55:48+09:00"
+   },
+   {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-22T06:35:40+09:00"
+   },
+   {
+    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+    "link": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+    "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial ",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-22T06:06:47+09:00"
+   },
+   {
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-22T05:14:47+09:00"
+   },
+   {
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "summary": "Pricing will remain the same for both models.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-22T04:30:00+09:00"
+   },
+   {
+    "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+    "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+    "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic repo",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-22T04:28:37+09:00"
+   },
+   {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-22T04:26:41+09:00"
+   },
+   {
+    "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+    "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+    "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models ",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-22T03:55:59+09:00"
+   },
+   {
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-22T03:13:37+09:00"
+   },
+   {
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-22T03:05:35+09:00"
+   },
+   {
+    "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+    "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+    "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling for legal protections for independent test",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-22T02:47:33+09:00"
+   },
+   {
+    "title": "New York requires AI developers to disclose what data they train their models on",
+    "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+    "summary": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-22T02:44:41+09:00"
+   },
+   {
+    "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+    "link": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+    "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now bec",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-22T02:38:31+09:00"
+   },
+   {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+    "source": "Google AI 블로그",
+    "lang": "en",
+    "published": "2026-12-22T01:00:00+09:00"
+   },
+   {
+    "title": "Introducing OpenAI Voyager",
+    "link": "https://openai.com/index/voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "source": "OpenAI 뉴스",
+    "lang": "en",
+    "published": "2026-12-21T23:00:00+09:00"
+   },
+   {
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine th",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-21T22:10:00+09:00"
+   },
+   {
+    "title": "The six worst technologies of 2026",
+    "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-21T19:00:00+09:00"
+   },
+   {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "source": "OpenAI 뉴스",
+    "lang": "en",
+    "published": "2026-12-21T15:00:00+09:00"
+   }
+  ],
+  "it": [
+   {
+    "title": "클라우드플레어 “자동화 트래픽 94%↑…봇, 네트워크 전체 웹페이지 요청 약 5분의3 차지”",
+    "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411586",
+    "summary": "[테크월드=이광재 기자] 클라우드플레어가 2026년 주요 인터넷 트렌드를 되짚어보는 ‘이어 인 리뷰(Year In Review)’ 보고서를 발표했다.클라우드플레어 레이더(Radar)의 데이터를 기반으로 작성된 이번 연례 보고서는 지난 1년간의 인터넷 이용 행태와 이를 뒷받침하는 네트워크의 변화를 폭넓고 종합적으로 분석했다.보고서에 따르면 올해 자동화 트래픽은 94% 증가했으며 봇은 현재 클라우드플레어 네트워크 전체 웹페이지 요청의 약 5분의 3을 차지한다. 같은 기간 사람의 웹 이용량도 27% 증가했다.2026년 전세계 인터넷 트래",
+    "source": "테크월드뉴스",
+    "lang": "ko",
+    "published": "2026-12-22T11:30:00+09:00"
+   },
+   {
+    "title": "제이티, 삼성전자와 121억4400만원 규모 Sorter 공급계약",
+    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724491",
+    "summary": "[디지털투데이 김지선 에디터] 반도체 후공정 장비 업체 제이티(089790)가 삼성전자와 121억4400만원 규모의 Sorter 판매·공급계약을 체결했다고 22일 공시했다. 계약금액은 최근 매출액 383억7852만원 대비 31.64%에 해당하며, 전액 확정 계약금액으로 조건부 계약에는 해당하지 않는 것으로 기재됐다.계약상대방인 삼성전자의 최근 매출액은 333조6059억원, 주요사업은 반도체 제조업으로 명시됐다. 제이티는 삼성전자와 최근 3년간 동종계약을 이행한 것으로 보고됐다.판매·공급지역은 충청남도 아산시이며, 계약기간은 2026",
+    "source": "디지털투데이",
+    "lang": "ko",
+    "published": "2026-12-22T11:20:01+09:00"
+   },
+   {
+    "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+    "link": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+    "summary": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-22T11:11:05+09:00"
+   },
+   {
+    "title": "US passes bill to ban prediction market bets on death and war",
+    "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-22T10:59:48+09:00"
+   },
+   {
+    "title": "KT, 피클과 맞손...AI가 대신 건 전화인지 알린다",
+    "link": "https://zdnet.co.kr/view/?no=20261222101905",
+    "summary": "[지디넷코리아]AI 에이전트가 이용자를 대신해 전화를 걸면 수신자가 AI의 발신 여부를 확인할 수 있도록 하는 방안이 추진된다.KT는 22일 서울 종로구 광화문 웨스트 사옥에서 개인 AI 에이전트 스타트업 피클과 AI 전환(AX) 사업 협력을 위한 업무협약을 체결했다고 밝혔다.양사는 통신업계가 공동으로 활용할 수 있는 AI 에이전트 발신 통화 인증·표시 체계 마련에 나선다.AI 에이전트가 사람을 대신해 전화를 걸고 상대방과 대화를 나누는 서비스가 확산되면서 전화를 건 주체를 확인할 필요성도 커지고 있다. 양사는 통신망을 활용해 AI",
+    "source": "ZDNet Korea",
+    "lang": "ko",
+    "published": "2026-12-22T10:30:01+09:00"
+   },
+   {
+    "title": "5 reasons you should start using a VPN",
+    "link": "https://www.engadget.com/2347320/reasons-start-using-vpn/",
+    "summary": "Easily keep your data secure and view region-locked content with a VPN.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-22T10:30:00+09:00"
+   },
+   {
+    "title": "Improve your Apple TV 4K experience by doing these simple things",
+    "link": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/",
+    "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-22T09:30:00+09:00"
+   },
+   {
+    "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+    "link": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+    "summary": "For making plans via AI assistants, rather than actually talking to people you know.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-22T08:50:55+09:00"
+   },
+   {
+    "title": "Why the difference between Ethernet cable types and categories matter",
+    "link": "https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/",
+    "summary": "You may be surprised to find different types and categories of Ethernet cables. Understanding each means going beneath the surface of these cables.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-22T08:30:00+09:00"
+   },
+   {
+    "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+    "link": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+    "summary": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-22T08:14:35+09:00"
+   },
+   {
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Ch",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-22T08:05:26+09:00"
+   },
+   {
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-22T07:46:57+09:00"
+   },
+   {
+    "title": "Congress approves warrantless surveillance — but swears change is coming",
+    "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+    "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vot",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-22T07:41:50+09:00"
+   },
+   {
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux ",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-22T06:42:20+09:00"
+   },
+   {
+    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+    "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where t",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-22T06:22:53+09:00"
+   },
+   {
+    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+    "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-22T05:46:23+09:00"
+   },
+   {
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping w",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-22T05:35:21+09:00"
+   },
+   {
+    "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+    "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+    "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-22T02:57:29+09:00"
+   },
+   {
+    "title": "China vows measures against US laws to restrict AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-22T00:54:41+09:00"
+   },
+   {
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-20T09:40:33+09:00"
+   }
+  ],
+  "nurse": [
+   {
+    "title": "8개국 의대생, 고려대서 의료 AI·암 치료 연구 발표",
+    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=49146",
+    "summary": "한국과 미국, 스웨덴 등 8개국 13개 대학 의대생과 교수 200여 명이 의학 연구 성과를 공유하기 위해 서울에 모였다. 의대생들은 의료 인공지능(AI)과 암 치료, 정신건강 등 6개 분야의 연구 결과를 발표하고 토론했다.고려대학교 의과대학은 지난 12월 18~19일 서울 성북구 고려대 의대 제1의학관에서 ‘제9회 국제 호의학술제’를 개최했다고 22일 밝혔다.국제 호의학술제는 고려대 의대가 국내외 의대생들의 연구 성과를 공유하고 학술 교류를 확대하기 위해 매년 여는 학술대회다.올해 학술제에는 국내에서 고려대와 경희대, 충남대, 한림",
+    "source": "간호사신문",
+    "lang": "ko",
+    "published": "2026-12-22T10:45:51+09:00"
+   },
+   {
+    "title": "국립암센터, 병동 간호사 의료사회복지사에 표창·포상금 수여",
+    "link": "https://www.rapportian.com/news/articleView.html?idxno=243936",
+    "summary": "[라포르시안] 국립암센터(원장 양한광)는 지난 16일 국가암예방검진동 8층 국제회의장에서 ㈜태건비에프 후원으로 환자의 치료와 회복을 위해 헌신해 온 병동 간호사 및 의료사회복지사 15명을 선정해 원장표창을 수여하고 포상금을 전달했다고 22일 밝혔다.이번 시상식은 암 환자들의 치료와 회복 과정에서 환자 곁을 지키며 전문적인 간호와 심리·사회적 지지를 제공하는 병동 간호사와 의료사회복지사의 노고를 격려하기 위해 마련했다. 태건비에프는지난해에 이어 올해에도 후원했다. 이 회사는 경기도 고양시에 위치한 가설 전기자재 제조·납품 기업이다.올",
+    "source": "라포르시안",
+    "lang": "ko",
+    "published": "2026-12-22T09:20:00+09:00"
+   },
+   {
+    "title": "Nurse Union Petitions Hit a Decade High. Why Isn't the Share of Nurses in Unions Growing?",
+    "link": "https://nurse.org/news/nurse-unions-2026-data/",
+    "summary": "Part of Nurse.org's Nurse Strike Intelligence data series, built on a proprietary database tracking a decade of U.S. registered-nurse strikes (2017–2026). This piece looks at what comes before a strike:…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-22T06:47:23+09:00"
+   },
+   {
+    "title": "Best FNP Programs in Tennessee for 2026",
+    "link": "https://nurse.org/education/fnp-programs-tennessee/",
+    "summary": "The best family nurse practitioner (FNP) programs in Tennessee are at South College, Carson-Newman University, and Vanderbilt University, based on our scoring of academic quality, affordability, online flexibility, and reputation.…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-22T02:00:00+09:00"
+   },
+   {
+    "title": "Best NP Programs in Tennessee for 2026",
+    "link": "https://nurse.org/education/np-programs-tennessee/",
+    "summary": "Vanderbilt University, South College, and Lincoln Memorial University have the best nurse practitioner (NP) programs in Tennessee, based on our scoring of academic quality, affordability, online flexibility, and reputation. Wherever…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-22T02:00:00+09:00"
+   },
+   {
+    "title": "Best PMHNP Programs in Tennessee for 2026",
+    "link": "https://nurse.org/education/pmhnp-programs-tennessee/",
+    "summary": "If you want to become a psychiatric-mental health nurse practitioner (PMHNP) in Tennessee, start your search with Vanderbilt University, The University of Tennessee Health Science Center, and Lincoln Memorial University.…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-22T02:00:00+09:00"
+   },
+   {
+    "title": "25,000 Kaiser Nurses Strike Over AI Protections",
+    "link": "https://nurse.org/news/kaiser-nurses-strike-ai-december-2026/",
+    "summary": "Image source: National Nurses UnitedPart of Nurse.org’s Nurse Strike Intelligence data series, built on a proprietary database tracking a decade of U.S. registered-nurse strikes (2017–2026).About 25,000 Kaiser Permanente nurses walked…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-22T01:47:02+09:00"
+   },
+   {
+    "title": "의료기사법 개정안 법사위 통과...처방 기반 재택의료 확대",
+    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019448",
+    "summary": "[의학신문·일간보사=이재원 기자] 의료기사의 의료기관 외 업무 수행 근거를 마련하는 의료기사법 개정안과 병원급 의료기관의 적정 보건의료인력 기준 마련 및 인력 배치 현황 공개를 골자로 하는 의료법 개정안이 국회 법제사법위원회를 통과했다.진료지원업무를 수행하는 전담간호사의 국가자격제 도입을 골자로 하는 간호법 개정안도 법사위 문턱을 넘었다.국회 법제사법위원회는 21일 전체회의를 열고 이 같은 내용의 보건복지위원회 통과 법률안을 의결했다.의료기사 등에 관한 법률 일부개정법률안은 의료기사가 의사 또는 치과의사의 처방에 따라 업무를 수행할",
+    "source": "의학신문",
+    "lang": "ko",
+    "published": "2026-12-21T20:07:35+09:00"
+   },
+   {
+    "title": "울산시민과 근로자를 위한 특화 의료! 물속 재활부터 로봇 재활까지, 근로복지공단 울산병원 - [나는의사다 시즌5 72회]",
+    "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045676",
+    "summary": "“산재 환자만 가는 병원?” 울산에 문을 연 300병상 규모의 공공병원, 근로복지공단 울산병원을 찾아왔습니다.산재 환자의 치료와 재활은 물론, 지역 주민을 위한 공공의료까지. 수중 재활과 로봇 재활, 운전 재활 사례를 통해 환자가 다시 일상과 사회로 돌아가는 과정을 살펴봅니다.울산에 공공병원이 필요한 이유와 근로복지공단 울산병원의 역할부력으로 움직임을 돕는 수중 재활치료보행과 활동을 지원하는 로봇 재활 장비운전 재활로 다시 일상을 넓혀간 환자 사례간호·간병 통합서비스 운영 계획과 응급의료체계1차 의료와 상급종합병원을 잇는 공공병원의",
+    "source": "청년의사",
+    "lang": "ko",
+    "published": "2026-12-21T19:00:00+09:00"
+   },
+   {
+    "title": "법사위, 간호법·의료법 등 보건의료 관련 법안 처리",
+    "link": "http://www.khanews.com/news/articleView.html?idxno=254475",
+    "summary": "국회 법제사법위원회가 국민의힘의 의사일정 보이콧 속에서도 보건의료 분야 주요 법안을 통과시켜 의료현장에 적지 않은 변화가 예상된다.진료지원업무(PA)를 수행하는 간호사의 국가자격 도입을 골자로 한 간호법 개정안과 병원급 의료기관의 적정 인력기준을 마련하는 의료법 개정안, 의료기사의 의료기관 외 업무 수행 근거를 마련하는 의료기사 등에 관한 법률 개정안 등이 법사위 문턱을 넘었다.여기에 국립대학병원에 대한 국가 지원을 강화하는 국립대학병원 설치 및 지원법 개정안과 야간·휴일 소아진료체계를 개선하는 응급의료에 관한 법률 개정안까지 포함",
+    "source": "병원신문",
+    "lang": "ko",
+    "published": "2026-12-21T17:45:00+09:00"
+   },
+   {
+    "title": "‘Filipino nurses are increasingly influencing how services are designed, delivered, researched, led and governed’",
+    "link": "https://www.nursingtimes.net/workforce/filipino-nurses-are-increasingly-influencing-how-services-are-designed-delivered-researched-led-and-governed-21-12-2026/",
+    "summary": "Jerome Babate on how Filipino nurses are increasingly influencing the future direction of nursing in the UK. The post ‘Filipino nurses are increasingly influencing how services are designed, delivered, researched, led and governed’ appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-21T17:00:46+09:00"
+   },
+   {
+    "title": "Denver Nuggets Nurse Appreciation 2027! Vote for a Nurse to Be Honored!",
+    "link": "https://nurse.org/articles/denver-nuggets-nurse-appreciation-night/",
+    "summary": "🏀 2027 Event DetailsAbout Denver Nuggets Nurse Appreciation NightDate: March 1, 2027 at 7:00pmGame: Denver Nuggets vs. Brooklyn Nets Nurse discount tickets: Click here to shop!Nurse Honors! THREE nurses nominated…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-21T17:00:00+09:00"
+   },
+   {
+    "title": "Recognising and managing hyperglycaemia in people with diabetes",
+    "link": "https://www.nursingtimes.net/assessment-skills/recognising-and-managing-hyperglycaemia-in-people-with-diabetes-21-12-2026/",
+    "summary": "Prompt recognition and management of hyperglycaemia minimises the risk of acute emergencies and long-term complications. The post Recognising and managing hyperglycaemia in people with diabetes appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-21T11:34:40+09:00"
+   },
+   {
+    "title": "분당서울대병원, 2026년 감사음악회 성료",
+    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416605",
+    "summary": "[메디칼업저버 신형주 기자] 분당서울대병원 암정보교육센터는 17일 병원 대강당에서 2026 암정보교육센터 성과보고회 및 감사음악회를 개최했다.이날 행사는 폐암과 유방암을 경험한 뒤 동료 환우들을 위해 꾸준히 봉사해 온 환우 멘토 2명에게 감사패를 전달했다.감사음악회는 쇼스타코비치의 ‘왈츠’와 사라사테의 ‘치고이너바이젠’ 등 바이올린과 피아노 공연이 펼쳐졌다. 활동 보고를 맡았던 한지은 전문간호사도 바이올린을 들고 무대에 올라 눈길을 끌었다.암 치료를 경험한 환우 멘토와 자원봉사자, 재능을 나눠 온 강사들의 ‘고향의 봄’ 합창이었다.",
+    "source": "메디컬옵저버",
+    "lang": "ko",
+    "published": "2026-12-21T11:20:00+09:00"
+   }
+  ],
+  "ni": [
+   {
+    "title": "비아트리스 코리아, 심혈관질환 AI 활용 포럼 후원",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=424813",
+    "summary": "심혈관질환의 예방과 위험도 예측부터 만성질환 관리, 급성기 진료까지 인공지능(AI)과 디지털 기술을 활용할 수 있는 방안이 논의됐다. 비아트리스 코리아(대표이사 빌 슈스터)는 최근 '2026 심혈관질환 헬스케어 생태계 포럼: AI 기반 환자 여정(2026 CV Ecosystem Forum: AI-driven Patient Journey)'을 후원했다고 22일 밝혔다. 이번 포럼에는 의료진, 제약사, 공공기관 및 스타트업 관계자 등 약 40명이 참석했다. 다양한 산업 분야의 전문가들은 심혈관질환의 예방과 조기발견, 치료, 만성질환 관",
+    "source": "메디파나뉴스",
+    "lang": "ko",
+    "published": "2026-12-22T11:14:54+09:00"
+   },
+   {
+    "title": "온코닉테라퓨틱스, JPM 참가… 빅파마와 협력 모색",
+    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81924",
+    "summary": "[히트뉴스=이은필 기자] 온코닉테라퓨틱스가 세계 최대 규모의 헬스케어 투자 행사인 JP모건 헬스케어 콘퍼런스(JPM)에 3년 연속 공식 초청받았다. 자체 개발 신약의 해외 허가와 후속 파이프라인의 임상 성과를 바탕으로 글로벌 제약사들과 기술이전 및 사업협력 논의를 확대한다.온코닉테라퓨틱스는 내년 1월11~14일(현지시간) 미국 샌프란시스코에서 개최되는 제45회 JPM에 3년 연속 공식 초청을 받아 참석한다고 22일 밝혔다. JPM은 글로벌 제약·바이오 기업과 주요 투자기관이 한자리에 모이는 세계 최대 규모의 헬스케어 투자 행사다.온",
+    "source": "히트뉴스",
+    "lang": "ko",
+    "published": "2026-12-22T09:08:05+09:00"
+   },
+   {
+    "title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape",
+    "link": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+    "summary": "Wearable health technology innovation is growing rapidly, with a patent applications surging by 87% from 2024 to 2025, according to a new report by Patsnap. The post Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape appeared first on MedCity News .",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-22T08:02:14+09:00"
+   },
+   {
+    "title": "Morning Headlines 12/22/26",
+    "link": "https://histalk2.com/2026/12/21/morning-headlines-12-22-26/",
+    "summary": "‘Cyber event’ disrupts Orlando Health electronic systems, phone lines Computer systems and phone lines of 20-hospital Orlando Health and its affiliate Baptist Health in Alabama are affected by a Monday morning cyber event. AdvancedMD Delays ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-22T07:34:10+09:00"
+   },
+   {
+    "title": "Curbside Consult with Dr. Jayne 12/21/26",
+    "link": "https://histalk2.com/2026/12/21/curbside-consult-with-dr-jayne-12-21-26/",
+    "summary": "’Tis the season for college-aged family members to make the rounds visiting relatives, so I was able to have some great conversations about how AI is being used in undergraduate education. I was curious whether ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-22T00:17:13+09:00"
+   },
+   {
+    "title": "Closing the Discharge Gap: How Care Navigation Speeds Long-Term Care Placement",
+    "link": "https://medcitynews.com/2026/12/closing-the-discharge-gap-how-care-navigation-speeds-long-term-care-placement/",
+    "summary": "[Sponsored] Hospital discharge delays aren’t just a bed shortage – they’re a planning failure. See how early care navigation helps families decide faster and frees up beds. The post Closing the Discharge Gap: How Care Navigation Speeds Long-Term Care Placement appeared first on MedCity News .",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-21T23:59:15+09:00"
+   },
+   {
+    "title": "Readers Write: Patients Almost Never Refuse the AI Scribe. That Should Worry You",
+    "link": "https://histalk2.com/2026/12/21/readers-write-patients-almost-never-refuse-the-ai-scribe-that-should-worry-you/",
+    "summary": "Patients Almost Never Refuse the AI Scribe. That Should Worry YouBy Nargiza Noimann-Zander Nargiza Noimann-Zander, MBA is founder of X-Technology. Ask a practice leader how patients react to the AI scribe and the answer is ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-21T23:39:55+09:00"
+   },
+   {
+    "title": "Readers Write: Three Does Not Need to be a Crowd",
+    "link": "https://histalk2.com/2026/12/21/readers-write-three-does-not-need-to-be-a-crowd/",
+    "summary": "Three Does Not Need to be a CrowdBy Gennady Gekht, MD Gennady Gekht, MD, MBA is chief clinical officer at Hygia. As technology continues to evolve and patient populations age, we need to be prepared ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-21T23:27:34+09:00"
+   },
+   {
+    "title": "AI Was Supposed to Shrink the Clinician Inbox — It Turned Writing Into Reviewing",
+    "link": "https://medcitynews.com/2026/12/ai-was-supposed-to-shrink-the-clinician-inbox-it-turned-writing-into-reviewing/",
+    "summary": "Every draft also forces a small decision: send it, edit it, or discard it and start again. Across a full inbox, those decisions add up to constant switching that rarely shows up in time logs. The post AI Was Supposed to Shrink the Clinician Inbox — It Turned Writing Into Reviewing appeared first on ",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-21T23:09:00+09:00"
+   },
+   {
+    "title": "How Can Understaffed Hospitals, Healthcare Facilities Improve Staff Retention, Avoid Clinician Burnout and Maintain Patient Safety?",
+    "link": "https://medcitynews.com/2026/12/how-can-understaffed-hospitals-healthcare-facilities-improve-staff-retention-avoid-clinician-burnout-and-maintain-patient-safety/",
+    "summary": "[Sponsored] Overtime, agency costs and scheduling chaos are pushing clinicians out the door. In an Inovalon-sponsored webinar, executives discussed how workforce technology helps leaders stabilize staffing before patient safety suffers. The post How Can Understaffed Hospitals, Healthcare Facilities ",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-21T21:30:00+09:00"
+   },
+   {
+    "title": "Morning Headlines 12/21/26",
+    "link": "https://histalk2.com/2026/12/20/morning-headlines-12-21-26/",
+    "summary": "Users Unable to Access AdvancedMD Services AdvancedMD takes its systems offline to investigate an unspecified security concern. Rogue AI cripples UK banks and hospitals in Chatham House war game A simulated national emergency of rogue ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-21T04:22:17+09:00"
+   },
+   {
+    "title": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
+    "link": "https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/",
+    "summary": "Medical technology company Elucid raised an upsized $80M in Series D financing, backed by GE Healthcare and IAG Capital Partners. The money will further commercialize its FFR-IQ platform, which is an AI-powered imaging tool that helps physicians detect cardiovascular risks earlier. The post Elucid R",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-20T23:08:00+09:00"
+   }
+  ]
+ },
+ "papers": [
+  {
+   "title": "Clear communication in medication safety: A guide for nurses.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43222629/",
+   "journal": "Nursing",
+   "authors": "Jensen K",
+   "pubdate": "2026 Dec 21"
+  },
+  {
+   "title": "Exploring Digital Phenotyping and Functional Outcomes in Older Adults With Chronic Diseases and Geriatric Syndromes: Scoping Review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43221989/",
+   "journal": "Journal of medical Internet research",
+   "authors": "Liu Y, Wen W, Jia B 외",
+   "pubdate": "2026 Dec 21"
+  },
+  {
+   "title": "From Competency Mapping to Competency Evidence: An Architecture for Practice Readiness in Nursing and Health Professions Education.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43220080/",
+   "journal": "Nurse educator",
+   "authors": "Moore J",
+   "pubdate": "2026 Dec 21"
+  },
+  {
+   "title": "Establishment of a Machine Learning-Based Perioperative Risk Prediction Model for Nursing Decision Optimization: Application of Heinrich's Law in Operating Room Safety Management.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219145/",
+   "journal": "Japan journal of nursing science : JJNS",
+   "authors": "Wang R, Long X, Sun Y 외",
+   "pubdate": "2027 Jan"
+  },
+  {
+   "title": "The Impact of Artificial Intelligence Anxiety on Nurses' Attitudes Toward AI and AI Readiness: A Cross-Sectional Study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218939/",
+   "journal": "Journal of nursing management",
+   "authors": "Guo Z, Xia N, Zhang Y 외",
+   "pubdate": "2026"
+  },
+  {
+   "title": "Design and evaluation of a Socratic GPT to support clinical reasoning in nursing simulation debriefing.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217275/",
+   "journal": "Digital health",
+   "authors": "Yang FY, Chang LC, Chao LF",
+   "pubdate": "2026 Nov 4"
+  },
+  {
+   "title": "A formative mixed-methods usability and user experience study of a digital application to support children's preparation for hospital visits.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217263/",
+   "journal": "Digital health",
+   "authors": "Toivonen M, Pelander T, Siemionow J",
+   "pubdate": "2026 Dec 2"
+  },
+  {
+   "title": "Clinical decision support systems and digital decision support technologies in hemodialysis care: A scoping review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217244/",
+   "journal": "Digital health",
+   "authors": "Song H, Huang L, Yao S 외",
+   "pubdate": "2026 Nov 6"
+  },
+  {
+   "title": "Digital health for monitoring patients receiving highly specialized hematologic therapies: A scoping review protocol.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217182/",
+   "journal": "Digital health",
+   "authors": "Falcón Cubillo M, Vega Coca MD, Pérez Moreno MA 외",
+   "pubdate": "2026 Nov 10"
+  },
+  {
+   "title": "Association between self-perceived nursing informatics competency and nurses' perceptions of current family-centered care practices in neonatal intensive care units in the West Bank: A cross-sectional study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217139/",
+   "journal": "Digital health",
+   "authors": "Ayed A",
+   "pubdate": "2026 Oct 26"
+  }
+ ]
+}
