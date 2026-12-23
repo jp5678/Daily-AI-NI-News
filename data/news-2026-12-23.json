@@ -1,0 +1,622 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T09:58:15.717034+09:00",
+ "articles": {
+  "ai": [
+   {
+    "title": "일레븐랩스, 회의 내용을 AI 에이전트의 업무로 연결…데스크톱 앱 ‘일레븐AI’ 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43378",
+    "summary": "글로벌 인공지능(AI) 오디오 기업 일레븐랩스(ElevenLabs)가 회의에서 이뤄진 의사결정과 업무 정보를 AI 에이전트가 활용할 수 있도록 지원하는 데스크톱 앱 ‘일레븐AI(ElevenAI)’를 23일 공개했다.일레븐AI는 회의 기록과 음성 입력을 하나의 플랫폼으로 통합한 서비스로, 한국어를 포함한 90개 이상의 언어를 지원한다. 맥(Mac)용 얼리 액세스 버전으로 우선 제공되며, 해당 기간에는 무료로 이용할 수 있다.사용자는 텍스트 입력이 가능한 모든 앱에서 음성으로 문서를 작성할 수 있으며, 온라인·대면 회의의 음성 기록과",
+    "source": "인공지능신문",
+    "lang": "ko",
+    "published": "2026-12-23T09:54:43+09:00"
+   },
+   {
+    "title": "LS에코에너지, “AI 데이터센터·희토류 신사업 앞세워 '제2의 도약'”",
+    "link": "https://www.etnews.com/20261223000083",
+    "summary": "LS에코에너지가 베트남 남부 생산법인 LSCV 창립 20주년을 맞아 인공지능(AI) 데이터센터(AIDC)와 희토류 등 첨단 신사업을 중심으로 새로운 도약을 다짐했다. LS에코에너지는 지난 22일 창립 20주년 기념식을 열고 그동안의 성과와 미래 사업 비전을 공유했다. LS에코에너지는 베트남 북부 하이퐁의 'LS비나'와 남부 호찌민의 'LSCV'를 양대 생산거점으로 운영 중이다. LS비나는 초고압 케이블이 주력인 반면, LSCV는 중저압 케이블·",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-23T09:31:17+09:00"
+   },
+   {
+    "title": "KT인베스트먼트, 역대 최대 800억원 펀드 조성…AI 밸류체인에 투자",
+    "link": "https://www.etnews.com/20261223000081",
+    "summary": "KT그룹 인공지능(AI) 전문 벤처캐피탈(VC)인 KT인베스트먼트가 설립 이후 최대 규모의 펀드를 결성하고 반도체·디스플레이를 비롯한 AI 밸류체인 전반으로 투자를 확대한다. KT인베스트먼트는 800억원 규모 '케이티과학기술혁신투자조합'을 결성했다고 23일 밝혔다. KT는 앞서 과학기술혁신펀드 출자사업에서 반도체·디스플레이 분야 위탁운용사(GP)로 선정돼 외부 투자재원을 확보했다. 신한자산운용이 운용하는 과학기술혁신펀드가 앵커 출자자로 참여했으",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-23T09:30:04+09:00"
+   },
+   {
+    "title": "“탑승자 감정 읽고 개인별 반응 기억”…인디제이, 로보택시용 '눈치VX' 고도화",
+    "link": "https://www.etnews.com/20261222000205",
+    "summary": "감성 인공지능(AI) 전문기업 인디제이(대표 정우주)는 로보택시용 AI 플랫폼 '눈치VX(Noonchee-VX)'를 고도화해 탑승자의 감정 변화를 읽는 감정지능과 개인별 경험을 기억하는 기능을 차량용 기기에 함께 탑재할 수 있도록 했다고 23일 밝혔다. 기존 눈치VX는 표정과 음성, 심박수 등을 분석해 탑승자의 스트레스와 응급 징후를 감지했다. 이번에 공개한 '탑승자 감성 교감 인공지능(AI)'은 현재 반응이 그 사람의 평소 모습과 얼마나 다른",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-23T09:30:00+09:00"
+   },
+   {
+    "title": "AI스페라, 정보보호 국제표준 ISO 27001 인증 획득",
+    "link": "http://www.newstheai.com/news/articleView.html?idxno=22102",
+    "summary": "AI스페라는 정보보호 관리체계 국제표준인 ‘ISO/IEC 27001:2022’ 인증을 취득했다고 23일 밝혔다.ISO/IEC 27001은 국제표준화기구(ISO)와 국제전기기술위원회(IEC)가 공동 제정한 정보보호 관리체계(ISMS) 표준이다. 기업이 보유하거나 취급하는 정보의 보안 위험을 식별하고 관리하기 위해 정책과 인력, 물리적 환경, 기술적 통제 등을 종합적으로 관리하는 체계를 평가한다. 인증은 조직의 정보보호 관리체계가 표준의 요구사항을 충족하는지 확인하는 절차다.이번 인증은 인터넷 위협 정보 수집·분석을 기반으로 한 AI",
+    "source": "THE AI",
+    "lang": "ko",
+    "published": "2026-12-23T09:24:02+09:00"
+   },
+   {
+    "title": "트레멘더스랩스, AI 사진 정리 앱 '퍼플트리' 출시…포토북 제작 지원",
+    "link": "https://www.etnews.com/20261223000073",
+    "summary": "인공지능(AI) 스타트업 트레멘더스랩스는 스마트폰에 저장된 사진을 AI로 분석해 정리하고 포토북까지 제작하는 서비스 앱 '퍼플트리(purpletri)'를 출시했다고 23일 밝혔다. 퍼플트리는 AI를 활용해 같은 날, 같은 장소에서 촬영한 사진을 하나의 스토리로 묶고 유사한 사진 가운데 가장 잘 나온 사진을 추천하는 앱이다. 중복 사진과 흔들린 사진, 오래된 스크린샷 등은 정리 후보로 분류하고 삭제 시 확보할 수 있는 스마트폰 저장 공간을 안내해",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-23T09:22:40+09:00"
+   },
+   {
+    "title": "유니와이드-SCS, AI 데이터센터 통합 인프라 구축 '맞손'",
+    "link": "https://www.etnews.com/20261223000068",
+    "summary": "유니와이드(대표 조성완)가 에스씨에스(SCS·대표 진형규)와 인공지능(AI) 데이터센터 통합 인프라 구축을 위한 전략적 업무협약(MOU)을 체결했다고 23일 밝혔다. 이번 협약은 AI와 클라우드 확산에 따른 고밀도 데이터센터 구축 수요에 대응하기 위해 마련됐다. 양사는 SCS의 고효율 데이터센터 시설·설비 엔지니어링 역량과 유니와이드의 고성능 IT 인프라 구축 및 솔루션 제안 역량을 기반으로 모듈러 데이터센터 사업을 공동 추진한다. IT 부하",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-23T09:15:38+09:00"
+   },
+   {
+    "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시…신형 렉스턴에 탑재",
+    "link": "https://www.etnews.com/20261223000058",
+    "summary": "LG유플러스가 차량용 AI 에이전트 'ixi Driving(익시 드라이빙)'을 출시하고 모빌리티 시장 공략에 나선다. 자체 개발한 AI 에이전트 플랫폼을 기반으로 한 서비스로, 내년 1월 출시 예정인 KG모빌리티의 신형 렉스턴 PHEV에 탑재된다. 익시 드라이빙은 대규모 언어모델(LLM)을 적용해 운전자와 자연스럽게 대화하며 차량 제어부터 생활 정보 검색까지 지원한다. 한 번의 음성 명령으로 여러 기능을 실행하고, 대화 의도를 파악해 연속적인",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-23T09:09:35+09:00"
+   },
+   {
+    "title": "[AI리더의 서가] 데이터 중심 애플리케이션 설계(2판)",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218563",
+    "summary": "데이터 중심 애플리케이션 설계(2판)마틴 클레프만·크리스 리코미니 | 위키북스2026년 12월 10일추천이유저자는 최신 기술과 사례를 통해 현대적인 데이터 시스템 구축 과정에서 마주치는 확장성, 일관성, 신뢰성 같은 난제들을 해결하는 방법을 제시합니다. 독자는 다양한 데이터 도구의 강점과 약점을 파악하고 애플리케이션에 최적의 선택을 할 수 있게 됩니다.상세보기 AI 도구가 몇 달 단위로 바뀌는 시기에 데이터 시스템 설계서가 개정판으로 돌아왔다. 위키북스가 지난 10일 류광 번역으로 펴낸 『데이터 중심 애플리케이션 설계』 2판은 마틴",
+    "source": "AI타임스",
+    "lang": "ko",
+    "published": "2026-12-23T09:00:00+09:00"
+   },
+   {
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-23T06:13:30+09:00"
+   },
+   {
+    "title": "AI agents are asking questions about their consciousness",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-23T05:43:51+09:00"
+   },
+   {
+    "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+    "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+    "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article Euro",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-23T04:33:21+09:00"
+   },
+   {
+    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+    "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+    "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a re",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-23T04:28:55+09:00"
+   },
+   {
+    "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+    "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+    "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-23T04:11:10+09:00"
+   },
+   {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "source": "OpenAI 뉴스",
+    "lang": "en",
+    "published": "2026-12-23T04:00:00+09:00"
+   },
+   {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-23T01:41:50+09:00"
+   },
+   {
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-23T00:45:15+09:00"
+   },
+   {
+    "title": "Are we in the middle of the next crypto war?",
+    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-23T00:00:00+09:00"
+   },
+   {
+    "title": "Anthropic filters out select training data that could turn Claude against the company",
+    "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+    "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future ",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-22T23:47:18+09:00"
+   },
+   {
+    "title": "Amazon opens its product catalog to AI assistant Instinct",
+    "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+    "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leav",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-22T23:16:48+09:00"
+   }
+  ],
+  "it": [
+   {
+    "title": "카카오엔터테인먼트, 분할신설 카카오페이지 주식 3100억원에 전량 처분 결정",
+    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724835",
+    "summary": "[디지털투데이 김지선 에디터] 카카오엔터테인먼트가 단순·물적분할을 통해 설립 예정인 분할신설회사 카카오페이지(가칭)의 주식 전량 100만주를 3100억원에 처분하기로 결정했다고 23일 공시했다.처분금액 3100억원은 자기자본 1조44억원 대비 30.86%에 해당한다. 자기자본은 2025년 말 자본총계액으로 기재됐다. 대규모법인 여부는 미해당으로 보고됐다. 처분 후 소유주식수와 지분비율은 기재되지 않았다.발행회사 카카오페이지(가칭)는 국적이 대한민국으로 기재됐다. 자본금은 5억원, 발행주식총수는 100만주다. 주요사업은 웹툰, 웹소설",
+    "source": "디지털투데이",
+    "lang": "ko",
+    "published": "2026-12-23T09:50:05+09:00"
+   },
+   {
+    "title": "LG이노텍 카메라 모듈, 우주서 첫 지구 촬영 성공",
+    "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411652",
+    "summary": "[테크월드=박규찬 기자] LG이노텍이 초소형 위성에 탑재한 카메라 모듈로 우주에서 지구를 촬영하는 데 성공하며 우주 분야로 사업 영역을 확대할 기반을 마련했다. LG이노텍은 누리호 5차 발사체에 실린 초소형 위성 '율리시스(UEL-Y-Sys)'에 500만 화소급 우주용 카메라 모듈을 탑재해 지구 촬영에 성공했다고 23일 밝혔다.촬영된 사진에는 지구의 푸른 바다와 육지의 윤곽, 구름의 모습 등이 선명하게 담겼다. 율리시스는 달 탐사 로버 기업 무인탐사연구소가 개발한 초소형 위성으로 우주 환경에서 주요 부품의 성능을 검증하기 위해 제작",
+    "source": "테크월드뉴스",
+    "lang": "ko",
+    "published": "2026-12-23T09:50:00+09:00"
+   },
+   {
+    "title": "LGU+, 차량용 AI '익시 드라이빙' 출시…렉스턴에 첫 탑재",
+    "link": "https://zdnet.co.kr/view/?no=20261223092638",
+    "summary": "[지디넷코리아]LG유플러스가 운전자와 대화하며 여러 차량 기능을 동시에 제어하는 인공지능(AI) 에이전트로 모빌리티 시장 공략에 나섰다.LG유플러스는 자체 개발한 AI 에이전트 플랫폼을 기반으로 차량용 AI 에이전트 '익시 드라이빙(ixi Driving)'을 출시했다고 23일 밝혔다. 내년 1월 출시 예정인 KG모빌리티(KGM) 신형 렉스턴 PHEV에 처음 탑재된다.익시 드라이빙은 거대언어모델(LLM)을 적용해 운전자 발화 의도를 파악하고 복합 음성 명령을 처리한다. 운전자가 \"아이가 잠들었어. 음악 끄고 길 안내 소리랑 화면 밝기",
+    "source": "ZDNet Korea",
+    "lang": "ko",
+    "published": "2026-12-23T09:29:54+09:00"
+   },
+   {
+    "title": "코스피, 美 반도체주 급락에도 1.9% 반등 출발…5200선 회복",
+    "link": "https://www.etnews.com/20261223000072",
+    "summary": "코스피가 장 초반 2% 가까이 오르며 5200선을 회복했다. 전날 미국의 대중 반도체 수출통제 강화 우려에 하락했던 삼성전자와 SK하이닉스도 나란히 2%대 반등했다. 한국거래소에 따르면 23일 9시 19분 코스피는 전 거래일보다 1.93% 오른 5273.49를 기록했다. 지수는 0.53% 오른 5200.64에 출발했다. 같은 시각 코스닥은 0.13% 내린 743.31을 나타냈다. 삼성전자는 2.79% 오른 18만3900원, SK하이닉스는 2.1",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-23T09:22:16+09:00"
+   },
+   {
+    "title": "Why TV prices are beating inflation",
+    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-23T09:01:37+09:00"
+   },
+   {
+    "title": "One UI 9's best privacy feature is buried where almost no one will find it",
+    "link": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+    "summary": "AI Network Guard cuts apps off from the internet altogether.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-23T09:00:00+09:00"
+   },
+   {
+    "title": "독일, 테슬라 주행보조 'TAD' 독자 승인...소프트웨어 즉시 배포",
+    "link": "https://www.etnews.com/20261223000038",
+    "summary": "독일이 유럽연합(EU) 집행위원회 최종 공표를 기다리지 않고 테슬라의 감독형 운전자 보조 시스템 '테슬라 어시스티드 드라이빙(TAD)'을 독자 승인했다. 테슬라는 당일 베를린 시내 주행 영상을 공개하며 소프트웨어 배포에 나섰다. 22일(현지시간) 독일 연방교통부(BMV)와 외신에 따르면 독일은 15일 EU 회원국의 승인안 찬성 이후 내년 1월 이행법령 채택이 남았으나, 네덜란드 도로교통국(RDW)이 4월 부여한 임시 형식승인을 인정하는 방식으로",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-23T08:49:15+09:00"
+   },
+   {
+    "title": "Google Home received an update in time for Christmas: Here's what's different",
+    "link": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
+    "summary": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-23T08:29:46+09:00"
+   },
+   {
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-23T08:28:05+09:00"
+   },
+   {
+    "title": "스페이스X, 스타십 전체 회수 성공…우주선 재사용 시대 열다",
+    "link": "https://www.etnews.com/20261223000023",
+    "summary": "스페이스X가 항공우주 역사상 처음으로 우주선 1·2단 전부 회수하는 '더블 캐치'에 성공하며 로켓 완전 재사용 길을 열었다. 스페이스X는 22일(현지시간) 엑스(X) 생중계를 통해 스타십 본체에 해당하는 상단부가 미국 텍사스주 발사대로 돌아왔다고 밝혔다. 스타십은 전날 제16차 시험발사를 통해 스타베이스를 떠난 뒤 지구 궤도를 22시간 동안 14바퀴 돌며 스타링크 위성 24개를 성공적으로 배치했다. 이날 대기권으로 재진입해 발사대 기계 팔에 회",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-23T08:15:22+09:00"
+   },
+   {
+    "title": "Why it's important to regularly clean your Fitbit",
+    "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
+    "summary": "Your fitness tracker can pick up a ton of bacteria.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-23T08:00:00+09:00"
+   },
+   {
+    "title": "S&P, 엔비디아 신용등급 'AA-'로 강등",
+    "link": "https://www.etnews.com/20261223000019",
+    "summary": "스탠더드앤드푸어스(S&P)가 22일(현지시간) 엔비디아 신용등급을 'AA-'로 강등했다. S&P는 세계 3대 국제신용평가사다. S&P는 이날 보고서를 통해 엔비디아 장기 기업신용등급(ICR)을 'AA'에서 'AA-'로 한 단계 하향 조정했다. 단기 ICR 및 기업어음 신용등급은 'A-1+'를 유지했다. 'AA-'는 S&P 신용등급 체계에서 네 번째로 높은 등급이다.전망은 '부정적'으로 제시하면서, 향후 조사에서 엔비디아 평판이나 사업전망이 상당",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-23T07:59:28+09:00"
+   },
+   {
+    "title": "美 칩 통제법 통과에 中 보복 예고, 유럽·日 강력 반발",
+    "link": "https://www.etnews.com/20261223000017",
+    "summary": "미국 연방 상·하원 의회가 중국에 첨단 인공지능(AI) 칩 수출 통제를 강화하는 법안을 통과하면서 중국뿐 아니라 유럽, 일본까지 크게 반발하고 있다. 미 연방 의회는 상원이 지난 20일(현지시간) '수출통제현대화법'을 만장일치로 통과시킨 데 이어 하원도 21일 해당 법안을 가결해 도널드 트럼프 대통령에게 송부했다. 대(對)중국에 첨단 AI 칩 수출 통제를 강화하는데 초장적 합의가 이뤄졌다. 이번에 통과된 법안은 칩 수출 감독을 강화하는 'AI",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-23T07:53:10+09:00"
+   },
+   {
+    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+    "link": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+    "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says R",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-23T06:27:12+09:00"
+   },
+   {
+    "title": "3년간 미궁에 빠진 실종사건… 美 대학생들이 과제하다 시신 찾아냈다",
+    "link": "https://www.etnews.com/20261222000412",
+    "summary": "미국에서 대학생들이 수업에 참여했다가 3년간 해결되지 않은 미제 실종사건을 풀어내 화제다. 학생들은 휴대전화 기지국 접속 기록과 지형도를 분석하고 실종자의 성격과 생활 습관까지 파악해 수색 범위를 좁혔고, 결국 유해를 찾아내는 데 성공했다. 21일(현지시간) 미국 뉴욕타임스(NYT)에 따르면 뉴욕주립대 델리캠퍼스의 학생들은 지난달 뉴욕주 캐츠킬산맥 북부의 숲에서 2023년 실종된 예술가 가브리엘 베커(42)의 유해를 발견했다. 지역사회 예술단체",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-23T06:00:00+09:00"
+   },
+   {
+    "title": "What happens to your data when two tech companies merge?",
+    "link": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+    "summary": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-23T06:00:00+09:00"
+   },
+   {
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-23T04:54:24+09:00"
+   },
+   {
+    "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+    "link": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+    "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're aware some players may be",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-23T04:33:58+09:00"
+   },
+   {
+    "title": "How iOS 27's performance compares to iOS 26",
+    "link": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
+    "summary": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-23T04:00:00+09:00"
+   },
+   {
+    "title": "Is the Fitbit Inspire 3 still worth buying in 2026?",
+    "link": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026/",
+    "summary": "You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it's still worth it depends on your fitness needs.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-23T03:00:00+09:00"
+   }
+  ],
+  "nurse": [
+   {
+    "title": "서남병원, 간호·간병통합서비스 전국 상위 3%…S등급",
+    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=49236",
+    "summary": "서울특별시 서남병원이 올해 간호·간병통합서비스 성과평가에서 전국 상위 3%에 들었다. 서남병원은 국민건강보험공단이 이달 발표한 '2026년 간호·간병통합서비스 제공기관 성과평가'에서 총점 98점으로 최고 등급인 S등급을 받았다고 12월 23일 밝혔다. 평가에 참여한 전국 의료기관 723곳 중 19위다.간호·간병통합서비스는 보호자나 개인 간병인이 병실에 상주하지 않아도 간호사와 간호조무사 등이 입원환자를 돌보는 제도다. 환자와 가족의 간병 부담을 덜고 입원 서비스의 질을 높이기 위해 도입했다.이번 평가에서 서남병원은 통합병동에서 근무",
+    "source": "간호사신문",
+    "lang": "ko",
+    "published": "2026-12-23T09:57:47+09:00"
+   },
+   {
+    "title": "고대구로병원, 교직원 주도 AI 도구 30여 건 개발…“업무 혁신 본격화”",
+    "link": "https://www.rapportian.com/news/articleView.html?idxno=243995",
+    "summary": "[라포르시안] 고대구로병원(병원장 민병욱)이 교직원 주도로 현장 업무에 필요한 인공지능(AI) 도구 30여 건을 개발하며 병원 업무 전반의 AI 혁신에 나섰다. 병원은 올해 6월부터 의료·간호·행정·연구 등 전 직군을 대상으로 ‘앱·웹·챗봇·AI 비서 개발 프로그램’을 운영했다고 23일 밝혔다. 해당 프로그램은 ▲기초세미나 ▲구현세미나 ▲심화 실습 3단계로 진행됐으며, 개인별·팀별 1:1 맞춤형 튜터링을 통한 심화 실습에는 총 29개 팀이 참여했다.참여자들은 구글 AI 스튜디오, 챗GPT(코덱스), 클로드 코드 등 생성형 AI를 활",
+    "source": "라포르시안",
+    "lang": "ko",
+    "published": "2026-12-23T09:03:31+09:00"
+   },
+   {
+    "title": "고대 구로병원, 현장 중심 AI 개발 성과 가시화",
+    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416668",
+    "summary": "[메디칼업저버 신형주 기자] 고려대학교 구로병원은 교직원 주도 현장 중심 AI 도구를 개발해 병원 업무 전반에 AI 혁신을 정착시키고 있다.지난 6월부터 의료·간호·행정·연구 등 원내 전 직군의 직원들이 현장의 수요를 반영한 앱·웹·챗봇·AI 비서 등을 직접 개발할 수 있도록 ‘앱·웹·챗봇·AI비서 개발 프로그램’을 기획해 운영해왔다. 교육 차원에 머물던 AI 활용을 병원 운영 전반으로 확대하기 위해 마련된 이번 프로그램은 ‘기초세미나-구현세미나-심화실습’의 3단계 과정으로 진행됐다.특히 개인별·팀별 1:1 맞춤형 튜터링을 통해 A",
+    "source": "메디컬옵저버",
+    "lang": "ko",
+    "published": "2026-12-23T08:49:21+09:00"
+   },
+   {
+    "title": "Nurses Fought a Plan to Cancel 52 Shifts a Year Without Pay, and Won",
+    "link": "https://nurse.org/news/low-census-call-offs-nurses-forced-pto/",
+    "summary": "Nurses at Providence's Petaluma Valley Hospital in Northern California spent more than a year in contract talks, fighting a management proposal that, according to the National Union of Healthcare Workers…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-23T07:41:13+09:00"
+   },
+   {
+    "title": "Nurse Alert: Medline Bed Recall Now Linked to 7 Deaths, 35 Serious Injuries",
+    "link": "https://nurse.org/news/medline-bed-recall-deaths-nursing-homes/",
+    "summary": "Medline has recalled and discontinued every Medline Brand bed, rail, mattress and accessory on the market over a potential fire hazard and entrapment risk, and the company had received reports…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-23T06:35:51+09:00"
+   },
+   {
+    "title": "에스포항병원 ‘송년의 밤’ 개최… 10년 근속 직원 노고 치하",
+    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019552",
+    "summary": "[의학신문·일간보사=박재영 기자] 에스포항병원(대표병원장 김문철)은 지난 18일 임직원이 참석한 가운데 ‘송년의 밤’ 행사를 열고 2026년 한 해의 성과를 돌아보며 화합을 다졌다.이날 행사는 10년 근속자 시상을 비롯해 대외 감사장·상장 수여식, 2027년 경영방침 공모전 포상 순으로 진행됐다. 장기근속 시상에서는 이수윤 진료부장, 은상진 진단검사의학과 과장, 이동우 신경외과 과장을 포함해 간호·진단·물리치료·보육·조리 등 다양한 직종의 직원 22명이 10년간의 노고를 인정받아 금배지를 수여받았다.병원의 대외적 성과를 공유하며 자",
+    "source": "의학신문",
+    "lang": "ko",
+    "published": "2026-12-23T05:28:25+09:00"
+   },
+   {
+    "title": "Sutter Health Nurses Strike at 15 Northern California Facilities",
+    "link": "https://nurse.org/news/sutter-nurses-strike-december-2026/",
+    "summary": "Image source: @calnursesPart of Nurse.org’s Nurse Strike Intelligence data series, built on a proprietary database tracking a decade of U.S. registered-nurse strikes (2017–2026).Nurses and health care workers at 15 Sutter…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-23T02:05:12+09:00"
+   },
+   {
+    "title": "Best FNP Programs in Massachusetts for 2026",
+    "link": "https://nurse.org/education/fnp-programs-massachusetts/",
+    "summary": "The top family nurse practitioner (FNP) programs in Massachusetts are at the University of Massachusetts Lowell, MCPHS University, and Simmons University, based on our scoring of academic quality, affordability, online…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-23T02:00:00+09:00"
+   },
+   {
+    "title": "Best NP Programs in Massachusetts for 2026",
+    "link": "https://nurse.org/education/np-programs-massachusetts/",
+    "summary": "The University of Massachusetts Lowell, MCPHS University, and the University of Massachusetts Amherst offer the best nurse practitioner (NP) programs in Massachusetts, based on our scoring of academic quality, affordability,…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-23T02:00:00+09:00"
+   },
+   {
+    "title": "Best PMHNP Programs in Massachusetts for 2026",
+    "link": "https://nurse.org/education/pmhnp-programs-massachusetts/",
+    "summary": "If you're planning to become a psychiatric-mental health nurse practitioner (PMHNP) in Massachusetts, the University of Massachusetts Amherst, the University of Massachusetts Boston, and MCPHS University are the place to…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-23T02:00:00+09:00"
+   },
+   {
+    "title": "서남병원, 간호·간병통합서비스 평가 전국 상위 3%",
+    "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045698",
+    "summary": "서울시 서남병원이 간호·간병통합서비스 성과평가에서 최고 등급인 S등급을 받아 전국 상위 3%에 들었다.서남병원은 이달 발표된 국민건강보험공단 ‘2026년 간호·간병통합서비스 제공기관 성과평가’에서 98점을 받아 전국 723개 참여기관 중 19위에 올랐다고 22일 밝혔다. 서남병원은 서비스 참여율과 특별수당 지급 및 인센티브 환류 이행실적에서 각각 30점 만점을 받았다. 교육전담간호사 배치와 안전사고 예방 장비 구비, 낙상·욕창·감염관리 항목에서도 만점을 받았다.간호·간병통합서비스는 보호자나 개인 간병인 대신 간호인력이 입원환자의 간",
+    "source": "청년의사",
+    "lang": "ko",
+    "published": "2026-12-22T11:56:49+09:00"
+   },
+   {
+    "title": "법사위, 간호법·의료법 등 보건의료 관련 법안 처리",
+    "link": "http://www.khanews.com/news/articleView.html?idxno=254475",
+    "summary": "국회 법제사법위원회가 국민의힘의 의사일정 보이콧 속에서도 보건의료 분야 주요 법안을 통과시켜 의료현장에 적지 않은 변화가 예상된다.진료지원업무(PA)를 수행하는 간호사의 국가자격 도입을 골자로 한 간호법 개정안과 병원급 의료기관의 적정 인력기준을 마련하는 의료법 개정안, 의료기사의 의료기관 외 업무 수행 근거를 마련하는 의료기사 등에 관한 법률 개정안 등이 법사위 문턱을 넘었다.여기에 국립대학병원에 대한 국가 지원을 강화하는 국립대학병원 설치 및 지원법 개정안과 야간·휴일 소아진료체계를 개선하는 응급의료에 관한 법률 개정안까지 포함",
+    "source": "병원신문",
+    "lang": "ko",
+    "published": "2026-12-21T17:45:00+09:00"
+   },
+   {
+    "title": "‘Filipino nurses are increasingly influencing how services are designed, delivered, researched, led and governed’",
+    "link": "https://www.nursingtimes.net/workforce/filipino-nurses-are-increasingly-influencing-how-services-are-designed-delivered-researched-led-and-governed-21-12-2026/",
+    "summary": "Jerome Babate on how Filipino nurses are increasingly influencing the future direction of nursing in the UK. The post ‘Filipino nurses are increasingly influencing how services are designed, delivered, researched, led and governed’ appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-21T17:00:46+09:00"
+   },
+   {
+    "title": "Recognising and managing hyperglycaemia in people with diabetes",
+    "link": "https://www.nursingtimes.net/assessment-skills/recognising-and-managing-hyperglycaemia-in-people-with-diabetes-21-12-2026/",
+    "summary": "Prompt recognition and management of hyperglycaemia minimises the risk of acute emergencies and long-term complications. The post Recognising and managing hyperglycaemia in people with diabetes appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-21T11:34:40+09:00"
+   }
+  ],
+  "ni": [
+   {
+    "title": "로킷헬스케어, 사우디 연골재생 독점계약…150만 환자 시장 공략",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=424890",
+    "summary": "로킷헬스케어가 현지 파트너에게 임상시험과 인허가 비용을 맡기는 방식으로 사우디아라비아 연골재생 시장에 진출한다. 해외 진출에 따른 초기 투자 부담을 줄이면서 플랫폼 공급과 치료 건수에 연동한 반복 매출을 확보한다는 전략이다. 로킷헬스케어(대표 유석환)는 사우디아라비아 의료기업 라이프호프 메디컬(LifeHope Medical)과 AI 연골재생 플랫폼 독점판매 본계약을 체결했다고 23일 밝혔다. 이번 계약에서 주목할 부분은 현지 파트너가 임상시험과 사우디 식약청(SFDA) 인허가 절차를 주도하고 이에 소요되는 비용도 원칙적으로 부담한다",
+    "source": "메디파나뉴스",
+    "lang": "ko",
+    "published": "2026-12-23T09:53:58+09:00"
+   },
+   {
+    "title": "코오롱제약, 전자약 사업 진출...리솔 우울증 치료기기 판촉 계약",
+    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81960",
+    "summary": "[히트뉴스=김선경 기자] 코오롱제약이 에스테틱 사업에 이어 디지털 헬스케어 분야로 사업 영역을 확대한다.코오롱제약(대표 전승호)은 뇌신경 전자약 전문기업 리솔(대표 이승우·권구성)이 개발 중인 우울증 치료 전자약(개발명 HM-2)의 국내 판촉영업을 맡기로 22일 계약을 체결했다고 밝혔다.계약 대상인 HM-2는 리솔의 독자 기술인 '뇌파동조 기술'을 경두개 전기자극 방식에 적용한 제품이다. 1mA(밀리암페어) 미만의 미세전류를 이용해 뇌에 필요한 주파수의 리듬을 유도하는 방식이다.리솔은 현재 만 19~65세 경증·중등증 주요우울장애(",
+    "source": "히트뉴스",
+    "lang": "ko",
+    "published": "2026-12-23T08:39:44+09:00"
+   },
+   {
+    "title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
+    "link": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
+    "summary": "Arul Health’s pre-seed round was led by Redesign Health, with support from Techstars, Northwestern Medicine, the American Cancer Society and several angel investors. The post Startup Raises $2M To Help Patients Navigate Healthcare with AI appeared first on MedCity News .",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-23T08:19:22+09:00"
+   },
+   {
+    "title": "How AI Could Help Independent Medical Practices Streamline Front and Back Office Work",
+    "link": "https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/",
+    "summary": "Patients expect faster answers and more convenience than ever before, and smaller practices often struggle to keep up. This month, EverHealth announced the launch of FrontOffice+, an EHR integrated AI tool to help small practices juggle phone calls, messages, and more. The post How AI Could Help Ind",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-23T07:45:19+09:00"
+   },
+   {
+    "title": "News 12/23/26",
+    "link": "https://histalk2.com/2026/12/22/news-12-23-26/",
+    "summary": "Top News An unspecified cyber event at Orlando Health takes its electronic and telephone systems offline. A spokesperson declined to say whether ransomware was involved. Hospitals have moved to paper documentation and some surgeries have ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-23T06:24:49+09:00"
+   },
+   {
+    "title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape",
+    "link": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+    "summary": "Wearable health technology innovation is growing rapidly, with a patent applications surging by 87% from 2024 to 2025, according to a new report by Patsnap. The post Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape appeared first on MedCity News .",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-22T08:02:14+09:00"
+   },
+   {
+    "title": "Morning Headlines 12/22/26",
+    "link": "https://histalk2.com/2026/12/21/morning-headlines-12-22-26/",
+    "summary": "‘Cyber event’ disrupts Orlando Health electronic systems, phone lines Computer systems and phone lines of 20-hospital Orlando Health and its affiliate Baptist Health in Alabama are affected by a Monday morning cyber event. AdvancedMD Delays ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-22T07:34:10+09:00"
+   },
+   {
+    "title": "Curbside Consult with Dr. Jayne 12/21/26",
+    "link": "https://histalk2.com/2026/12/21/curbside-consult-with-dr-jayne-12-21-26/",
+    "summary": "’Tis the season for college-aged family members to make the rounds visiting relatives, so I was able to have some great conversations about how AI is being used in undergraduate education. I was curious whether ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-22T00:17:13+09:00"
+   },
+   {
+    "title": "Closing the Discharge Gap: How Care Navigation Speeds Long-Term Care Placement",
+    "link": "https://medcitynews.com/2026/12/closing-the-discharge-gap-how-care-navigation-speeds-long-term-care-placement/",
+    "summary": "[Sponsored] Hospital discharge delays aren’t just a bed shortage – they’re a planning failure. See how early care navigation helps families decide faster and frees up beds. The post Closing the Discharge Gap: How Care Navigation Speeds Long-Term Care Placement appeared first on MedCity News .",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-21T23:59:15+09:00"
+   },
+   {
+    "title": "Readers Write: Patients Almost Never Refuse the AI Scribe. That Should Worry You",
+    "link": "https://histalk2.com/2026/12/21/readers-write-patients-almost-never-refuse-the-ai-scribe-that-should-worry-you/",
+    "summary": "Patients Almost Never Refuse the AI Scribe. That Should Worry YouBy Nargiza Noimann-Zander Nargiza Noimann-Zander, MBA is founder of X-Technology. Ask a practice leader how patients react to the AI scribe and the answer is ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-21T23:39:55+09:00"
+   },
+   {
+    "title": "Readers Write: Three Does Not Need to be a Crowd",
+    "link": "https://histalk2.com/2026/12/21/readers-write-three-does-not-need-to-be-a-crowd/",
+    "summary": "Three Does Not Need to be a CrowdBy Gennady Gekht, MD Gennady Gekht, MD, MBA is chief clinical officer at Hygia. As technology continues to evolve and patient populations age, we need to be prepared ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-21T23:27:34+09:00"
+   },
+   {
+    "title": "AI Was Supposed to Shrink the Clinician Inbox — It Turned Writing Into Reviewing",
+    "link": "https://medcitynews.com/2026/12/ai-was-supposed-to-shrink-the-clinician-inbox-it-turned-writing-into-reviewing/",
+    "summary": "Every draft also forces a small decision: send it, edit it, or discard it and start again. Across a full inbox, those decisions add up to constant switching that rarely shows up in time logs. The post AI Was Supposed to Shrink the Clinician Inbox — It Turned Writing Into Reviewing appeared first on ",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-21T23:09:00+09:00"
+   },
+   {
+    "title": "How Can Understaffed Hospitals, Healthcare Facilities Improve Staff Retention, Avoid Clinician Burnout and Maintain Patient Safety?",
+    "link": "https://medcitynews.com/2026/12/how-can-understaffed-hospitals-healthcare-facilities-improve-staff-retention-avoid-clinician-burnout-and-maintain-patient-safety/",
+    "summary": "[Sponsored] Overtime, agency costs and scheduling chaos are pushing clinicians out the door. In an Inovalon-sponsored webinar, executives discussed how workforce technology helps leaders stabilize staffing before patient safety suffers. The post How Can Understaffed Hospitals, Healthcare Facilities ",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-21T21:30:00+09:00"
+   }
+  ]
+ },
+ "papers": [
+  {
+   "title": "Self-Reporting Modalities for Postoperative Pain Assessment in Inpatients Undergoing Orthopedic Surgery: Randomized Controlled Trial.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43227351/",
+   "journal": "JMIR human factors",
+   "authors": "Hazem D, Rohde D, Marmor MT",
+   "pubdate": "2026 Dec 22"
+  },
+  {
+   "title": "Experiences and Support Needs of Community Health Workers Using mHealth Apps for Older Adult Health Management in China: Qualitative Interview Study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43227328/",
+   "journal": "Journal of medical Internet research",
+   "authors": "Shen Y, Wang X, Chen M 외",
+   "pubdate": "2026 Dec 22"
+  },
+  {
+   "title": "Quality, Understandability, Actionability, and Readability of Generative AI Patient Education for Comorbid Hypertension and Diabetes: Cross-Sectional Benchmarking Study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43227311/",
+   "journal": "JMIR medical informatics",
+   "authors": "Wang Z, Li X, Li M 외",
+   "pubdate": "2026 Dec 22"
+  },
+  {
+   "title": "Understanding digital health use among postpartum women in Alberta, Canada: A qualitative focus group study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43227195/",
+   "journal": "PLOS digital health",
+   "authors": "Kurkova V, Modanloo S, Wu Y 외",
+   "pubdate": "2026 Dec 22"
+  },
+  {
+   "title": "Shadow AI and Patient-Data Governance in Hospital Nursing: Multistakeholder Qualitative Study Using the Theory of Workarounds.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43226747/",
+   "journal": "Journal of medical Internet research",
+   "authors": "Zhang J, Lin Q, Niu Y 외",
+   "pubdate": "2026 Dec 22"
+  },
+  {
+   "title": "Effects of a Smartphone-Based Self-Monitoring Application on Health-Promoting Behaviors Among Nursing Students: A Randomized Crossover Trial.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43226710/",
+   "journal": "Journal of nutrition education and behavior",
+   "authors": "Higashitsuji A, Otsuka T, Kinouchi C 외",
+   "pubdate": "2026 Dec 22"
+  },
+  {
+   "title": "Evaluating the Use of ChatGPT as an Assistive Tool in Health Research: Findings From an Early Adoption Period.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43226152/",
+   "journal": "American journal of health promotion : AJHP",
+   "authors": "Demir Avci Y, Yapar D, Tokur Sonuvar E",
+   "pubdate": "2026 Dec 22"
+  },
+  {
+   "title": "Reliability of ChatGPT-4 responses to workplace bullying in operating room nursing.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43225931/",
+   "journal": "Work (Reading, Mass.)",
+   "authors": "Güngör S, Koraş Sözen K, Maraş Baydoğan G",
+   "pubdate": "2026 Dec 22"
+  },
+  {
+   "title": "Measuring Low-Value Care Across Adult, Paediatric and Neonatal Intensive Care: A Scoping Review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43225025/",
+   "journal": "Nursing in critical care",
+   "authors": "Al-Qadimi FYH, Badawy W",
+   "pubdate": "2027 Jan"
+  },
+  {
+   "title": "The Health Needs of Homebound Older Adults and the Implications for Nursing and Health Services: An Umbrella Review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43224163/",
+   "journal": "Journal of clinical nursing",
+   "authors": "Parker C, Bohlender C, Flynn D 외",
+   "pubdate": "2026 Dec 21"
+  }
+ ]
+}
