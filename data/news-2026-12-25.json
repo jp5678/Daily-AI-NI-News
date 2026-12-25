@@ -1,0 +1,566 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T10:01:13.676239+09:00",
+ "articles": {
+  "ai": [
+   {
+    "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+    "summary": "오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요 AI 개발사의 실제 기술 수준을 파악하기 어렵다는 사실이 드러나고 있다.오픈AI는 23일(현지시간) AI 연구 가속화 보고서를 업데이트하고, 내부 모델의 성능과 연구 생산성에 관한 추가 데이터를 공개했다.지난 11월18일 발표한 보고서에서는 AI 에이전트가 인간에게 2~4시간 걸리는 연구 작업을 스스로 완료하는 비율이 7개월 만에 23%",
+    "source": "AI타임스",
+    "lang": "ko",
+    "published": "2026-12-25T09:45:35+09:00"
+   },
+   {
+    "title": "대구형 제조 AX 상설 협력체계 '디맥스(D-M.AX) 얼라이언스' 본격화",
+    "link": "https://www.etnews.com/20261225000012",
+    "summary": "대구 지역 제조기업의 인공지능 전환(AX)을 전방위적으로 이끌 상설 협력체계가 본격적인 가동에 들어갔다. 대구테크노파크(대구TP)는 지난 22일 지역 제조기업의 AX를 촉진하기 위한 '팀대구 D-M.AX(디맥스) 얼라이언스' 구성 킥오프 회의를 개최하고 본격적인 출범 준비에 착수했다고 밝혔다. '디맥스(D-M.AX) 얼라이언스'는 지역 내 27개 혁신기관이 보유한 전문성과 연구·실증 인프라, 각종 기업지원사업을 유기적으로 연결해 제조 현장의 애",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-25T09:29:21+09:00"
+   },
+   {
+    "title": "우림아이씨티, 하와이 코나 커피로 스마트팜·식품 검사 시장 진출 추진… 수확부터 원두까지 AI로 선별",
+    "link": "https://www.etnews.com/20261224000103",
+    "summary": "초분광 인공지능(AI) 선별 전문기업 ㈜우림아이씨티(대표 김도훈, 글로벌 브랜드 SINVIAI)가 하와이 코나 커피를 발판으로 스마트팜과 식품 품질 검사 시장 진출에 나선다. 폐플라스틱 선별 현장에서 쌓은 비전·초분광 AI 기술을 커피 열매 수확부터 생두, 로스팅 원두 선별까지 적용해, 재활용에 이은 두 번째 성장축으로 키운다는 구상이다. 우림아이씨티는 하와이 바이오이코노미 포럼 재단이 소개하는 하와이 실증(POC) 프로젝트 '지능형 선택적 진",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-25T09:00:00+09:00"
+   },
+   {
+    "title": "[AI 선정 2026 국내 10대 뉴스]'수출 1조달러'·'AI發 해킹' 등",
+    "link": "https://www.etnews.com/20261224000254",
+    "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 국내 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해 AI가 기술적 가능성을 넘어 국가 경제와 산업 경쟁력을 좌우하는 핵심 변수로 자리 잡았고, 다가오는 2027년은 AI를 실제 산업 생산성과 새로운 시장으로 연결하는 해가 될 가능성이 크다고 분석했다. ◆반도체 수출 사상 첫 전체 과반 돌파, '연간 수출",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-25T08:00:00+09:00"
+   },
+   {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-25T07:32:42+09:00"
+   },
+   {
+    "title": "Why tech made us feel insane this year",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-25T01:01:28+09:00"
+   },
+   {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-25T00:00:00+09:00"
+   },
+   {
+    "title": "KB금융, AI 기능조직을 사업조직으로 전환…AI플랫폼부문총괄 신설",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43425",
+    "summary": "KB금융그룹(회장 이재근)이 인공지능(AI)을 기존 금융서비스의 지원 기능에서 핵심 사업 영역으로 격상하고 AI 기반 금융 플랫폼으로의 전환을 가속화한다.KB금융은 24일 AI·디지털 사업 역량 강화와 계열사 간 협업 확대, 미래 성장동력 확보를 골자로 한 2027년 조직개편을 실시했다고 밝혔다.핵심은 기존 AI·디지털 기능조직을 사업조직으로 전환한 ‘AI플랫폼부문총괄’ 신설이다. 그룹의 AI·플랫폼 및 리테일 사업을 관장하며, 산하 AI플랫폼기획부에 AI 전환 기획, 데이터 분석, 디지털 고객경험 개선, 리테일 전략기획 기능을 집",
+    "source": "인공지능신문",
+    "lang": "ko",
+    "published": "2026-12-24T19:22:46+09:00"
+   },
+   {
+    "title": "AI is giving people an extreme case of future shock",
+    "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-24T19:00:00+09:00"
+   },
+   {
+    "title": "셀렉트스타, ICLR 2027 논문 채택...AI 가드레일의 오차단 줄여",
+    "link": "http://www.newstheai.com/news/articleView.html?idxno=22104",
+    "summary": "셀렉트스타는 한양대 LRNING 연구실과 공동 작성한 논문이 국제표현학습학회(ICLR) 2027 메인 리서치 트랙에 채택됐다고 24일 밝혔다. ICLR 2027은 내년 4월 26일부터 30일까지 미국 샌프란시스코에서 열린다.AI 가드레일은 생성형 AI에 들어오는 요청과 생성된 답변을 검사해 유해 콘텐츠나 개인정보 유출, 내부 정책 위반 등을 방지하는 안전장치다. 이때 허용 여부를 판정하는 모델을 가드 모델이라고 한다. 가령 보이스피싱 수법에 관한 정보는 일반 고객에게 제공하기 어렵지만 금융사 내부의 사기 예방 교육에는 필요할 수 있",
+    "source": "THE AI",
+    "lang": "ko",
+    "published": "2026-12-24T10:18:16+09:00"
+   },
+   {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-24T07:19:38+09:00"
+   },
+   {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-24T03:51:10+09:00"
+   },
+   {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-24T03:12:10+09:00"
+   },
+   {
+    "title": "The problem with crop-based jet fuel",
+    "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-frie",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-24T02:00:00+09:00"
+   },
+   {
+    "title": "See the data behind our investigation of deaths at the border",
+    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information co",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-24T02:00:00+09:00"
+   },
+   {
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agent",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-24T02:00:00+09:00"
+   },
+   {
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress antic",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-23T22:10:00+09:00"
+   },
+   {
+    "title": "This astrophysicist’s techniques could reveal the very first stars",
+    "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+    "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoct",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-23T19:00:00+09:00"
+   },
+   {
+    "title": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "source": "OpenAI 뉴스",
+    "lang": "en",
+    "published": "2026-12-23T09:00:00+09:00"
+   },
+   {
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "source": "OpenAI 뉴스",
+    "lang": "en",
+    "published": "2026-12-23T09:00:00+09:00"
+   }
+  ],
+  "it": [
+   {
+    "title": "[시큐리티핫이슈] 빅테크·K보안까지...양자내성암호 전환 탄력",
+    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725470",
+    "summary": "[디지털투데이 황치규 기자] 양자컴퓨터 공격을 견디도록 설계한 새로운 암호 체계인 양자내성암호(PQC)에 대한 열기가 고조되고 있다. AI가 기존 암호 체계를 위협할 수 있다는 우려 속에 여러 빅테크 기업들이 미국 국립표준기술연구소(NIST) PQC 표준으로 가능한 한 빨리 옮길 것을 촉구하고 나서면서 PQC로 전환하려는 국내외 업체들 행보가 점점 빨라지는 모양새다. 빅테크 및 주요 AI 기업들은 당초 목표로 했던 PQC 전환 시점을 앞당겼다.ㆍ빅테크, 새 암호체계로 전환 속도 낸다ㆍMS, 양자내성암호 전환 2년 앞당긴다…목표는 2",
+    "source": "디지털투데이",
+    "lang": "ko",
+    "published": "2026-12-25T09:33:30+09:00"
+   },
+   {
+    "title": "해외여행은 1번지는 일본, 로밍 데이터는 프랑스서 펑펑",
+    "link": "https://zdnet.co.kr/view/?no=20261225080148",
+    "summary": "[지디넷코리아]올해 SK텔레콤 가입자가 해외에서 가장 많이 찾은 나라는 일본인데, 데이터를 가장 많이 쓴 나라는 프랑스다. 많이 가는 여행지와 데이터를 많이 쓰는 여행지가 따로 있던 셈이다.SK텔레콤이 공개한 ‘2026 T 로밍 결산’에 따르면, 올해 1월부터 10월까지 로밍 이용자가 다녀간 나라는 모두 187개국이다. 전 세계 곳곳으로 여행을 떠났지만 세 명 중 한 명은 일본행을 택했다.여행객이 가장 많이 떠난 달은 여름휴가가 몰리는 7~8월을 제치고 겨울방학과 새해 휴가가 있는 1월이 가장 붐볐다.T로밍 이용자가 가장 많이 찾은",
+    "source": "ZDNet Korea",
+    "lang": "ko",
+    "published": "2026-12-25T08:15:01+09:00"
+   },
+   {
+    "title": "현대차그룹, 올해 美 판매 190만대 첫 돌파 전망…4년 연속 최다 경신",
+    "link": "https://www.etnews.com/20261225000011",
+    "summary": "현대차그룹(현대차·기아·제네시스)이 올해 미국 신차 시장의 역성장 속에서도 1986년 현지 진출 이후 처음으로 연간 판매 190만대를 돌파할 전망이다. 신형 하이브리드차 판매 호조로 4년 연속 최다 판매를 경신하며 미국 3위 포드와의 격차도 크게 좁힐 것으로 관측됐다. 25일 미국 시장조사업체 콕스 오토모티브와 오토블로그에 따르면 현대차그룹의 올해 미국 신차 판매량은 지난해(183만6167대)보다 3.6% 늘어난 190만2374대로 예상됐다.",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-25T07:52:15+09:00"
+   },
+   {
+    "title": "유럽 전기차 연간 판매량, 사상 첫 300만대 돌파",
+    "link": "https://www.etnews.com/20261225000010",
+    "summary": "유럽 전기차 시장이 올해 연간 기준 처음으로 300만대 고지를 넘어섰다. 25일 유럽자동차공업협회(ACEA)에 따르면 올해 1~11월 유럽 전기차 판매량은 328만9575대로 집계됐다. 전년 동기(227만6430대) 대비 44.5% 급증한 수치다. 유럽 전기차 연간 판매량은 2023년 201만8885대로 처음 200만대를 돌파했으나 2024년 199만3102대로 소폭 감소했고, 지난해 258만5187대로 반등했다. 올해 들어 가파른 성장세를 보",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-25T07:43:07+09:00"
+   },
+   {
+    "title": "주미 中대사관, 트럼프 '칩 통제법' 서명 방침에 즉각 반발",
+    "link": "https://www.etnews.com/20261225000009",
+    "summary": "주미 중국대사관이 도널드 트럼프 미국 대통령의 대(對)중국 반도체 수출통제법안 서명 방침에 강하게 반발하며 단호한 대응을 예고했다. 미국과 중국이 무역휴전을 6개월 연장하기로 발표한 지 하루 만에 양국 간 긴장이 다시 고조될 가능성이 제기된다. 로이터통신에 따르면 주미 중국대사관은 24일(현지시간) 오후 성명을 내고 “중국은 미국에 무역·기술 사안을 정치화하고 무기화하는 행위를 그만두고 법안 절차를 중단할 것을 재차 촉구한다”고 밝혔다. 이어",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-25T07:22:05+09:00"
+   },
+   {
+    "title": "트럼프, 대중 반도체 수출통제법 “거부권 행사 않고 서명할 것”",
+    "link": "https://www.etnews.com/20261225000008",
+    "summary": "도널드 트럼프 미국 대통령이 연방의회를 만장일치로 통과한 대(對)중국 반도체 수출통제 강화법에 서명하겠다는 뜻을 밝혔다. 미국과 중국이 무역 휴전을 내년 7월 10일까지 6개월 연장하기로 발표한 지 불과 하루 만에 나온 결정으로, 양국 간 기술 패권 갈등이 다시 격화할 조짐을 보이고 있다. 트럼프 대통령은 24일(현지시간) 미 NBC 방송과의 전화 인터뷰에서 “이 법안은 많은 문제를 야기할 수 있다고 생각하지만, 거부권을 행사하지 않고 서명할",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-25T07:16:22+09:00"
+   },
+   {
+    "title": "“10억 계좌 반토막 났어도 월 배당 770만원”…퇴사 후 93년생 배당 파이어족이 살아남는 법",
+    "link": "https://www.etnews.com/20261224000304",
+    "summary": "증시 급락으로 주식 계좌 평가액이 고점 대비 크게 줄었지만 매달 770만원 안팎의 배당금을 받는 1993년생 투자자가 주목받고 있다. 자산을 불리는 것보다 매달 들어오는 현금흐름에 집중한 커버드콜 상장지수펀드(ETF) 투자 전략이다. 최근 유튜브 채널 '현대차증권 TV'에 출연한 '이프로의 배당라이프' 운영자이자 '배당 투자 처음 공부'의 저자 이상규 작가는 월급 230만원대 직장인에서 배당 투자자로 성장한 과정을 공개했다. 금융권 종사자가 아",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-25T06:00:00+09:00"
+   },
+   {
+    "title": "초음파 검사도 로봇이?…몸 위 움직이며 장기 살핀다",
+    "link": "https://www.etnews.com/20261223000476",
+    "summary": "로봇팔이 사람의 몸 위를 움직이며 초음파 검사를 하는 영상이 화제입니다. 중국 광둥성인민병원은 호주 초음파 전문가들을 초청해 여러 장기를 살펴볼 수 있는 자율 초음파 로봇을 선보였습니다. 중국 의료로봇 기업 쿠보트에 따르면 자사의 초음파 로봇은 검사 영상을 분석해 탐촉자의 위치와 각도, 몸을 누르는 힘을 조절합니다. 또 검사에 필요한 단면을 저장하고 측정과 진단을 보조할 수 있습니다. 영상이 확산되면서 로봇이 초음파 검사자를 대체하는 것 아니냐",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-25T06:00:00+09:00"
+   },
+   {
+    "title": "4 new Tesla models making their debut in 2027",
+    "link": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+    "summary": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-25T06:00:00+09:00"
+   },
+   {
+    "title": "4 downsides of using solar thermal energy you should know about",
+    "link": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
+    "summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-25T02:45:00+09:00"
+   },
+   {
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-25T01:40:54+09:00"
+   },
+   {
+    "title": "Singapore plans charges against Megaspeed",
+    "link": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+    "summary": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-25T01:13:19+09:00"
+   },
+   {
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-25T01:13:17+09:00"
+   },
+   {
+    "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
+    "link": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
+    "summary": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-25T00:45:00+09:00"
+   },
+   {
+    "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+    "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+    "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-tim",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-25T00:07:42+09:00"
+   },
+   {
+    "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+    "link": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+    "summary": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are \"rebranded\" DJI gear.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-24T22:55:27+09:00"
+   },
+   {
+    "title": "The popular tablets that are losing software support in 2027",
+    "link": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
+    "summary": "A new year means a new batch of tablets that will stop receiving OS and security updates. If you have one of these, it might be time to upgrade.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-24T22:15:00+09:00"
+   },
+   {
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-24T22:08:03+09:00"
+   },
+   {
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-24T21:52:12+09:00"
+   },
+   {
+    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to im",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-24T21:34:55+09:00"
+   }
+  ],
+  "nurse": [
+   {
+    "title": "심평원, ‘AX 혁신본부’ 신설…AI 기반 심사·평가 전환 추진",
+    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=49434",
+    "summary": "건강보험심사평가원(심평원)이 인공지능(AI) 전환(AX)을 가속화하고 데이터 기반 정책 지원 기능을 강화하기 위해 조직개편과 인사를 단행했다.심평원은 보건의료 환경 변화에 대응하고 정부의 주요 보건의료 정책을 효과적으로 뒷받침하기 위해 직제 개편·인사를 실시했다고 12월 24일 밝혔다.이번 개편은 부서 간 칸막이를 해소하고 △심사·평가 업무의 AX △일차의료 혁신, 방문진료 수가, 질환별 재택관리 등 주요 시범사업의 객관적 근거 창출 및 본사업 전환 지원 △공공정책급여 안착 △수가·약제 기능 강화에 중점을 뒀다.심평원은 심사·평가",
+    "source": "간호사신문",
+    "lang": "ko",
+    "published": "2026-12-25T05:19:56+09:00"
+   },
+   {
+    "title": "서울김포공항 우리들병원, 간호·간병통합서비스 평가 3년 연속 A등급",
+    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019768",
+    "summary": "[의학신문·일간보사=이상만 기자] 서울김포공항 우리들병원(병원장 백운기)이 최근 국민건강보험공단 주관 ‘간호·간병통합서비스 성과평가’에서 3년 연속 A등급을 획득했다.서울김포공항 우리들병원은 서비스 참여율, 경력 간호사 비율, 환자 안전 및 감염관리 등 주요 평가 항목 10개에서 만점을 기록하며 안정적인 병동 운영 역량을 인정받았다.2019년 해당 서비스를 도입한 서울김포공항 우리들병원은 간호·간병통합병동에서 전문 간호인력이 입원 환자를 직접 돌보고 있다. 특히 척추·관절 질환 환자의 수술 전후 간호를 비롯해 낙상 예방과 감염관리에",
+    "source": "의학신문",
+    "lang": "ko",
+    "published": "2026-12-24T16:59:56+09:00"
+   },
+   {
+    "title": "응급의료 평가 전국 상위 15% 서남병원, 지역응급의료센터 도전",
+    "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045822",
+    "summary": "응급의료기관 평가에서 3회 연속 최고 등급을 받은 서울시 서남병원이 내년 지역응급의료센터 지정을 추진한다.서남병원은 보건복지부가 지난 11일 발표한 ‘2026년 응급의료기관 평가’에서 93.3점으로 최고 등급인 A등급을 받았다고 24일 밝혔다. 전국 지역응급의료기관 중 상위 15%에 해당하며 서울에서는 19곳 중 4위를 기록했다.이번 평가에서 서남병원은 시설·장비·인력 등 필수 영역 기준을 모두 충족했다. 전담 의사와 전담 전문의, 전담 간호사 관련 지표를 비롯해 환자 분류 신뢰수준과 응급의료정보망(NEDIS) 충실도에서도 최고 등",
+    "source": "청년의사",
+    "lang": "ko",
+    "published": "2026-12-24T16:16:23+09:00"
+   },
+   {
+    "title": "한림대강남성심병원, '2027 희망온돌 따뜻한 겨울나기' 캠페인 동참",
+    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416759",
+    "summary": "[메디칼업저버 이지현 기자] 한림대강남성심병원은 16일 서울 동작구 신대방1동 주민센터 열린 신대방1동 마주봄차담회에 참석해 '2027 희망온돌 따뜻한 겨울나기' 캠페인 성금 모금에 동참했다고 24일 밝혔다. 신대방1동 직능단체협의회 주관으로 마련된 이번 행사는 지역사회 취약계층의 따뜻한 겨울나기를 지원하고 나눔 문화를 확산하기 위해 진행됐다.이날 한림대강남성심병원에서는 이승대 행정부원장과 심미화 간호부장 등이 참석해 성금 모금에 동참하며 지역사회 구성원들과 함께 이웃사랑·상생의 의미를 나눴다.'2027 희망온돌 따뜻한 겨울나기'는",
+    "source": "메디컬옵저버",
+    "lang": "ko",
+    "published": "2026-12-24T14:20:43+09:00"
+   },
+   {
+    "title": "2027 Nurse Appreciation Calendar: Nursing Weeks, Days and Months",
+    "link": "https://nurse.org/articles/nurse-appreciation-calendar/",
+    "summary": "National Nurses Week gets the most attention, but the 2027 calendar holds at least 47 days, weeks and months that recognize nurses. Most were created by specialty nursing organizations to…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-24T05:50:22+09:00"
+   },
+   {
+    "title": "Best FNP Programs in Indiana for 2026",
+    "link": "https://nurse.org/education/fnp-programs-indiana/",
+    "summary": "The best family nurse practitioner (FNP) programs in Indiana are at Indiana University South Bend, Purdue University Global, and Indiana University Northwest, based on our scoring of academic quality, affordability,…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-24T02:00:00+09:00"
+   },
+   {
+    "title": "Best NP Programs in Indiana for 2026",
+    "link": "https://nurse.org/education/np-programs-indiana/",
+    "summary": "Purdue University Global, the University of Southern Indiana, and Purdue University have the best nurse practitioner (NP) programs in Indiana, based on our scoring of academic quality, affordability, online flexibility,…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-24T02:00:00+09:00"
+   },
+   {
+    "title": "Best PMHNP Programs in Indiana for 2026",
+    "link": "https://nurse.org/education/pmhnp-programs-indiana/",
+    "summary": "Purdue University, the University of Southern Indiana, and Purdue University Global lead our list of psychiatric-mental health nurse practitioner (PMHNP) programs in Indiana. We ranked them on academic quality, affordability,…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-24T02:00:00+09:00"
+   },
+   {
+    "title": "‘If we still had more beds, no one would be cared for in a corridor’",
+    "link": "https://www.nursingtimes.net/hospital-nursing/if-we-still-had-more-beds-no-one-would-be-cared-for-in-a-corridor-23-12-2026/",
+    "summary": "Linda Nazarko discusses the reasons for and solutions to the increased rates of ‘corridor care’ in NHS hospitals. The post ‘If we still had more beds, no one would be cared for in a corridor’ appeared first on Nursing Times .",
+    "source": "Nursing Times",
+    "lang": "en",
+    "published": "2026-12-23T17:00:29+09:00"
+   },
+   {
+    "title": "The Biggest Nurse Strikes in America, Ranked by Impact",
+    "link": "https://nurse.org/news/biggest-nurse-strikes-ranked/",
+    "summary": "Part of Nurse.org's Nurse Strike Intelligence data series, built on a proprietary database tracking a decade of U.S. registered-nurse strikes (2017–2026).Updated 12/23/26Not every nurse strike lands the same way. A…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-23T17:00:00+09:00"
+   },
+   {
+    "title": "3rd Annual Nurse Leaders Summit Comes to Charlotte in February 2027",
+    "link": "https://nurse.org/news/nurse-leaders-summit/",
+    "summary": "Nurse.org is a promotional partner of the Nurse Leaders Summit.>> Register Now and Save 20% With Code NURSE.ORGThe 3rd Annual Nurse Leaders Summit takes place February 22-23, 2027, in Charlotte,…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-23T17:00:00+09:00"
+   }
+  ],
+  "ni": [
+   {
+    "title": "A Five-Star Hospital Is Not a Five-Star Surgeon",
+    "link": "https://medcitynews.com/2026/12/a-five-star-hospital-is-not-a-five-star-surgeon/",
+    "summary": "Many of the hospitals on these lists are genuinely excellent, but it’s important to examine what these rankings look at and what they leave out. The post A Five-Star Hospital Is Not a Five-Star Surgeon appeared first on MedCity News .",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-24T23:45:00+09:00"
+   },
+   {
+    "title": "실천약, 비대면진료 시행령 일부 개선에도 안전장치 공백 지적",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=425122",
+    "summary": "비대면진료 제도화에 따른 의료법 시행령이 24일부터 시행된 가운데, 실천하는약사회가 입법예고안의 일부 절차적 결함은 개선됐으나 핵심 안전장치는 여전히 미흡하다고 지적했다. 실천하는약사회는 입법예고 기간 보건복지부에 조문별 수정 문안과 법리 검토를 담은 공식 의견서를 제출했으며, 지난 23일 공포된 최종 시행령과 이를 대조한 결과를 24일 공개했다. 실천하는약사회에 따르면 최종 시행령에는 중개매체 신고·인증 관련 업무를 포괄적으로 위탁할 수 있도록 한 조항이 삭제됐다. 해당 업무의 위탁 내용을 사전에 공고하고 관보에 고시하는 의무도",
+    "source": "메디파나뉴스",
+    "lang": "ko",
+    "published": "2026-12-24T23:27:10+09:00"
+   },
+   {
+    "title": "[주식] 펩트론, 월 1회 비만약 임상 속도…주가 4%↑",
+    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82038",
+    "summary": "오늘의 증시시장 지수KOSPI: 5,246.43 (▲0.44%)KOSDAQ: 737.23 (▼0.45%)상승 종목비보존 제약(+5.50%), 펩트론(+4.19%), 한미사이언스(+3.10%), 일성아이에스(+2.86%), 종근당홀딩스(+2.53%)하락 종목루닛(-24.22%), 제이에스링크(-12.55%), 로킷헬스케어(-8.82%), 씨어스(-8.51%), 지투지바이오(-6.34%) 오늘의 이슈펩트론(+4.19%): 월 1회 투여 비만치료제 임상 1상 첫 투여한미사이언스(+3.10%): 한미약품과 지역사회공헌 인정 '최고등급' 획",
+    "source": "히트뉴스",
+    "lang": "ko",
+    "published": "2026-12-24T17:23:04+09:00"
+   },
+   {
+    "title": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety",
+    "link": "https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/",
+    "summary": "A Kaiser Permanente nurse who works in the health system’s San Francisco location described AI tools that she believes is jeopardizing patient safety and diminishing the judgment of nurses. Another suggested patient privacy is being threatened as AI listens to patient calls and then is used on one-o",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-24T11:18:22+09:00"
+   },
+   {
+    "title": "Robotic Procedures On the Rise, But OR Infrastructure Still Lags",
+    "link": "https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/",
+    "summary": "Nearly a quarter of all surgeries in the U.S. are robotic-assisted, and that number is expected to grow. Hospitals must adapt accordingly to changing needs in the operating room as more robotics are added. The post Robotic Procedures On the Rise, But OR Infrastructure Still Lags appeared first on Me",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-24T06:50:04+09:00"
+   },
+   {
+    "title": "MediciNova’s Molecule Fails to Beat Placebo in Late-Stage Test in ALS",
+    "link": "https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/",
+    "summary": "MediciNova said the numerical changes reported for its oral small molecule, MN-166, were not enough to be statistically significant in the pivotal ALS clinical trial. The study drug is an old anti-inflammatory medication that MediciNova is trying to repurpose for neurological applications. The post ",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-24T02:51:59+09:00"
+   },
+   {
+    "title": "Clinical AI in 2027: What Will Scale & What Will Stall",
+    "link": "https://medcitynews.com/2026/12/clinical-ai-in-2027-what-will-scale-what-will-stall/",
+    "summary": "Here are three uses of clinical AI expected to scale in 2027 and two that may stall The post Clinical AI in 2027: What Will Scale & What Will Stall appeared first on MedCity News .",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-23T23:55:00+09:00"
+   },
+   {
+    "title": "AI Won’t Replace Nurses – But it Could Help Save Rural Healthcare",
+    "link": "https://medcitynews.com/2026/12/ai-wont-replace-nurses-but-it-could-help-save-rural-healthcare/",
+    "summary": "Implemented properly, AI provides a way to increase operational efficiency, address chronic staffing challenges, and improve patient outcomes – throwing rural hospitals the lifeline they need to keep their heads above water, financially and operationally. The post AI Won’t Replace Nurses – But it Co",
+    "source": "MedCity News",
+    "lang": "en",
+    "published": "2026-12-23T23:17:00+09:00"
+   },
+   {
+    "title": "News 12/23/26",
+    "link": "https://histalk2.com/2026/12/22/news-12-23-26/",
+    "summary": "Top News An unspecified cyber event at Orlando Health takes its electronic and telephone systems offline. A spokesperson declined to say whether ransomware was involved. Hospitals have moved to paper documentation and some surgeries have ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-23T06:24:49+09:00"
+   }
+  ]
+ },
+ "papers": [
+  {
+   "title": "Invisible Digital Care Work: Formal and Informal Proxy Use of Patient-Facing Digital Health Services for Older Adults-An Integrative Review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239699/",
+   "journal": "Public health nursing (Boston, Mass.)",
+   "authors": "Kasperska-Dębowska P, Kędziora-Kornatowska K",
+   "pubdate": "2026 Dec 24"
+  },
+  {
+   "title": "Climate Change and Sustainability in Nursing Education: A Scoping Review of Learning Needs, Teaching Strategies and Curricular Integration.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239265/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Domínguez JAG, García-Rodríguez LC, Gómez HG 외",
+   "pubdate": "2026 Dec 21"
+  },
+  {
+   "title": "Explainable Artificial Intelligence Alerts and Nurses' Appropriate Reliance: A Randomized Vignette Study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239264/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Clej E, Tănase AD, Ilie AC",
+   "pubdate": "2026 Dec 18"
+  },
+  {
+   "title": "Occupational Exhaustion in Pediatric Emergency Hospital Staff: Longitudinal Health Monitoring (2021-2024).",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239262/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Popa MV, Marina V, Grigoroiu M",
+   "pubdate": "2026 Dec 18"
+  },
+  {
+   "title": "Nurses' Experiences and Perceptions of Digital Technology Use Across Diverse Professional Settings: A Qualitative Descriptive Study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239258/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Gómez Ibáñez R, Navarro-Martínez O, Prieto-Contreras L 외",
+   "pubdate": "2026 Dec 15"
+  },
+  {
+   "title": "An ExploratoryCross-Sectional Study of Perceived Artificial Intelligence Readiness and Self-Reported Clinical Decision-Making Among Hospital Nurses.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239255/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Allam SME, Ibrahim FM, Khider YIA 외",
+   "pubdate": "2026 Dec 14"
+  },
+  {
+   "title": "Artificial Intelligence Integration in Nursing Education: Perceived Barriers Among Nurse Educators and Nursing Students at a Public Nursing Higher Education Institution in Gauteng, South Africa.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239243/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Mhlongo MJ, Makhene A, Nene SE",
+   "pubdate": "2026 Dec 4"
+  },
+  {
+   "title": "AI as a New Voice in the Multidisciplinary Team: An Interpretative Phenomenological Study of Interprofessional Collaboration in Mental Health Practice.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239242/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Alghamdi HM, Alyousef SM, Alhamidi SA",
+   "pubdate": "2026 Dec 4"
+  },
+  {
+   "title": "Ethical Decision-Making in Nursing Management: Comparing Nurse Managers and Generative Artificial Intelligence.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239227/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "González-García A, Pérez-González S, Vallejo Llorente V 외",
+   "pubdate": "2026 Nov 26"
+  },
+  {
+   "title": "Frailty and Integration: A Narrative Review of Geriatric Oncology Nursing in the Era of Global Aging.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43236648/",
+   "journal": "Cancer management and research",
+   "authors": "Zhou X, Xie B",
+   "pubdate": "2026 Dec 19"
+  }
+ ]
+}
