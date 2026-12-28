@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T09:31:29.037382+09:00",
+ "articles": {
+  "ai": [
+   {
+    "title": "티머니모빌리티, 서울 자율주행택시 호출 서비스 개시…최대 6개월 무료 이용",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43439",
+    "summary": "티머니모빌리티(대표 조동욱)는 통합이동 플랫폼 ‘티머니GO’를 통해 서울 자율주행택시 호출 서비스를 시작한다고 28일 밝혔다.티머니모빌리티는 서울시 자율주행택시 호출 플랫폼 사업자로 참여하며, 시민들의 자율주행 서비스 이용 활성화를 위해 강남 지역 운영 구간에서 최대 6개월간 탑승 요금 전액을 지원한다.이용자는 티머니GO 앱에서 ‘자율주행 택시’를 선택해 호출하면 된다. 티머니GO를 포함한 3개 앱이 이날부터 호출 서비스를 제공한다. 신규 가입자에게는 2000원 상당의 택시 할인쿠폰을 제공하고, 대중교통 이용 후 자율주행택시 또는",
+    "source": "인공지능신문",
+    "lang": "ko",
+    "published": "2026-12-28T09:29:13+09:00"
+   },
+   {
+    "title": "[AI리더의 서가] 백엔드 개발자를 위한 시스템 설계 with 클로드 코드",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=218775",
+    "summary": "백엔드 개발자를 위한 시스템 설계 with 클로드 코드손경덕 | 영진닷컴2026년 12월 18일추천이유저자는 온라인 경매 서비스를 처음부터 끝까지 구축하면서 이벤트 스토밍, 유스케이스 분석, 도메인 주도 설계의 실제 적용 방법을 보여줍니다. 독자는 아키텍처 선택, 이벤트 기반 연동, 동시성 설계 등 실무 문제를 해결하며 AI 시대에 필요한 설계 역량을 기를 수 있습니다.상세보기 AI는 몇 분 만에 수천 줄의 코드를 내놓지만, 어디서 경계를 나누고 어떤 규칙을 지킬지까지 정해 주지는 않는다. 정해 둔 것 없이 쌓인 코드는 규모가 커질",
+    "source": "AI타임스",
+    "lang": "ko",
+    "published": "2026-12-28T09:00:00+09:00"
+   },
+   {
+    "title": "[강종진의 K-사진과 미래]사진 이후의 사진을 준비할 시간",
+    "link": "https://www.etnews.com/20261225000053",
+    "summary": "사진은 한 장의 이미지라는 틀을 넘어 현실을 디지털 세계로 옮기는 기본 언어에 가까워졌다. 사람과 공간, 사물과 사건, 시간의 변화가 끊임없이 시각정보로 기록되고 축적되며, 그 정보는 다시 AI와 산업, 행정과 교육, 문화와 기록의 기반으로 활용되고 있다. 오늘날 사진은 더 이상 촬영된 결과물만을 의미하지 않고 현실을 해석하고 저장하며 다시 불러오는 거대한 시각체계로 확장되고 있다. 이 변화에서 가장 중요한 것은 사진계가 또다시 변화의 핵심 자",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-28T09:00:00+09:00"
+   },
+   {
+    "title": "케이메디허브-바스젠바이오, AI 기반 안드로겐성 탈모 치료제 개발 협력",
+    "link": "https://www.etnews.com/20261228000025",
+    "summary": "대구경북첨단의료산업진흥재단(케이메디허브·이사장 박구선)는 신약개발지원센터가 최근 바스젠바이오(대표 김호)와 업무협약(MOU)을 맺고, 안드로겐성 탈모 치료제 개발을 위해 협력하기로 했다고 28일 밝혔다. 바스젠바이오는 대규모 임상·유전체 코호트와 멀티오믹스 데이터, 인공지능(AI) 기술을 활용해 새로운 치료 타깃을 발굴하는 신약개발 전문기업이다. 자체 개발한 AI 신약개발 플랫폼과 77만 명 규모 임상·유전체 코호트를 보유하고 있다. 케이메디허",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-28T08:55:06+09:00"
+   },
+   {
+    "title": "인티큐브, 금융권 대형 사업 수주·AI 서비스 출시…AX 기업 도약",
+    "link": "https://www.etnews.com/20261228000022",
+    "summary": "인공지능(AI) 및 콘택트센터 전문기업 인티큐브(대표 조형석)가 2026년 금융권 대형 인프라 사업 수주와 AI 기술 사업화, 신규 서비스 출시 등을 잇달아 성사시키며 사업 영역을 확대했다. 기존 콘택트센터 구축 사업을 기반으로 AI 전환(AX), 클라우드, AI 에이전트는 물론 소비자 대상(B2C) AI 콘텐츠 시장까지 진출하며 사업 포트폴리오 다각화에 속도를 내고 있다. 인티큐브는 올해 약 110억원 규모 신한카드 통신인프라 고도화 사업을",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-28T08:49:57+09:00"
+   },
+   {
+    "title": "오픈AI 사장 “AI 코드도 개발자가 책임져야…정부·민간 안보 표준 시급”",
+    "link": "https://www.etnews.com/20261228000019",
+    "summary": "인공지능(AI)이 작성한 소프트웨어 코드가 전 세계 디지털 생태계로 확산하는 가운데 AI가 생성한 코드라고 하더라도 최종 책임은 개발자가 져야 한다는 지적이 나왔다. 27일(현지시간) 그레그 브록먼 오픈AI 사장은 미 경제전문지 포천과의 인터뷰에서 “개발자는 '무슨 일이 일어나고 있는지 이해하고 있으며 문제가 발생하면 이를 해결해야 할 책임은 나에게 있다'고 느껴야 한다”며 “코드가 생성되고 병합(신설 코드를 기존 코드와 합치는 일)을 진행할",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-28T08:35:46+09:00"
+   },
+   {
+    "title": "“내년 체르노빌급 대재앙 올수도”…'AI 대부' 힌턴, 초지능 위험 경고",
+    "link": "https://www.etnews.com/20261228000017",
+    "summary": "'인공지능(AI) 대부'로 불리는 노벨 물리학상 수상자 제프리 힌턴 캐나다 토론토대 명예교수가 내년에 AI 분야의 체르노빌 원전 사고가 일어날 가능성을 경고했다. 힌턴 교수는 27일(현지시간) 미국 ABC 방송 인터뷰에서 “오픈AI 이사회 소속인 폴 크리스티아노를 비롯한 많은 사람이 2027년이 AI가 지배권을 장악하려 시도할 해가 될 것이라고 생각한다”고 지적했다. 힌턴 교수는 영국계 캐나다인으로 컴퓨터 과학자이자 심리학자다. 인공 신경망과",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-28T08:26:22+09:00"
+   },
+   {
+    "title": "경기도, 바이오 AI 산업 육성 첫 5개년 밑그림…'4대 전략' 제안",
+    "link": "https://www.etnews.com/20261228000016",
+    "summary": "경기도가 바이오산업의 인공지능(AI) 전환을 위한 첫 5개년 육성 밑그림을 마련했다. 경기도와 경기도경제과학진흥원(원장 김현곤)은 도내 바이오산업의 글로벌 경쟁력 강화를 위한 4대 추진전략과 10대 정책과제를 담은 '경기도 바이오 인공지능 산업 육성 기본계획(2027년~2031년)' 수립 연구보고서를 발간했다고 28일 밝혔다. 이 연구는 지난해 1월 시행된 '경기도 바이오 인공지능 산업 육성 및 지원 조례'에 따라 추진됐다. AI 기술이 신약",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-28T08:26:15+09:00"
+   },
+   {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-28T07:15:00+09:00"
+   },
+   {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-28T04:32:22+09:00"
+   },
+   {
+    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+    "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+    "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant enc",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-28T03:35:03+09:00"
+   },
+   {
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-28T02:00:00+09:00"
+   },
+   {
+    "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+    "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+    "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferr",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-28T00:09:44+09:00"
+   },
+   {
+    "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+    "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+    "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conven",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-27T23:19:17+09:00"
+   },
+   {
+    "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+    "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+    "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The articl",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-27T19:45:24+09:00"
+   },
+   {
+    "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+    "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+    "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usabil",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-27T18:54:10+09:00"
+   },
+   {
+    "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+    "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+    "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else ",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-27T18:50:42+09:00"
+   },
+   {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-27T06:30:32+09:00"
+   },
+   {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-27T03:25:12+09:00"
+   },
+   {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-26T08:25:29+09:00"
+   }
+  ],
+  "it": [
+   {
+    "title": "“영어가 트일 때까지 한 팀처럼”…스픽, 신규 브랜드 캠페인 ‘팀 스픽’·태그라인 공개",
+    "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411786",
+    "summary": "[테크월드=이광재 기자] AI 외국어 학습 솔루션 ‘스픽’을 운영하는 스픽이지랩스코리아가 새해를 앞두고 신규 브랜드 캠페인 '팀 스픽(Team Speak)'을 공개했다. 캠페인은 28일부터 TV, 유튜브 등에서 선보인다.이번 캠페인의 슬로건은 ‘영어가 트이는 일, 끝까지 스픽의 일’이다. 이와 함께 스픽은 새로운 브랜드 태그라인 ‘말하고 싶다면, 스픽!’을 선보인다.이에 대해 회사는 외국어 학습의 핵심인 ‘말하기’에 특화된 서비스로서 스픽의 정체성과 차별성을 강조한 것이라고 설명했다.회사측 설명에 의하면 이번 캠페인의 중심은 스픽의",
+    "source": "테크월드뉴스",
+    "lang": "ko",
+    "published": "2026-12-28T09:30:00+09:00"
+   },
+   {
+    "title": "비트코인 고래 손실률 2%로 축소…연말 상승 기대감↑",
+    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725576",
+    "summary": "[디지털투데이 이윤서 기자] 비트코인(BTC)을 1만개 이상 보유한 대형 고래들이 수익권에 진입했다. 비트코인 1000~1만개를 보유한 중형 고래들의 손실률도 2%까지 낮아졌다.26일(이하 현지시간) 블록체인 매체 크립토폴리탄에 따르면 크립토퀀트 애널리스트 CW8900은 지난주 토요일 중형 고래들이 손실 대부분을 만회했다고 밝혔다. 과거 시장 사이클에서 중형 고래들이 손실을 기록한 시기는 시장 저점과 맞물렸다. 그는 과거와 같은 흐름이 반복된다면 조만간 상승 랠리가 시작될 가능성이 높다고 내다봤다.중형 고래들은 하락장에서도 꾸준히",
+    "source": "디지털투데이",
+    "lang": "ko",
+    "published": "2026-12-28T09:26:43+09:00"
+   },
+   {
+    "title": "Indian courts have more than 50 million pending cases - can AI help?",
+    "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-28T09:20:31+09:00"
+   },
+   {
+    "title": "The best small ereaders that aren't a Kindle",
+    "link": "https://www.engadget.com/2352447/best-small-ereaders/",
+    "summary": "If you're looking to jump ship from the Kindle, here are the best small ereaders out there.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-28T09:15:00+09:00"
+   },
+   {
+    "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+    "link": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
+    "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-28T09:00:00+09:00"
+   },
+   {
+    "title": "英 공공·민간 잇단 사이버 공격…최대 이통사 보다폰도 뚫려",
+    "link": "https://www.etnews.com/20261228000023",
+    "summary": "영국에서 사이버 공격이 이어지는 가운데 최대 이동통신업체 보다폰도 사이버 공격을 받았다. 일간 더타임스와 가디언에 따르면 보다폰은 27일(현지시간) 성명에서 “자사의 제한된 디지털 영역에 대한 무단 접근이 확인돼 이를 차단하기 위해 영향을 받은 시스템을 즉각 오프라인으로 전환했다”고 설명했다. 보다폰은 2만5000명 고객의 일부 정보가 영향을 받아 해당 고객에게 이를 알렸으며, 통신 서비스 자체에는 차질이 없었다고 덧붙였다. 보다폰은 지난해 계",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-28T08:53:13+09:00"
+   },
+   {
+    "title": "The pros and cons of using dual SIM instead of two separate phones",
+    "link": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/",
+    "summary": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-28T08:30:00+09:00"
+   },
+   {
+    "title": "What is a SATA drive and how long do they typically last?",
+    "link": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
+    "summary": "Whether you're connecting a SATA drive directly to your PC or inside a USB-connected enclosure, it's important to keep drive's average lifespan in mind.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-28T08:00:00+09:00"
+   },
+   {
+    "title": "4 cool ways to use your Android phone with your Googlebook laptop",
+    "link": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
+    "summary": "Googlebooks work best with an Android phone. Here's what they can do, together.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-28T08:00:00+09:00"
+   },
+   {
+    "title": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…거부권 행사는 안할 듯",
+    "link": "https://www.etnews.com/20261228000015",
+    "summary": "도널드 트럼프 미국 대통령은 27일(현지시간) 대(對)중국 반도체 수출통제 강화법안에 서명하지 않겠다고 밝혔다. 해당 법안 때문에 중국의 대만 공격이 불가피하다는 의견도 공화당 의원들에게 전한 것으로 알려졌다. 트럼프 대통령은 이날 소셜미디어 트루스소셜에서 “이 법은 불필요하며 중국과의 관계에 심각한 타격을 준다”며 “법안에 서명하지 않을 것”이라고 말했다. 다만 거부권은 행사하지 않을 것을 시사했다. 그는 “이 잘못된 법안이 진행되도록 허용하",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-28T07:39:49+09:00"
+   },
+   {
+    "title": "금감원, 4대 금융 은행장 인선 집중 점검…농협금융은 제외",
+    "link": "https://www.etnews.com/20261228000014",
+    "summary": "금융감독원이 내년 초 4대 금융지주의 은행장 선임 절차를 집중적으로 점검한다. 지배구조의 투명성과 공정성 제고가 목표지만, 이세훈 전 금감원 수석부원장이 차기 회장으로 내정된 NH농협금융지주는 대상에서 빠져 이해충돌 논란이 나온다. 28일 금융당국에 따르면 금감원은 이번 주 일정을 확정해 KB·신한·하나·우리 지주 현장을 내년 1월 찾는다. 점검 결과는 내년 3월 정기 주주총회(주총) 전에 발표한다. 주총에서 다룰 독립이사 후보 추천과 행장 최",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-28T07:33:26+09:00"
+   },
+   {
+    "title": "Why some TSA checkpoints make you take your laptop out of your bag",
+    "link": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/",
+    "summary": "It all has to do with the type of scanners being used.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-28T07:30:00+09:00"
+   },
+   {
+    "title": "1월 기업경기전망 95.9…한 달 만에 다시 기준선 아래로",
+    "link": "https://www.etnews.com/20261228000012",
+    "summary": "국내 주요 기업 새해 첫 달 경기 전망이 한 달 만에 다시 부정적으로 돌아섰다. 제조업 부진이 이어진 가운데 연말 특수가 끝난 소비 관련 업종 심리까지 식었다. 한국경제인협회는 매출액 기준 600대 기업을 대상으로 기업경기실사지수(BSI)를 조사한 결과 내년 1월 전망치가 95.9로 집계됐다고 28일 밝혔다. BSI가 100보다 높으면 전월보다 경기를 긍정적으로, 낮으면 부정적으로 보는 기업이 많다는 뜻이다. 전망치는 12월 100.6으로 3개",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-28T06:58:48+09:00"
+   },
+   {
+    "title": "'데이트 폭력' 남친 몰래 등 뒤로 '이 손동작'…20대 여성의 목숨을 구했다",
+    "link": "https://www.etnews.com/20261226000048",
+    "summary": "수개월간 남자친구의 폭력과 학대에 시달리던 영국의 20대 여성이 쇼핑 도중 낯선 시민에게 폭력 피해를 알리는 손동작으로 구조 신호를 보내 구출됐다. 24일(현지시간) 영국 BBC와 미국 뉴욕포스트 등에 따르면 영국 레딩 형사법원은 강압적 통제와 고의적 상해, 흉기를 이용한 협박 등의 혐의로 기소된 크리스티얀 게오르기에프(21)에게 징역 11년을 선고했다. 출소 후에도 3년간 감독을 받도록 했다. 사건은 지난 7월 10일 영국 슬라우의 한 가전제",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-28T06:00:00+09:00"
+   },
+   {
+    "title": "“등받이 세우라고!”…비행 중 앞좌석에 주먹 날리고 몸싸움 벌여 비행기 회항",
+    "link": "https://www.etnews.com/20261223000434",
+    "summary": "비행기에서 앞좌석 승객이 등받이를 뒤로 젖혔다는 이유로 주먹을 휘둘러 여객기를 회항하게 한 20대 인도 남성이 싱가포르에서 징역형을 선고받았다. 22일(현지시간) 영국 BBC방송은 현지 매체를 인용해 싱가포르 법원이 기내에서 승객을 폭행하고 공무집행 중인 경찰관에게 상해를 입힌 혐의로 인도 국적의 A씨(29·남)에게 2개월이 넘는 징역형을 선고했다고 보도했다. 사건은 지난 9월 20일 밤, 싱가포르에서 인도 티루치라팔리로 향하는 싱가포르 저비용",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-28T06:00:00+09:00"
+   },
+   {
+    "title": "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출",
+    "link": "https://zdnet.co.kr/view/?no=20261227220133",
+    "summary": "[지디넷코리아]삼성전자에서 반도체 사업을 담당하는 디바이스솔루션(DS)부문이 외부 협력사 해킹으로 개인정보가 1600건 이상 유출됐다.27일 김형연 조국혁신당 의원실이 개인정보보호위원회에서 제출받은 자료에 따르면 개인정보위는 \"11일 삼성전자의 개인정보 유출신고 접수 후 (개인정보위는) 23일 조사에 착수했고, 자료제출 요구와 현장조사 등으로 정확한 유출 경위와 규모, 안전조치 의무 준수 여부 등을 확인하고 있다\"고 밝혔다. 개인정보 이달 6~8일 유출됐다. 삼성전자는 이를 9일 인지하고 11일 신고했다. 유출된 개인정보는 ▲이름과",
+    "source": "ZDNet Korea",
+    "lang": "ko",
+    "published": "2026-12-27T22:04:51+09:00"
+   },
+   {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-26T11:00:37+09:00"
+   },
+   {
+    "title": "German voice actors who fear being dubbed out of existence by AI",
+    "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-26T09:15:05+09:00"
+   },
+   {
+    "title": "China warns of global economic chaos over US chip law",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-25T23:01:20+09:00"
+   }
+  ],
+  "nurse": [
+   {
+    "title": "삼성바이오로직스, JPMHC 11년 연속 초청… 성장 비전 공개",
+    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=49455",
+    "summary": "삼성바이오로직스가 내년 1월 열리는 ‘2027 JP모건 헬스케어 콘퍼런스(JPMHC)’에 참가해 중장기 성장 비전을 제시한다고 12월 28일 밝혔다.제45회 JPMHC는 내년 1월 11~14일(현지시간) 미국 샌프란시스코에서 열리며 500여 개 기업과 9000명 이상의 업계 관계자가 모일 전망이다. 2017년부터 11년 연속 공식 초청을 받은 삼성바이오로직스는 행사 둘째 날인 12일 오후 3시 더 웨스틴 세인트 프란시스 호텔 ‘그랜드 볼룸’에서 발표한다. 그랜드 볼룸은 초청 기업 중 25곳에만 허락되는 핵심 무대로, 글락소스미스클라",
+    "source": "간호사신문",
+    "lang": "ko",
+    "published": "2026-12-28T09:25:45+09:00"
+   },
+   {
+    "title": "[2026 국회 결산(하)]의료기관 의무는 늘고 부담은 여전…병원계, 실효성 있는 지원 요구",
+    "link": "http://www.khanews.com/news/articleView.html?idxno=254736",
+    "summary": "2026년 국회 보건의료 분야에서는 지역·필수의료 지원을 위한 입법 성과와 함께 의료기관의 운영 및 인력 관리에 영향을 미치는 다양한 법률 개정과 정책 논의가 이어졌다.환자안전과 의료서비스 질 향상을 위한 의료기관의 책임을 강화하고 의료인력의 업무 범위와 배치기준을 구체화하려는 움직임이 대표적이다.비대면진료 제도화와 병원급 의료기관의 보건의료인력 적정 배치기준 마련, 진료지원 전담간호사 자격체계 정비, 의료기사 업무 범위 조정, 응급의료체계 개편 등 의료현장의 진료 방식과 인력 운영에 직접적인 영향을 미칠 사안들도 국회와 정부의 주",
+    "source": "병원신문",
+    "lang": "ko",
+    "published": "2026-12-28T08:28:56+09:00"
+   },
+   {
+    "title": "묶지 말라는 말, 탓하지 않겠다는 말",
+    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019750",
+    "summary": "[민성기=제니스병원 원장/의사평론가] 새벽 세 시, 병동에서 전화가 온다. 고관절 수술을 받고 온 할머니가 침대에서 내려오겠다고 발버둥을 치신다고 했다. 소 여물을 주러 가야 한다는 것이다.간호사가 묻는다. \"원장님, 어떻게 할까요.\"병원과 요양원의 밤은 낮과 다를 수 있다. 뇌졸중 직후나 고령 환자의 수술 직후에는 밤에 섬망이 찾아오곤 한다.선택지는 셋이다. 묶거나, 약을 쓰거나, 지켜보거나.묶으면 당장은 안전하다. 그러나 묶인 환자는 더 불안해하고, 섬망은 오래가기 쉽다. 근육은 빠지고 걸음은 무뎌진다. 묶는다고 덜 넘어진다는",
+    "source": "의학신문",
+    "lang": "ko",
+    "published": "2026-12-28T06:00:00+09:00"
+   },
+   {
+    "title": "[언저리뉴스①] 퇴근길 선의에 돌아온 고소장…1만814명 탄원",
+    "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045750",
+    "summary": "2026년은 ‘결정’의 해였다. 의대 정원과 의대 3곳 신설, 수가체계 개편, 도수치료 관리급여가 잇따라 확정됐다. 그러나 결정됐다고 해결된 건 아니었다. 책임과 부담을 누가 질지를 두고 현장은 여전히 들끓었다. 청년의사는 의료계를 뒤흔든 ‘10대 뉴스’와 작지 않은 파장을 남긴 ‘언저리 뉴스’로 2026년을 정리했다.2022년 3월, 코로나19 격리병동. 야간 근무를 마친 A간호사가 퇴근하려던 참에 호출벨이 울렸다. 담당 환자는 아니었다. 그래도 병실에 들어갔다.환자는 급성 호흡부전 상태였다. 끝내 의식을 되찾지 못한 채 그해 1",
+    "source": "청년의사",
+    "lang": "ko",
+    "published": "2026-12-26T07:07:16+09:00"
+   }
+  ],
+  "ni": [
+   {
+    "title": "큐라클, 美 바이오 파트너링서 기술이전 논의",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=425187",
+    "summary": "큐라클은 내년 1월 11~14일(현지시간) 미국 샌프란시스코에서 열리는 '바이오 파트너링(BIO Partnering @ JPM Week)'에 참석한다고 28일 밝혔다. 당뇨병성 신증 치료 후보물질 'CU01'의 해외 판권 이전을 논의하고, 경구용 망막질환 치료 후보물질 'CU06'의 미국 임상 2b상 계획을 글로벌 제약사에 공유할 예정이다. 바이오 파트너링은 미국바이오협회(BIO)가 JP모건 헬스케어 콘퍼런스 기간에 맞춰 여는 사업협력 행사다. 제약·바이오 기업과 투자기관이 개별 미팅을 통해 기술이전, 공동개발, 투자 등을 논의한다",
+    "source": "메디파나뉴스",
+    "lang": "ko",
+    "published": "2026-12-28T09:11:35+09:00"
+   },
+   {
+    "title": "에이프릴바이오, JP모건 헬스케어 콘퍼런스 참가",
+    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82057",
+    "summary": "[히트뉴스=허승아 기자] 에이프릴바이오가 JP모건 헬스케어 콘퍼런스에 참가해 글로벌 제약사들과 사업 협력 기회를 모색한다.에이프릴바이오는 내년 1월 11일부터 14일까지 미국 샌프란시스코에서 열리는 '2027 JP모건 헬스케어 콘퍼런스'에 참가한다고 28일 밝혔다.회사는 이번 행사에서 글로벌 제약·바이오 기업들과 미팅을 진행하고 핵심 플랫폼 기술과 △소간섭 리보핵산(siRNA) △항체-약물 접합체(ADC) △이중항체 자가면역질환 치료제 등 신규 파이프라인을 소개할 계획이다.특히 최근 합류한 황선진 부사장이 직접 참석해 글로벌 제약사",
+    "source": "히트뉴스",
+    "lang": "ko",
+    "published": "2026-12-28T07:55:24+09:00"
+   },
+   {
+    "title": "Morning Headlines 12/28/26",
+    "link": "https://histalk2.com/2026/12/27/morning-headlines-12-28-26/",
+    "summary": "Orlando Health Officials say cyberattack is contained Orlando Health continues its recovery from a cyberattack that forced it to take systems offline on December 20 and focuses on protecting from the Artex AI hacking tool. ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-28T04:02:36+09:00"
+   },
+   {
+    "title": "Monday Morning Update 12/28/26",
+    "link": "https://histalk2.com/2026/12/27/monday-morning-update-12-28-26/",
+    "summary": "Top News Orlando Health continues its recovery from a cyberattack that forced it to take systems offline on December 20. The health system confirms that Epic provided 400 secured Chromebooks to keep patient services running. ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-28T02:57:44+09:00"
+   }
+  ]
+ },
+ "papers": [
+  {
+   "title": "Generative artificial intelligence in Nursing Simulation: From Application to Evidence and Governance.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243336/",
+   "journal": "Asian nursing research",
+   "authors": "Shin H",
+   "pubdate": "2026 Oct 8"
+  },
+  {
+   "title": "Clinical translation and implementation of artificial intelligence-based decision support in adult intensive care units: A scoping review of workflow integration, clinician response, and patient outcomes.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43242807/",
+   "journal": "Australian critical care : official journal of the Confederation of Australian Critical Care Nurses",
+   "authors": "Tumanggor RD, Hikmat R, Sukardin S 외",
+   "pubdate": "2026 Dec 26"
+  },
+  {
+   "title": "Digital and Multimedia-Based Preoperative Patient Education: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43241534/",
+   "journal": "Journal of clinical nursing",
+   "authors": "Shaahmadi F, Arefi Z",
+   "pubdate": "2026 Dec 25"
+  },
+  {
+   "title": "Living With an Ostomy in Public Digital Narratives: A Source-Contextual Sentiment Analysis of YouTube Comments and Patient-Organisation Website Stories.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43241531/",
+   "journal": "Journal of clinical nursing",
+   "authors": "Caruso R, Di Pasquale C",
+   "pubdate": "2026 Dec 25"
+  },
+  {
+   "title": "Invisible Digital Care Work: Formal and Informal Proxy Use of Patient-Facing Digital Health Services for Older Adults-An Integrative Review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239699/",
+   "journal": "Public health nursing (Boston, Mass.)",
+   "authors": "Kasperska-Dębowska P, Kędziora-Kornatowska K",
+   "pubdate": "2026 Dec 24"
+  },
+  {
+   "title": "Climate Change and Sustainability in Nursing Education: A Scoping Review of Learning Needs, Teaching Strategies and Curricular Integration.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239265/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Domínguez JAG, García-Rodríguez LC, Gómez HG 외",
+   "pubdate": "2026 Dec 21"
+  },
+  {
+   "title": "Explainable Artificial Intelligence Alerts and Nurses' Appropriate Reliance: A Randomized Vignette Study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239264/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Clej E, Tănase AD, Ilie AC",
+   "pubdate": "2026 Dec 18"
+  },
+  {
+   "title": "Occupational Exhaustion in Pediatric Emergency Hospital Staff: Longitudinal Health Monitoring (2021-2024).",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239262/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Popa MV, Marina V, Grigoroiu M",
+   "pubdate": "2026 Dec 18"
+  },
+  {
+   "title": "Nurses' Experiences and Perceptions of Digital Technology Use Across Diverse Professional Settings: A Qualitative Descriptive Study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239258/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Gómez Ibáñez R, Navarro-Martínez O, Prieto-Contreras L 외",
+   "pubdate": "2026 Dec 15"
+  },
+  {
+   "title": "An ExploratoryCross-Sectional Study of Perceived Artificial Intelligence Readiness and Self-Reported Clinical Decision-Making Among Hospital Nurses.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43239255/",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "authors": "Allam SME, Ibrahim FM, Khider YIA 외",
+   "pubdate": "2026 Dec 14"
+  }
+ ]
+}
