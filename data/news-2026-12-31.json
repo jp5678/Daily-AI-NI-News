@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T10:28:40.045432+09:00",
+ "articles": {
+  "ai": [
+   {
+    "title": "\"가상세계 프로그래밍하고 실제 로봇을 훈련한다\"…바이트댄스, 월드모델 ‘시드월드’ 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43505",
+    "summary": "중국 바이트댄스(ByteDance)가 가상세계의 공간 구조부터 물체의 움직임, 카메라 시점, 사건의 발생 조건까지 프로그래밍할 수 있는 차세대 월드모델을 선보이며 피지컬 AI(Physical AI) 기술 경쟁에 본격적으로 나섰다.바이트댄스 시드(Seed) 연구팀은 지난 29일 프로그래밍 가능한 월드모델 ‘시드월드 1.0 프리뷰(SeedWorld 1.0 Preview)’를 공식 공개했다. 자연어 프롬프트 중심의 기존 월드모델에서 벗어나 가상세계를 정밀하게 설계하고 제어할 수 있는 시뮬레이션 환경으로 발전시킨 것이 핵심이다.기존 생성형",
+    "source": "인공지능신문",
+    "lang": "ko",
+    "published": "2026-12-31T10:09:46+09:00"
+   },
+   {
+    "title": "LG전자, CES서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+    "link": "https://www.etnews.com/20261231000002",
+    "summary": "LG전자가 'CES 2027'에서 인공지능(AI) 기반 통합 전장 솔루션 'LG 온스파이어'를 공개한다고 31일 밝혔다. 개별 전장 부품 공급을 넘어 AI를 중심으로 다양한 차량 기능과 서비스를 통합하는 사업을 강화한다. LG 온스파이어는 차량 개발 초기 단계부터 AI를 핵심 요소로 적용할 수 있도록 지원하는 통합 솔루션이다. 완성차 업체 차량 구조와 브랜드에 맞춰 AI·하드웨어·소프트웨어를 조합해 제공한다. LG전자는 자동차 산업이 소프트웨어",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-31T10:00:00+09:00"
+   },
+   {
+    "title": "김선동 GIST 교수, '아마존 연구상' 수상…낯선 환경서 스스로 규칙 파악·학습 AI 연구 추진",
+    "link": "https://www.etnews.com/20261231000025",
+    "summary": "광주과학기술원(GIST·총장 임기철) 김선동 AI학과 교수가 글로벌 기업 아마존(Amazon)이 수여하는 '2026년 아마존 연구상(Amazon Research Award)'을 수상했다고 31일 밝혔다. 김 교수는 인공지능(AI)이 처음 접하는 환경의 작동 원리와 목표를 스스로 파악해 코드로 작성하고, 실제 결과가 예측과 다르면 이를 수정하는 '자기개선 에이전트' 연구를 제안해 에이전트 AI 분야 수상자로 선정됐다. 김 교수는 AI가 사전에 규",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-31T09:52:03+09:00"
+   },
+   {
+    "title": "새해 화두는 '신뢰할 수 있는 AI'...NIA, 12대 AI·디지털 트렌드 발표",
+    "link": "https://www.etnews.com/20261231000024",
+    "summary": "한국지능정보사회진흥원(NIA)은 '2027년 12대 AI·디지털 트렌드' 보고서를 발간했다고 31일 밝혔다. 올해는 지난해 발표한 트렌드가 실제로 어떻게 전개되고 있는지 살펴보는 진단 과정을 새롭게 도입했다. 2026년 12대 트렌드의 당초 전망과 실제 변화를 비교해 '발전 단계'와 '변화 흐름'의 두 가지 기준으로 구분했다. NIA는 2026년을 AI 경쟁력 확보를 위한 기술·인프라 투자가 확대되고, 산업과 일상에서 AI가 직접 수행하는 일의",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-31T09:49:22+09:00"
+   },
+   {
+    "title": "전남대, 기아·지역 부품기업과 미래차 협력 강화…공동연구소 설립·기업 기술지원 방안 등 논의",
+    "link": "https://www.etnews.com/20261231000023",
+    "summary": "전남대학교 미래모빌리티학과는 최근 브리브 광주 바이 롯데호텔에서 기아, 광주글로벌모터스(GGM), 지역 자동차 부품기업과 함께 미래 모빌리티 산업 발전과 산학협력 강화를 위한 'JKN Meeting'을 열었다. '함께하는 산학협력, 함께 여는 미래 모빌리티'를 주제로 열린 이번 행사에는 나명환 전남대 AI융합대학장, 박병석 기아 특수차량연구소 상무, 박정환 전남광주통합특별시 AI모빌리티국장을 비롯해 지역 자동차 부품기업 대표와 대학 관계자 등",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-31T09:48:46+09:00"
+   },
+   {
+    "title": "전남정보문화산업진흥원, 창의융합교육원 AI·디지털 교실 교육 성료…초·중생 576명 참여",
+    "link": "https://www.etnews.com/20261231000019",
+    "summary": "전남정보문화산업진흥원(원장 이인용)은 초·중학생을 대상으로 추진한 '2026년 인공지능(AI)·디지털 교실' 운영을 성공적으로 마무리했다고 31일 밝혔다. 이번 교육은 전남광주통합특별시·나주시·전남광주통합특별시교육청이 지원하고 진흥원이 수행하는 '2026년 소프트웨어(SW) 미래채움사업(전남)'의 일환으로 추진됐다. 진흥원은 전남광주통합특별시교육청 전남창의융합교육원과 협력해 전남 초등학교 5~6학년 및 중학교 1~2학년 학생을 대상으로 AI·디",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-31T09:44:56+09:00"
+   },
+   {
+    "title": "올해 SW기술자 일 평균임금 43만5345원…전년 比 4.9% 상승",
+    "link": "https://www.etnews.com/20261231000016",
+    "summary": "한국인공지능·소프트웨어산업협회(KOSA)는 '2026년 소프트웨어(SW)기술자 임금실태조사' 결과를 바탕으로 SW기술자 평균임금을 공표하고, 일평균임금이 43만5345원으로 전년(41만4762원) 대비 4.96% 상승했다고 31일 밝혔다. SW기술자 임금실태조사는 SW기술 인력의 임금 동향을 파악하고 SW사업의 인건비 기준을 제공하기 위해 '통계법'과 'SW 진흥법' 제46조, 같은 법 시행령 제38조에 따라 실시하는 국가승인 통계다. 이번에",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2026-12-31T09:34:45+09:00"
+   },
+   {
+    "title": "\"묻는 AI에서 일 맡기는 AI로\" - 12월 영풍문고 AI 베스트셀러 10선",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219028",
+    "summary": "\"묻는 AI에서 일 맡기는 AI로\"2026년 12월 영풍문고 AI 베스트셀러 10선 상세보기 2026년을 마무리하는 12월의 마지막 날, 영풍문고 AI 분야 도서를 결산한다. 12월 순위에는 한 해 동안 달라진 독자의 관심이 담겼다. AI에게 무엇을 물을지를 넘어 어떤 일을 어떻게 맡길지를 알려 주는 책들이 앞자리를 차지했다.1위는 길벗이 펴낸 『클로드 코드 제대로 시작하기』다. 바이브 코딩에서 출발해 스펙 주도 개발 (SDD)과 하네스 엔지니어링까지 나아간다. 2위 『된다! 하루 만에 끝내는 제미나이 활용법』(전면 개정판)은 노트",
+    "source": "AI타임스",
+    "lang": "ko",
+    "published": "2026-12-31T09:00:00+09:00"
+   },
+   {
+    "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+    "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+    "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag error",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-31T03:17:47+09:00"
+   },
+   {
+    "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+    "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hun",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-31T02:35:15+09:00"
+   },
+   {
+    "title": "When AI agents call, South Korea says it's OK to hang up",
+    "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+    "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-31T01:38:56+09:00"
+   },
+   {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-31T00:27:00+09:00"
+   },
+   {
+    "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+    "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+    "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even he",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-30T23:46:24+09:00"
+   },
+   {
+    "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+    "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+    "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-30T22:26:54+09:00"
+   },
+   {
+    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+    "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+    "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero D",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-30T20:21:33+09:00"
+   },
+   {
+    "title": "Job titles of the future: Neural implant trainer",
+    "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+    "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor c",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-30T19:00:00+09:00"
+   },
+   {
+    "title": "Here are the climate highs and lows of 2026",
+    "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+    "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable ",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-30T19:00:00+09:00"
+   },
+   {
+    "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+    "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+    "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne I",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-30T19:00:00+09:00"
+   },
+   {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-30T09:02:26+09:00"
+   },
+   {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-30T08:23:56+09:00"
+   }
+  ],
+  "it": [
+   {
+    "title": "TCL, 태블릿 PC 라인업 확대…‘TAB A1 NXTPAPER’ 공식 출시",
+    "link": "https://www.epnc.co.kr/news/articleView.html?idxno=412010",
+    "summary": "[테크월드=이광재 기자] TCL이 휴대성과 디스플레이 성능을 겸비한 11인치 태블릿 ‘TAB A1 NXTPAPER’를 국내 공식 출시한다고 31일 밝혔다.이번 제품은 426g의 가벼운 무게와 6.2mm의 슬림한 두께로 휴대성을 높여 이동 중에도 독서와 콘텐츠 감상, 손글씨 필기 등을 즐기는 소비자를 겨냥했다.TAB A1 NXTPAPER는 메탈 유니바디 디자인에 IP54 등급의 방진·방수 성능을 갖췄고 8000mAh 배터리를 탑재하고 20W 고속 충전을 지원해 외부에서의 사용 편의성도 고려했다. 또 6GB RAM과 128GB의 기본",
+    "source": "테크월드뉴스",
+    "lang": "ko",
+    "published": "2026-12-31T10:15:00+09:00"
+   },
+   {
+    "title": "전기차→ESS…美 배터리 시장 대전환",
+    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726728",
+    "summary": "[디지털투데이 최재원 기자] 미국 배터리 산업이 전기차 중심에서 에너지저장장치(ESS)로 사업 영역을 확대하고 있다. 전기차 수요 둔화로 생산 계획을 조정하는 가운데 상대적으로 가격이 저렴한 리튬인산철(LFP) 배터리의 현지 생산과 AI 데이터센터용 ESS 시장 공략에 속도를 내고 있다.30일(이하 현지시간) 인사이드EVs에 따르면 올해 미국 배터리 산업의 주요 변화로 LFP 배터리 현지 생산 확대와 ESS 사업 전환, 배터리 가격 상승 등이 꼽혔다.포드는 지난달 18일 30억달러(약 4조14억원)를 투자한 미시간주 마셜 공장에서",
+    "source": "디지털투데이",
+    "lang": "ko",
+    "published": "2026-12-31T10:07:06+09:00"
+   },
+   {
+    "title": "방탄소년단이 붉게 물들인 싱가포르",
+    "link": "https://www.etnews.com/20261231000022",
+    "summary": "방탄소년단(BTS)의 음악과 붉은 조명으로 싱가포르를 꾸민 한 달간의 도시 축제가 31일 막을 내린다. 싱가포르 관광청과 협업한 'BTS THE CITY ARIRANG - SINGAPORE'는 지난 1일 개막해 31일까지 싱가포르 전역에",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-31T09:47:53+09:00"
+   },
+   {
+    "title": "구글, 31일 韓 인앱결제 수수료 개편…업계 “정부 시정명령 취지 온전히 못 담아”",
+    "link": "https://www.etnews.com/20261231000014",
+    "summary": "구글이 해가 바뀌기 직전인 31일부터 한국에서 새로운 인앱결제 수수료 정책을 시행한다. 지난 10월 방송미디어통신위원회의 과징금 부과 및 시정명령 의결 이후 내놓은 후속 조치지만, 국내 게임업계는 결제방식 선택권만 형식적으로 넓혔을 뿐 기존의 과도한 수수료 구조가 여전하다며 반발하고 있다. 특히 과거 위법행위로 발생한 피해에 대한 실질적 배상과 정부의 원상회복 조치가 병행돼야 한다는 목소리를 냈다. 구글이 새롭게 적용하는 수수료 정책에 따르면,",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-31T09:30:05+09:00"
+   },
+   {
+    "title": "'체포만 100번' 美 상습 절도범, 스타벅스 또 털었다…석방 질문에 '씨익'",
+    "link": "https://www.etnews.com/20261230000397",
+    "summary": "미국에서 각종 범죄 혐의로 100차례가량 체포된 전력이 있는 30대 남성이 스타벅스 매장에서 상습적으로 물건을 훔친 혐의로 또다시 경찰에 붙잡혔다. 지역 주민들은 남성의 체포 소식에 안도했지만, 정작 남성은 석방 가능성을 묻는 취재진의 질문에 미소를 지으며 여유로운 태도를 보였다. 29일(현지시간) 미국 뉴욕포스트에 따르면 뉴욕경찰(NYPD)은 이날 뉴욕 퀸스의 한 주거단지 인근에서 상습 절도 혐의를 받는 존델 할리(39)를 체포했다. 할리는",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-31T09:30:00+09:00"
+   },
+   {
+    "title": "“하루 8시간 녹음하라”…中 직장인들 사생활까지 들여다보는 사원증",
+    "link": "https://www.etnews.com/20261230000341",
+    "summary": "중국 직장 곳곳에서 직원들의 대화를 녹음하고 위치까지 추적하는 스마트 사원증이 확산하면서 사생활 침해와 노동자 통제에 대한 우려가 커지고 있다. 30일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)에 따르면 최근 중국 상하이의 한 직장인이 온라인을 통해 회사가 직원들의 증명사진을 수집하고 위치 추적 기능이 탑재된 사원증을 도입할 계획이라고 밝혔다. 회의적인 반응이 대다수였지만, 한 누리꾼은 회사의 방침을 따르라고 조언했다. 그는 “사소한 사생",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-31T09:30:00+09:00"
+   },
+   {
+    "title": "SW기술자 일평균임금 43만 5345원…전년비 4.96%↑",
+    "link": "https://zdnet.co.kr/view/?no=20261231091550",
+    "summary": "[지디넷코리아]국내 소프트웨어(SW) 기술자의 일평균임금이 43만 5345원으로 전년 대비 4.96% 상승한 것으로 나타났다. 인공지능(AI) 확산에 따른 전문인력 수요 변화와 정보보호·시스템 안정성 확보 역량의 중요성이 커진 영향으로 분석된다.한국인공지능·소프트웨어산업협회(KOSA)는 '2026년 SW기술자 임금실태조사' 결과를 바탕으로 새해 SW사업에 적용할 기술자 평균임금을 공표했다고 31일 밝혔다.조사 결과 SW기술자 일평균임금은 43만 5345원으로 지난해 41만 4762원보다 4.96% 올랐다. 월평균임금도 850만 26",
+    "source": "ZDNet Korea",
+    "lang": "ko",
+    "published": "2026-12-31T09:15:50+09:00"
+   },
+   {
+    "title": "The TVs from CES 2027 that have been announced so far",
+    "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+    "summary": "TV makers are doubling down on Micro RGB ahead of CES 2027.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-31T08:04:48+09:00"
+   },
+   {
+    "title": "The EPA won’t pull the plug on its online archive just yet",
+    "link": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire th",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-31T07:59:07+09:00"
+   },
+   {
+    "title": "곰 사냥하는 호랑이 포착?…뜻밖의 반전",
+    "link": "https://www.etnews.com/20261230000296",
+    "summary": "인도에서 호랑이와 곰이 풀밭에서 치열하게 싸우는 장면이 포착됐습니다. 지난 26일(현지시간) 인도 중부 마디아프라데시주 칸하 호랑이 보호구역에서 사파리 관광객들이 촬영한 영상에는 호랑이가 흙길에서 곰을 추격하는 모습으로 시작됩니다. 수풀로 달아난 곰을 붙잡은 호랑이는 풀밭에 곰을 깔고 누르며 제압하려 했지만, 곰이 몸을 일으켜 맞서면서 상황이 뒤집혔습니다. 둘은 풀숲에서 뒤엉켜 뒹굴었고 이 과정에서 호랑이가 곰에게 밀려 넘어지기도 했습니다. 잠",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-31T06:00:00+09:00"
+   },
+   {
+    "title": "日 돈키호테서 위스키·게임기 쓸어 담더니…'1.5억 전액 포인트 결제?' 수상한 중국인 9명 체포",
+    "link": "https://www.etnews.com/20261230000268",
+    "summary": "일본의 유명 할인점 돈키호테에서 부정하게 취득한 포인트로 고급 위스키 등 고가 상품을 사들인 혐의를 받는 중국인 일당이 경찰에 붙잡혔다. 27일 일본 지지통신 등에 따르면 도쿄 경시청은 돈키호테의 포인트 시스템을 악용해 상품을 구매한 혐의(사기 및 절도)로 전날 중국 국적의 용의자 9명을 체포했다. 경찰에 따르면 이들은 돈키호테의 전자화폐 애플리케이션(앱) '마지카(majica)'에서 진행되는 포인트 지급 추첨 시스템을 악용한 혐의를 받는다.",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2026-12-31T06:00:00+09:00"
+   },
+   {
+    "title": "Why wind power isn't as practical as solar for home use",
+    "link": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/",
+    "summary": "The environmental conditions need to be just right to make it worthwhile.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-31T06:00:00+09:00"
+   },
+   {
+    "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+    "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+    "summary": "For ultrawide fans, the company also has a new 57-inch model.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-31T05:13:55+09:00"
+   },
+   {
+    "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+    "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+    "summary": "Anthropic has yet to publicly comment on the allegations.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-31T03:56:55+09:00"
+   },
+   {
+    "title": "Trump signs ban on prediction market gambling involving war and death",
+    "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+    "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determine",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-31T03:25:25+09:00"
+   },
+   {
+    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+    "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-31T03:02:06+09:00"
+   },
+   {
+    "title": "Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?",
+    "link": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/",
+    "summary": "The Kindle Scribe and Onyx Boox Note are similar in some aspects, both being E Ink writing tablets, but they also differ in several key areas.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-31T02:45:00+09:00"
+   },
+   {
+    "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+    "link": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+    "summary": "It's also making some changes to the platform, like a default seven-day chat retention period for teens.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2026-12-31T02:24:54+09:00"
+   },
+   {
+    "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 s",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2026-12-31T02:04:09+09:00"
+   },
+   {
+    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+    "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+    "source": "BBC Technology",
+    "lang": "en",
+    "published": "2026-12-31T00:32:19+09:00"
+   }
+  ],
+  "nurse": [
+   {
+    "title": "[건강톡톡] 추위로 착각하기 쉬운 저혈당…당뇨병 환자, 해돋이 산행 주의",
+    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=49803",
+    "summary": "당뇨병 환자는 새해 첫 해돋이를 보러 산에 오르다 손이 떨리거나 식은땀이 나면 산행을 멈추고 안전한 곳에서 혈당을 확인해야 한다. 추위 탓으로 여기기 쉽지만 저혈당의 초기 증상일 수 있다.이상열 경희대학교병원 내분비대사내과 교수는 12월 31일 \"해돋이를 보러 평소보다 일찍 집을 나서면 아침을 거르거나 식사 시간이 늦어지기 쉽고, 산길을 걸으면서 활동량이 늘어날 수 있다\"며 \"전날 과음까지 했다면 간의 포도당 생성이 억제돼 다음 날 아침까지 저혈당 위험이 커질 수 있다\"고 설명했다.저혈당은 혈당이 70mg/dL 미만으로 떨어진 상태",
+    "source": "간호사신문",
+    "lang": "ko",
+    "published": "2026-12-31T10:27:53+09:00"
+   },
+   {
+    "title": "[인사] 서울대병원",
+    "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045975",
+    "summary": "▲행정처장 윤근식 ▲간호본부장 심원희이상 2027년 1월 1일 자",
+    "source": "청년의사",
+    "lang": "ko",
+    "published": "2026-12-31T10:12:51+09:00"
+   },
+   {
+    "title": "서울대병원, 행정처장 윤근식·간호본부장 심원희 임명",
+    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020156",
+    "summary": "[의학신문·일간보사=김현기 기자] 서울대병원(병원장 백남종)은 신임 행정처장에 윤근식 전 안전총괄부장을, 간호본부장에 심원희 전 진료협력팀장을 각각 임명했다고 31일 밝혔다. 두 신임 보직자의 임기는 내년 1월 1일부터 2028년 12월 31일까지 2년이다.윤근식 신임 행정처장은 인사팀장과 비서실장, 교육수련팀장, 강남센터 기획홍보팀장, 안전총괄부장 등 주요 보직을 두루 거치며 인사·조직관리부터 기획홍보, 안전관리에 이르기까지 병원 행정 전반에 걸쳐 실무 경험을 쌓았다.심원희 신임 간호본부장은 내과·외과간호과장과 보라매특수외래간호과",
+    "source": "의학신문",
+    "lang": "ko",
+    "published": "2026-12-31T10:01:28+09:00"
+   },
+   {
+    "title": "Judge Orders ICE to Release USF Nursing Program Director Held Since September",
+    "link": "https://nurse.org/news/ann-lawani-nurse-educator-ice-detention/",
+    "summary": "Image source: University of San Francisco via FacebookUpdated Dec. 30, 2026, with a federal judge's Dec. 29 order for Dr. Lawani's immediate release. An earlier update on Dec. 26 added…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T09:06:00+09:00"
+   },
+   {
+    "title": "Nurse Killed at Ottawa Mental Health Hospital; Union Says It Sought Metal-Detecting Wands",
+    "link": "https://nurse.org/news/ottawa-nurse-neeraj-datta-killed-royal-ottawa/",
+    "summary": "Image source: Handout via National PostContent warning: This article contains details of a fatal workplace assault that some readers may find distressing.A registered nurse was fatally stabbed Tuesday, December 29,…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T08:24:09+09:00"
+   },
+   {
+    "title": "An ER Nurse on the Hidden Cost of Changing Ambulance Providers",
+    "link": "https://nurse.org/news/er-nurse-changing-ambulance-providers/",
+    "summary": "When Sonoma County, California, changed emergency ambulance providers in 2024, the consequences extended far beyond financial spreadsheets and government contracts. An emergency nurse who worked through the transition describes what…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T07:20:55+09:00"
+   },
+   {
+    "title": "Nursing Grad School Now Means Twice the Debt of a BSN",
+    "link": "https://nurse.org/education/nursing-graduate-school-debt/",
+    "summary": "This analysis is part of the Nursing Debt Report, Nurse.org's research series on what nurses borrow for their degrees. For programs that pay debt down, see our loan forgiveness guide…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T05:46:03+09:00"
+   },
+   {
+    "title": "MSN Programs Carry Twice the Debt of BSN Programs, but Earnings Are About a Third Higher",
+    "link": "https://nurse.org/education/nursing-debt-vs-salary/",
+    "summary": "This analysis is part of the Nursing Debt Report, Nurse.org's research series on what nurses borrow for their degrees. It pairs with our companion piece on how MSN debt reached…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T05:45:37+09:00"
+   },
+   {
+    "title": "Best PMHNP Programs in Wisconsin for 2026",
+    "link": "https://nurse.org/education/pmhnp-programs-wisconsin/",
+    "summary": "The University of Wisconsin-Madison, Bellin College, and Concordia University Wisconsin lead our ranking of psychiatric-mental health nurse practitioner (PMHNP) programs in Wisconsin, based on academic quality, affordability, online flexibility, and…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T02:00:00+09:00"
+   },
+   {
+    "title": "상종·종병 2028년부터 의료질 분리 평가 시행",
+    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416814",
+    "summary": "[메디칼업저버 신형주 기자] 2028년부터 의료질 평가를 상급종합병원과 종합병원을 분리해 평가한다.2030년부터 기관단위 정액 보상과 가산제를 도입하는 등 보상방식을 다변화할 계획이다.보건복지부는 30일 2026년 제23차 건강보험정책심의위원회를 개최했다.이번 건정심은 △의료질평가지원금 개편 방안 △전달체계 시범사업 성과지원 방안 △신포괄지불제도 시범사업 개선방안 △간호·간병통합서비스 수가 인상(안) △심층진료 시범사업 추진계획 △중환자실 재활치료 시범사업(안) △재활의료기관 4단계 수가 시범사업 성과보상 도입(안) △일차의료 만성",
+    "source": "메디컬옵저버",
+    "lang": "ko",
+    "published": "2026-12-30T19:31:06+09:00"
+   },
+   {
+    "title": "비수도권에 400병상 규모 '보험자병원' 추가 설립…내년 1분기 지자체 공모",
+    "link": "https://www.rapportian.com/news/articleView.html?idxno=244279",
+    "summary": "[라포르시안] 정부가 비수도권에 400병상 내외 규모의 급성기 종합병원을 보험자병원으로 추가 설립한다. 지역 의료환경을 반영한 건강보험 지불제도와 보상체계 개편을 지원하고 지역 필수의료 접근성을 강화하기 위해서다.보건복지부는 30일 제23차 건강보험정책심의위원회(건정심)를 열고 '보험자병원 추가 설립방안'을 심의·의결했다.보험자병원은 국민건강보험공단이 직접 운영하는 의료기관이다. 현재 유일한 보험자병원인 건보공단 일산병원은 2000년 개원 이후 신포괄수가제와 간호·간병통합서비스 등 주요 건강보험 제도 도입과 개선에 기여해 왔다.그러",
+    "source": "라포르시안",
+    "lang": "ko",
+    "published": "2026-12-30T18:11:08+09:00"
+   },
+   {
+    "title": "[Medical Report] 대장암 악성화 촉진하는 RNA 조절 기전 규명…의협, 특사경법 폐기 촉구 外",
+    "link": "https://www.hkn24.com/news/articleView.html?idxno=352062",
+    "summary": "[헬스코리아뉴스 / 임해리] 국민건강보험공단이 8년간 인건비 5192억 원을 과다 집행한 사실이 감사원 감사 결과 드러나면서 대한의사협회가 건보공단의 특별사법경찰권 부여 추진 중단을 촉구했다. 대한간호조무사협회는 장기요양 방문간호 조무사의 가산액 인상과 지급 제한 요건 폐지를 촉구했다. 의료계와 학계는 켈로이드 치료 효과를 높이는 항생제 병용요법과 대장암 악성화의 새로운 분자 기전 등 주목할 만한 연구 성과를 발표했다. 건보공단은 4대 사회보험료 고액·상습 체납자 1만 5710명의 인적사항을 공객했다. 29일 주요 보건의료계 소식을",
+    "source": "헬스코리아뉴스",
+    "lang": "ko",
+    "published": "2026-12-29T20:26:39+09:00"
+   },
+   {
+    "title": "진료지원전담간호사 교육체계 확립",
+    "link": "http://www.khanews.com/news/articleView.html?idxno=254772",
+    "summary": "진료지원전담간호사의 전문성과 실무역량을 높이기 위한 교육체계가 마련됐다. 공통교육 80시간 이상과 분야별 교육, 현장실습 200시간 이상을 이수하도록 하고, 필기·실기시험과 현장실습 평가를 통해 업무 수행 역량을 확인한다.보건복지부는 ‘진료지원업무 교육과정 등에 관한 고시’를 12월 28일 제정·시행한다고 밝혔다.이번 고시는 ‘간호법’과 ‘간호사의 진료지원업무 수행에 관한 규칙’ 시행에 따른 후속 조치로, 임상경력 3년 이상의 간호사가 진료지원업무 수행에 필요한 전문지식과 실무역량을 체계적으로 갖출 수 있도록 교육과정의 이수기준과",
+    "source": "병원신문",
+    "lang": "ko",
+    "published": "2026-12-28T16:33:32+09:00"
+   }
+  ],
+  "ni": [
+   {
+    "title": "서울성모병원, '가치 기반 헬스케어' 새로운 진료 표준으로",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=425572",
+    "summary": "가톨릭대학교 서울성모병원이 2027년을 '가치 기반 헬스케어' 실현의 원년으로 삼는다. 진료량 중심에서 벗어나 환자의 치료 결과와 일상 회복을 중심으로 한 진료체계를 병원 전체의 표준으로 정착시키겠다는 구상이다. 이지열 서울성모병원장은 31일 공개한 2027년 신년사를 통해 의정 갈등 이후 병원이 안정을 되찾고 있는 가운데 미래 경쟁력 확보를 위한 체질 개선의 필요성을 강조했다. 이 원장은 \"불투명한 경영 환경 속에서 미래 경쟁력을 위한 투자를 이어가려면, 진료량 회복을 넘어 병원의 체질을 바꾸는 장기적 안목이 필요하다\"고 밝혔다.",
+    "source": "메디파나뉴스",
+    "lang": "ko",
+    "published": "2026-12-31T10:08:40+09:00"
+   },
+   {
+    "title": "질병관리청 신임 차장에 장호연 기획조정관",
+    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82227",
+    "summary": "[히트뉴스=이현주 기자] 질병관리청 신임 차장에 장호연 기획조정관이 임명됐다. 발령일은 2027년 1월 1일이다.장 신임 차장은 1969년생으로 성균관대 사회학과를 졸업하고 영국 스완지대에서 사회개발정책학 석사, 가천대에서 공중보건학 박사 학위를 취득했다.행정고시 42회로 공직에 입문해 보건복지부 요양보험제도과장, 재정운용담당관, 보육정책과장, 국민연금정책과장, 기획조정담당관 등을 역임했다.이후 복지부 차세대사회보장정보시스템 구축추진단장과 국립장기조직혈액관리원장을 거쳐 올해 2월부터 질병관리청 기획조정관을 맡아왔다.",
+    "source": "히트뉴스",
+    "lang": "ko",
+    "published": "2026-12-31T09:57:05+09:00"
+   },
+   {
+    "title": "News 12/30/26",
+    "link": "https://histalk2.com/2026/12/29/news-12-30-26/",
+    "summary": "Top News Orlando Health completes census reconciliation and will begin bringing Epic back online Thursday following a December 20 cyberattack that involved the Artex AI-powered hacking tool. A health system update says, “This system wide ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-30T04:21:36+09:00"
+   },
+   {
+    "title": "Morning Headlines 12/29/26",
+    "link": "https://histalk2.com/2026/12/28/morning-headlines-12-29-26/",
+    "summary": "University Hospitals Health System Data Breach Ransomware group Rhysida claims that it has stolen 325 GB of Ohio-based University Hospitals data and is selling it. Orlando Health Cyber Event Updates Orlando Health reports that it ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-29T10:23:33+09:00"
+   },
+   {
+    "title": "Curbside Consult with Dr. Jayne 12/28/26",
+    "link": "https://histalk2.com/2026/12/28/curbside-consult-with-dr-jayne-12-28-26/",
+    "summary": "The volume of email that I receive grew exponentially this year. I’ve been able to keep my head above water by prioritizing messages based on which account receives them. I had some time off this ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-29T03:21:08+09:00"
+   },
+   {
+    "title": "Readers Write: Who Gets the Questions the Patient Portal Can’t Answer?",
+    "link": "https://histalk2.com/2026/12/28/readers-write-who-gets-the-questions-the-patient-portal-cant-answer/",
+    "summary": "Who Gets the Questions the Patient Portal Can’t Answer?By Randall Tinfow Randall Tinfow is founder and CEO of HealthConvos. A recent conversation with an executive who is involved in patient advocacy yielded a startling statistic. ...",
+    "source": "HIStalk",
+    "lang": "en",
+    "published": "2026-12-29T03:07:45+09:00"
+   }
+  ]
+ },
+ "papers": [
+  {
+   "title": "Motives, Facilitators, Barriers, and Outcomes in the Process of Implementing AI in Health Care: Scoping Review.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258128/",
+   "journal": "Journal of medical Internet research",
+   "authors": "Gyllenhammar D, Swillens J, Nygren J 외",
+   "pubdate": "2026 Dec 30"
+  },
+  {
+   "title": "Defining Sustainable Intensive Care: An Etymological, Empirical, and AI-Assisted Concept Analysis.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256824/",
+   "journal": "Scandinavian journal of caring sciences",
+   "authors": "Israelsson-Skogsberg Å, Sundberg F",
+   "pubdate": "2027 Mar"
+  },
+  {
+   "title": "An Interpretable Machine-Learning Analysis of Clinical Nurses' Self-Efficacy: Predictive Performance and SHAP Contributions.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256681/",
+   "journal": "Journal of nursing management",
+   "authors": "Lin S, Lu W, Han X 외",
+   "pubdate": "2026"
+  },
+  {
+   "title": "Continuous Glucose Monitor (CGM) Validation in the Inpatient Setting: Ensuring Patient Safety.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256676/",
+   "journal": "The science of diabetes self-management and care",
+   "authors": "Bergstrom S, Beaton W, Klinkner G",
+   "pubdate": "2026 Dec 30"
+  },
+  {
+   "title": "Defining Remote Care in Nursing: A Concept Analysis.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256649/",
+   "journal": "Journal of nursing management",
+   "authors": "Seyednazari MA, Mirzaie A",
+   "pubdate": "2026"
+  },
+  {
+   "title": "Generative Artificial Intelligence in Primary Care: A Review of Benefits, Risks, and Interaction Paradigms as Described by Clinicians, Staff, Administrators, and Technologists in News Media.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256476/",
+   "journal": "AMIA ... Annual Symposium proceedings. AMIA Symposium",
+   "authors": "Joseph A, Kim Y, Rule A",
+   "pubdate": "2026 Dec 1"
+  },
+  {
+   "title": "Nursing Documentation Patterns During the Inpatient Labor and Delivery Hospitalization.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256438/",
+   "journal": "AMIA ... Annual Symposium proceedings. AMIA Symposium",
+   "authors": "Harkins SE, Shyu R, Finnegan A 외",
+   "pubdate": "2026 Dec 1"
+  },
+  {
+   "title": "A Transformer Foundation Model for Nursing Flowsheet Documentation.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256400/",
+   "journal": "AMIA ... Annual Symposium proceedings. AMIA Symposium",
+   "authors": "Chang P, Fan H, Yen PY",
+   "pubdate": "2026 Dec 1"
+  },
+  {
+   "title": "Exploring the Relationship Between the Objective and Subjective Natures of Excessive Documentation Burden: Comparing Nurse-Reported Perceptions of Time-Consuming Documentation to EHR Log File Measures.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256393/",
+   "journal": "AMIA ... Annual Symposium proceedings. AMIA Symposium",
+   "authors": "Diamond CJ, Yen PY, Finnegan A 외",
+   "pubdate": "2026 Dec 1"
+  },
+  {
+   "title": "AI literacy and innovative behavior among nursing students: mediation and network analysis of learning engagement.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43255495/",
+   "journal": "Frontiers in medicine",
+   "authors": "Zheng Q, Wu Q, Zhou X 외",
+   "pubdate": "2026 Dec 15"
+  }
+ ]
+}
