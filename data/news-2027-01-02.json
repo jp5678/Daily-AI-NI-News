@@ -1,0 +1,518 @@
+{
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T10:47:59.544839+09:00",
+ "articles": {
+  "ai": [
+   {
+    "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+    "link": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+    "summary": "앤트로픽이 최근 잇따라 발생한 '클로드'의 개인정보 수집 및 외부 업체 전송 사고에 대해 공식 사과하고 전면 감사에 착수했다. 외부 업체에 사용자 정보를 전달한 기간이 2년6개월에 달하며, 일부 스마트폰 이용자의 위치 정보까지 전송한 사실도 인정했다.라훌 파틸 앤트로픽 최고기술책임자(CTO)는 31일(현지시간) X를 통해 \"사용자 개인정보 보호와 부정 이용 방지 시스템을 검토하는 과정에서 몇가지 잘못을 발견했다\"라며 \"엔지니어링 책임자로서 이를 무겁게 받아들이며 직접 사과하고 싶다\"라고 밝혔다.또 지난 일주일간 두건의 개인정보 보호",
+    "source": "AI타임스",
+    "lang": "ko",
+    "published": "2027-01-02T10:46:14+09:00"
+   },
+   {
+    "title": "“AI로 취약점 발견 쉬워져…보안시장 승부처는 '조치·복구'”",
+    "link": "https://www.etnews.com/20270102000010",
+    "summary": "인공지능(AI) 발전으로 소프트웨어(SW) 취약점 발견이 쉬워지면서 기업의 보안 투자 중심축이 취약점 조치와 시스템 복원력 확보로 이동할 것이라는 전망이 나왔다. 보안 패치 적용 전까지 발생하는 보안 공백을 해소하고 침해사고 이후 업무 정상화 시간을 단축하는 기술을 보유한 기업이 수혜를 입을 것으로 관측됐다. 2일 글로벌 증권 플랫폼 아이타이거(iTiger) 등에 따르면 미국 투자은행(IB) 씨티는 최근 발간한 사이버보안 산업 전망 보고서에서",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2027-01-02T08:50:00+09:00"
+   },
+   {
+    "title": "中, AI 자율 해킹 통제 의무화 추진…위반 시 AI 폐기까지",
+    "link": "https://www.etnews.com/20270102000009",
+    "summary": "중국이 인공지능(AI)의 자율 사이버공격을 '극단적 위험'으로 규정하고 개발사와 서비스 제공사에 예방·통제 의무를 부과하는 종합법 제정을 추진한다. 안전 의무 위반 정도가 특히 심각하면 정부가 AI 시스템 가동 중단은 물론 폐기까지 명령할 수 있도록 했다. 1일(현지시간) 영국 파이낸셜타임스(FT)에 따르면 중국은 AI 개발과 활용 전반을 규율하는 첫 종합법 초안을 공개했다. 중국 전국인민대표대회(전인대) 상무위원회는 지난해 12월 28일 첫",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2027-01-02T08:38:05+09:00"
+   },
+   {
+    "title": "美 뉴욕·일리노이주 AI 안전법 시행…중대 사고 72시간 내 신고 의무화",
+    "link": "https://www.etnews.com/20270102000007",
+    "summary": "미국 뉴욕주와 일리노이주가 최첨단 인공지능(AI) 모델 개발사에 중대 안전사고를 72시간 이내에 신고하도록 의무화했다. 사망이나 중상 위험이 임박한 경우에는 24시간 안에 관할 수사기관이나 공공안전기관 등에 알려야 한다. 1일(현지시간) 로이터통신에 따르면 뉴욕주는 이날부터 '책임 있는 AI 안전·교육법(RAISE법)'을, 일리노이주는 'AI 안전조치법'을 각각 시행했다. 두 주는 학습에 사용한 연산량이 10의 26제곱회를 초과하는 AI 기반",
+    "source": "전자신문 SW·AI",
+    "lang": "ko",
+    "published": "2027-01-02T08:24:48+09:00"
+   },
+   {
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2027-01-02T03:00:00+09:00"
+   },
+   {
+    "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+    "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+    "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2027-01-02T02:12:50+09:00"
+   },
+   {
+    "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+    "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2027-01-02T01:01:51+09:00"
+   },
+   {
+    "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+    "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+    "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: Ri",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2027-01-01T23:58:32+09:00"
+   },
+   {
+    "title": "中 주도 오픈 웨이트 AI 시장에 美 스타트업의 도전…'리버AI', 2조6600억 매개변수 모델 공개",
+    "link": "https://www.aitimes.kr/news/articleView.html?idxno=43526",
+    "summary": "딥시크(DeepSeek)와 알리바바(Alibaba), 문샷AI(Moonshot AI) 등 중국 기업들이 강세를 보여온 대규모 오픈 웨이트 인공지능(AI) 모델 시장에 미국 스타트업이 도전장을 던졌다.美 AI 스타트업 리버AI(River AI)는 지난달 31일(현지시간) 4명의 개발 인력으로 약 60일 만에 개발했다고 밝힌 2조6600억 매개변수 규모의 오픈 웨이트 파운데이션 모델 ‘리버-1 베이스(River-1-Base)’를 공개했다.리버-1 베이스는 전체 매개변수 가운데 528억 개를 활성화하는 구조로, 최대 100만 토큰의 컨텍",
+    "source": "인공지능신문",
+    "lang": "ko",
+    "published": "2027-01-01T21:15:36+09:00"
+   },
+   {
+    "title": "Until breathing feels good",
+    "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+    "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track…",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2027-01-01T19:00:00+09:00"
+   },
+   {
+    "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+    "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+    "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after ",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2027-01-01T18:01:47+09:00"
+   },
+   {
+    "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+    "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+    "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Cl",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2027-01-01T17:01:11+09:00"
+   },
+   {
+    "title": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2027-01-01T04:27:58+09:00"
+   },
+   {
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2027-01-01T03:30:00+09:00"
+   },
+   {
+    "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+    "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+    "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of p",
+    "source": "The Decoder",
+    "lang": "en",
+    "published": "2026-12-31T22:59:56+09:00"
+   },
+   {
+    "title": "How Copenhagen charts a path forward for clean shipping",
+    "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+    "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-31T19:00:00+09:00"
+   },
+   {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "source": "TechCrunch AI",
+    "lang": "en",
+    "published": "2026-12-31T00:27:00+09:00"
+   },
+   {
+    "title": "Job titles of the future: Neural implant trainer",
+    "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+    "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor c",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-30T19:00:00+09:00"
+   },
+   {
+    "title": "Here are the climate highs and lows of 2026",
+    "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+    "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable ",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-30T19:00:00+09:00"
+   },
+   {
+    "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+    "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+    "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne I",
+    "source": "MIT Technology Review",
+    "lang": "en",
+    "published": "2026-12-30T19:00:00+09:00"
+   }
+  ],
+  "it": [
+   {
+    "title": "2026년 로봇 스타트업 6곳 스팩 상장…2021년 이후 최다",
+    "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726871",
+    "summary": "[디지털투데이 추현우 기자] 로봇·드론·자율주행 기업들이 기업인수목적회사(SPAC)인 스팩과 합병해 미국 증시에 잇따라 입성하고 있다. 1일(현지시간) IT매체 테크크런치에 따르면 2026년 방산·우주·운송 분야의 로봇 관련 스타트업 6곳이 스팩 합병으로 상장했다. 18곳이 상장한 2021년 이후 가장 많다.대표 사례는 11월 처칠 캐피털 XI(Churchill Capital Corp XI)와 합병해 나스닥에 상장한 휴머노이드 로봇 기업 어질리티(Agility)다. 우주선 개발사 퀀텀 스페이스(Quantum Space)와 자율주행",
+    "source": "디지털투데이",
+    "lang": "ko",
+    "published": "2027-01-02T10:13:33+09:00"
+   },
+   {
+    "title": "中 로봇, 춤솜씨 인간 뺨치네…\"한 손 물구나무 척척\"",
+    "link": "https://zdnet.co.kr/view/?no=20270102080438",
+    "summary": "[지디넷코리아]중국 로봇 기업 갈봇(Galbot)의 휴머노이드 로봇이 인간 댄서의 동작을 관찰하고 학습해 그대로 재현하는 모습을 시연해 주목받고 있다.인터레스팅엔지니어링 등 외신은 갈봇이 지난달 말 휴머노이드 로봇 'ET1'이 인간 댄서의 동작을 따라 하는 모습을 담은 영상을 공개했다고 보도했다.영상에서 ET1은 댄서의 동작을 관찰한 뒤 손과 발을 활용한 다양한 동작은 물론 바닥 동작과 한 손 물구나무서기까지 그대로 재현했다.ET1은 이전에도 다양한 춤 동작을 선보이며 관심을 모았다. 지난달 갈봇이 개최한 컨퍼런스에서는 로봇 DJ가",
+    "source": "ZDNet Korea",
+    "lang": "ko",
+    "published": "2027-01-02T09:45:58+09:00"
+   },
+   {
+    "title": "중기중앙회장 선거 첫날 6명 후보 등록…예상대로 6파전 전망",
+    "link": "https://www.etnews.com/20270101000109",
+    "summary": "제28대 중소기업중앙회장 선거 후보 등록 첫날 출마 예정자 6명이 모두 등록을 마쳤다. 후보 등록 마감일인 2일 추가 등록 가능성이 남아 있지만 당초 차기 회장 후보군으로 거론됐던 6명이 모두 출사표를 던지면서 예상대로 6파전으로 치러질 전망이다. 2일 중소기업계에 따르면 전날 강동한 한국단조공업협동조합 이사장, 박장선 한국인쇄협동조합연합회장, 심승일 한국고압가스공업협동조합연합회장, 이민형 중부흄관사업협동조합 이사장, 이재광 한국전기에너지산업협",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2027-01-02T09:00:00+09:00"
+   },
+   {
+    "title": "REC 거래시장 무서류·무승인 즉시 가입 시대 개막",
+    "link": "https://www.etnews.com/20261230000370",
+    "summary": "전력거래소(이사장 김성진)는 지난해 12월 30일부터 재생에너지 공급인증서(REC) 거래시장 참여자의 행정적 부담을 덜고 시장 진입 편의성을 획기적으로 높이기 위해 회원가입 및 현물시장 참여 절차를 대폭 간소화한 '열림e-원패스(One-Pass)' 서비스를 시행에 들어갔다. 그동안 발전사업자 등 거래회원이 신재생원스톱 통합포털과 REC 거래시스템에 참여하기 위해서는 사업자등록증, 거래 계좌 개설용 통장 사본 등 각종 증빙서류를 직접 발급받아 스",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2027-01-02T09:00:00+09:00"
+   },
+   {
+    "title": "트럼프 지시에 美·이스라엘, 이란 전역 대규모 공습…“모즈타바 암살 시도”",
+    "link": "https://www.etnews.com/20270102000008",
+    "summary": "미국과 이스라엘이 이란 전역의 주요 목표물을 겨냥해 대규모 군사 공격을 재개했다. 이란 북동부 마슈하드를 비롯해 수도 테헤란과 카라지, 곰 등에서 폭발음이 잇따라 보고됐다. 이란 최고지도자 모즈타바 하메네이를 포함한 고위급 인사를 겨냥한 공격 가능성까지 제기되면서 양측의 군사적 충돌이 새로운 국면에 접어들고 있다. 이스라엘 매체 타임스오브이스라엘(TOI)은 2일(현지시간) 미국과 이스라엘이 이란 내 여러 표적에 대한 공습을 재개했다고 보도했다.",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2027-01-02T08:33:28+09:00"
+   },
+   {
+    "title": "대한민국여성과학기술인대회, 7월로 일정 앞당긴다",
+    "link": "https://www.etnews.com/20261231000050",
+    "summary": "연말에 열리던 '대한민국여성과학기술인대회'가 올해는 7월로 개최 일정을 앞당긴다. 한국여성과학기술인육성재단(위셋)은 오는 7월 말 여성과학기술인대회를 개최하기로 결정했다고 2일 밝혔다. 2009년 시작된 여성과학기술인대회는 전국 여성과학기술인이 한자리에 모여 정책 대담, 특별 강연 등으로 여성과학기술인 육성·지원 정책 성과와 앞으로의 발전 방향을 논의하는 자리다. 여성과학기술인대회는 2019년부터 11월 말과 12월 초 사이에 우수 여성과학기술",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2027-01-02T08:01:00+09:00"
+   },
+   {
+    "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+    "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+    "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2027-01-02T07:36:00+09:00"
+   },
+   {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2027-01-02T06:55:18+09:00"
+   },
+   {
+    "title": "美 80대 운전자, SUV 몰고 매장 통째로 휩쓸어…“중상자 없는게 신기할 정도”",
+    "link": "https://www.etnews.com/20261231000060",
+    "summary": "미국에서 80대 운전자가 몰던 스포츠유틸리티차량(SUV)이 대형 공예용품 매장으로 돌진해 내부를 쑥대밭으로 만드는 사고가 발생했다. 차량이 매장 입구부터 끝부분까지 휩쓸고 지나갔으나 다행히 중상자는 발생하지 않았다. 30일(현지시간) 미국 뉴욕포스트에 따르면 사고는 지난 28일 오후 1시 45분께 콜로라도주 휘트리지에 있는 한 공예용품 전문점에서 발생했다. 당시 80세 운전자가 몰던 흰색 SUV 한 대가 매장으로 돌진해 들어왔다. 차량은 매장",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2027-01-02T06:00:00+09:00"
+   },
+   {
+    "title": "헝가리서 인종차별 글 올리던 56세 남성, 이웃집 9세 여아 총격 살해",
+    "link": "https://www.etnews.com/20261231000059",
+    "summary": "헝가리에서 온라인상에 인종차별적 발언과 위협성 게시물을 반복적으로 올린 56세 남성이 9세 여아를 총으로 살해한 사건이 발생했다. 30일(현지시간) 머저르 페테르 헝가리 총리에 따르면 용의자는 자신이 거주하던 헝가리 남서부 잘라센트발라주 마을에서 이웃집에 들어간 뒤, 별다른 예고 없이 불법으로 보유한 엽총을 아이의 머리에 겨눠 발사했다. 사건은 이날 오후 6시 30분경 발생한 것으로 전해졌다. 아이는 구급대원들의 응급 처치에도 불구하고 현장에서",
+    "source": "전자신문 IT",
+    "lang": "ko",
+    "published": "2027-01-02T06:00:00+09:00"
+   },
+   {
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2027-01-02T03:03:32+09:00"
+   },
+   {
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2027-01-02T01:56:47+09:00"
+   },
+   {
+    "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+    "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+    "summary": "The breach was discovered on December 15.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2027-01-02T01:50:29+09:00"
+   },
+   {
+    "title": "What to expect at CES 2027",
+    "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+    "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (m",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2027-01-01T22:25:37+09:00"
+   },
+   {
+    "title": "FCC grants second approval for an orbital AI data center",
+    "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+    "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2027-01-01T12:39:33+09:00"
+   },
+   {
+    "title": "LG전자 베스트샵 은평점, 새해 맞이 리뉴얼 오픈…1월 28일까지 특별행사 운영",
+    "link": "https://www.epnc.co.kr/news/articleView.html?idxno=412022",
+    "summary": "[테크월드=김경주 기자] LG전자 베스트샵 은평점이 2027년 새해를 맞아 매장 리뉴얼 오픈 기념 특별행사를 진행한다. 행사 기간은 1월 1일부터 28일까지로, 가전제품 구매 혜택과 사은품 증정 등 다양한 프로그램을 마련했다.이번 행사는 ‘새해 첫 새단장 리뉴얼 오픈행사’를 슬로건으로 혼수와 입주, 이사 가전을 준비하는 고객부터 노후 가전 교체를 계획하는 고객까지 구매 목적에 따른 맞춤형 혜택과 전문 상담 서비스를 제공하기 위해 기획됐다.개점 26년 차를 맞은 은평점은 지역 고객을 대상으로 가전제품 판매와 상담 서비스를 제공해 온",
+    "source": "테크월드뉴스",
+    "lang": "ko",
+    "published": "2027-01-01T09:00:00+09:00"
+   },
+   {
+    "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+    "link": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+    "summary": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2027-01-01T06:00:00+09:00"
+   },
+   {
+    "title": "What made California storms bad enough to postpone the Rose Parade",
+    "link": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+    "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postp",
+    "source": "The Verge",
+    "lang": "en",
+    "published": "2027-01-01T04:24:54+09:00"
+   },
+   {
+    "title": "5 free diagnostic apps any PC owner can use",
+    "link": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
+    "summary": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2027-01-01T02:45:00+09:00"
+   },
+   {
+    "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+    "link": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
+    "summary": "Wireless communication as we know it owes a lot to this Hollywood actress and the patent she filed during the early years of WWII. Here's the story.",
+    "source": "Engadget",
+    "lang": "en",
+    "published": "2027-01-01T00:45:00+09:00"
+   }
+  ],
+  "nurse": [
+   {
+    "title": "원민경 \"'모두의 생리대' 전국 단위로 확대\"",
+    "link": "https://www.nursenews.co.kr/news/articleView.html?idxno=49878",
+    "summary": "원민경 성평등가족부 장관이 새해 주요 과제로 공공생리대 지원 사업의 전국 확대와 여성의 건강권 보장, 스토킹·교제폭력 피해자 보호 강화를 꼽았다.원 장관은 1월 1일 신년사를 통해 \"'모두의 생리대' 사업을 전국 단위로 확대하여 생리용품에 대한 접근성을 높이고 국민의 건강권과 선택권을 보장하겠다\"고 밝혔다.이어 \"임신·출산·피임 등에서 여성의 건강권과 자기결정권이 존중받도록 정책적 기반을 강화하고, 필요한 정보와 안전한 의료서비스에 접근할 수 있도록 관계부처와 긴밀히 협력하겠다\"고 말했다.'모두의 생리대'는 소득이나 연령에 관계없이",
+    "source": "간호사신문",
+    "lang": "ko",
+    "published": "2027-01-01T14:58:25+09:00"
+   },
+   {
+    "title": "500+ Nurses Described Nursing in 2026 in One Word. 'Exhausting' Barely Beat 💩",
+    "link": "https://nurse.org/news/describe-nursing-2026-one-word-poll/",
+    "summary": "If nursing in 2026 were a patient, this would be a rough handoff.On December 29, Nurse.org asked followers on Facebook and Instagram to sum up the year in nursing with…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2027-01-01T05:09:23+09:00"
+   },
+   {
+    "title": "곽지연 간무협회장 “통합돌봄 핵심 인력으로 자리매김할 것”",
+    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020150",
+    "summary": "[의학신문·일간보사=유은제 기자]대한간호조무사협회가 올해 지역사회 통합돌봄 내 간호조무사의 역할을 확대하고 자격시험 응시 학력 제한 및 근무환경 개선에 나선다.대한간호조무사협회 곽지연 회장 은 1일 신년사를 통해 지난해 법정단체 전환 1년을 맞아 보건복지부 간호정책심의위원회 참여, 간호·간병통합서비스 인력배치기준 개선, 돌봄통합지원법 개정안 발의 등의 성과를 거뒀다고 평가했다.간무협은 올해 ‘보건의료의 중심 간호조무사, 통합돌봄의 핵심 인력 간호조무사’를 슬로건으로 내걸고 제도 개선과 직무 전문성 강화 등 5대 과제를 추진한다",
+    "source": "의학신문",
+    "lang": "ko",
+    "published": "2027-01-01T00:00:00+09:00"
+   },
+   {
+    "title": "8 Good Nursing News Stories That We Loved In 2026 💜",
+    "link": "https://nurse.org/news/good-nursing-news-stories-2026-we-loved/",
+    "summary": "There's a lot nurses can celebrate from 2026.Here are eight stories that made us smile. Some went viral, others never got the attention they deserved. All of them stuck with…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T22:29:44+09:00"
+   },
+   {
+    "title": "2026 Nurse Strikes: Complete List of Active and Planned Strikes",
+    "link": "https://nurse.org/articles/nurse-strikes-list/",
+    "summary": "Image: NJ.comThis tracker is the live front end of a larger Nurse.org project we're calling Nurse Strike Intelligence.Nurse walkouts are rising fast, but the reporting on them is scattered: a…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T17:00:00+09:00"
+   },
+   {
+    "title": "119구급대원 자격별 업무범위 시행령 마련 촉구",
+    "link": "http://www.khanews.com/news/articleView.html?idxno=254967",
+    "summary": "119구급대원의 자격별 응급처치 업무범위를 명확히 하기 위해 관련 법률이 개정됐지만, 후속 시행령 마련이 지연되면서 구급 현장의 혼선과 법적 불확실성이 해소되지 않고 있다. 특히 간호사 구급대원의 기관 내 삽관(기도삽관) 등 고난도 응급처치에 대한 법적 근거가 불명확해 제도 개선이 시급하다는 지적이 제기됐다.12월 29일 서울 여의도 국회의원회관 제5간담회의실에서는 ‘구급 현장에서 국민의 생명을 지키기 위한 긴급 토론회’가 개최됐다.이번 토론회는 국회 보건복지위원회 김윤·이수진·이소희 의원과 행정안전위원회 주호영·임호선·김영배·이광",
+    "source": "병원신문",
+    "lang": "ko",
+    "published": "2026-12-31T13:49:47+09:00"
+   },
+   {
+    "title": "서울대병원, 윤근식 행정처장·심원희 간호본부장 임명",
+    "link": "https://www.rapportian.com/news/articleView.html?idxno=244292",
+    "summary": "[라포르시안] 서울대병원(병원장 백남종)은 윤근식 전 안전총괄부장을 신임 행정처장으로, 심원희 전 진료협력팀장을 신임 간호본부장으로 임명했다고 31일 밝혔다. 임기는 2027년 1월 1일부터 2028년 12월 31일까지 2년이다.윤근식 신임 행정처장은 안전총괄부장, 인사팀장, 비서실장, 교육수련팀장 등을 역임했으며, 강남센터 기획홍보팀장도 맡았다. 인사·조직 관리와 교육수련, 안전관리부터 기획홍보까지 병원 운영의 다양한 분야를 경험하며 행정 전반에 걸친 실무 역량을 쌓았다.심원희 신임 간호본부장은 진료협력팀장, 외래간호팀장, 내과·",
+    "source": "라포르시안",
+    "lang": "ko",
+    "published": "2026-12-31T11:20:00+09:00"
+   },
+   {
+    "title": "USF Nursing Program Director Released From ICE Custody After Judge's Order",
+    "link": "https://nurse.org/news/ann-lawani-nurse-educator-ice-detention/",
+    "summary": "Image source: University of San Francisco via FacebookUpdated Dec. 30, 2026, with a federal judge's Dec. 29 order for Dr. Lawani's immediate release and her attorney's confirmation that she has…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T10:59:00+09:00"
+   },
+   {
+    "title": "[인사] 서울대병원",
+    "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045975",
+    "summary": "▲행정처장 윤근식 ▲간호본부장 심원희이상 2027년 1월 1일 자",
+    "source": "청년의사",
+    "lang": "ko",
+    "published": "2026-12-31T10:12:51+09:00"
+   },
+   {
+    "title": "Nurse Killed at Ottawa Mental Health Hospital; Union Says It Sought Metal-Detecting Wands",
+    "link": "https://nurse.org/news/ottawa-nurse-neeraj-datta-killed-royal-ottawa/",
+    "summary": "Image source: Handout via National PostContent warning: This article contains details of a fatal workplace assault that some readers may find distressing.A registered nurse was fatally stabbed Tuesday, December 29,…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T08:24:09+09:00"
+   },
+   {
+    "title": "An ER Nurse on the Hidden Cost of Changing Ambulance Providers",
+    "link": "https://nurse.org/news/er-nurse-changing-ambulance-providers/",
+    "summary": "When Sonoma County, California, changed emergency ambulance providers in 2024, the consequences extended far beyond financial spreadsheets and government contracts. An emergency nurse who worked through the transition describes what…",
+    "source": "Nurse.org",
+    "lang": "en",
+    "published": "2026-12-31T07:20:55+09:00"
+   },
+   {
+    "title": "상종·종병 2028년부터 의료질 분리 평가 시행",
+    "link": "https://www.monews.co.kr/news/articleView.html?idxno=416814",
+    "summary": "[메디칼업저버 신형주 기자] 2028년부터 의료질 평가를 상급종합병원과 종합병원을 분리해 평가한다.2030년부터 기관단위 정액 보상과 가산제를 도입하는 등 보상방식을 다변화할 계획이다.보건복지부는 30일 2026년 제23차 건강보험정책심의위원회를 개최했다.이번 건정심은 △의료질평가지원금 개편 방안 △전달체계 시범사업 성과지원 방안 △신포괄지불제도 시범사업 개선방안 △간호·간병통합서비스 수가 인상(안) △심층진료 시범사업 추진계획 △중환자실 재활치료 시범사업(안) △재활의료기관 4단계 수가 시범사업 성과보상 도입(안) △일차의료 만성",
+    "source": "메디컬옵저버",
+    "lang": "ko",
+    "published": "2026-12-30T19:31:06+09:00"
+   }
+  ],
+  "ni": [
+   {
+    "title": "\"약가유연계약제 연착륙\" 달라진 제약사 약가 전략",
+    "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82230",
+    "summary": "[히트뉴스=이현주 기자] 표시가격과 실제 보험 청구가격을 분리하는 약가유연계약제가 신약의 건강보험 시장 진입 수단으로 활용되는 동시에 기존 등재 약제의 약가 관리 방식에도 변화를 가져오고 있다. 가 2026년 약제 급여목록 등을 분석한 결과 약가유연계약 적용이 명시된 의약품은 31개 품목으로 집계됐다.약가유연계약제는 공개되는 약제급여목록표상 가격과 국민건강보험공단이 제약사와 별도로 합의한 실제 상한금액을 구분하는 제도로 2026년 6월 도입됐다.표시가격은 주요 8개국(A8)의 조정 최고가 이내에서 결정되며 요양기관은 별도로",
+    "source": "히트뉴스",
+    "lang": "ko",
+    "published": "2027-01-02T06:02:00+09:00"
+   },
+   {
+    "title": "병원 진료데이터로 의료기기 변경허가…적용 기준 구체화",
+    "link": "https://www.medipana.com/news/articleView.html?idxno=425667",
+    "summary": "병원 진료 과정에서 축적된 환자 의료정보와 의료기기 사용 기록을 제품의 변경허가에 활용할 수 있는 세부 기준이 마련됐다. 식품의약품안전처는 지난해 12월 28일 '의료기기의 실사용증거(RWE) 적용에 대한 가이드라인' 개정본을 공개했다. 지난해 4월 의료기기 허가·신고·심사 관련 규정 개정을 통해 실사용증거의 임상자료 인정 범위를 확대한 데 따른 후속 조치다. 실사용정보(RWD)는 전자의무기록과 건강보험 청구자료, 환자 등록자료, 의료기기 사용 과정에서 생성된 기록 등 일상적인 의료환경에서 수집되는 데이터를 의미한다. 이를 과학적으",
+    "source": "메디파나뉴스",
+    "lang": "ko",
+    "published": "2027-01-01T20:22:54+09:00"
+   }
+  ]
+ },
+ "papers": [
+  {
+   "title": "Prioritizing grip strength assessment for probable sarcopenia with prediction models validated across three aging cohorts.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43264989/",
+   "journal": "Frontiers in medicine",
+   "authors": "Chen J, Sheng Y, Zhang L 외",
+   "pubdate": "2026 Dec 17"
+  },
+  {
+   "title": "Nurses' Challenges in Assessing Pain Without Self-Report in Palliative Care.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43263707/",
+   "journal": "Pain management nursing : official journal of the American Society of Pain Management Nurses",
+   "authors": "Castro S, Rodrigues P, Cunha D",
+   "pubdate": "2026 Dec 31"
+  },
+  {
+   "title": "Hidden Apomorphine Exposure in Compounded Erectile Dysfunction Medications: Pharmacologic Risks, Drug-Drug Interactions, and Implications for Emergency Care.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43262574/",
+   "journal": "Advanced emergency nursing journal",
+   "authors": "Davis WD, Weant KA",
+   "pubdate": "2026 Dec 30"
+  },
+  {
+   "title": "I Learned So Much That I Wouldn't Have Learned About Opioid Use Disorder: Ongoing Evaluation of a Telehealth Clinical Placement for Nurse Practitioner Students.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43261750/",
+   "journal": "International journal of addiction nursing",
+   "authors": "French R, Aronowitz S, Turi E 외",
+   "pubdate": "2026 Dec 31"
+  },
+  {
+   "title": "Artificial intelligence anxiety, moral sensitivity, and professional moral courage among nurses: a cross-sectional study.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43261240/",
+   "journal": "Frontiers in medicine",
+   "authors": "Villareal S, Pasay An E, Maestrado R 외",
+   "pubdate": "2026 Dec 16"
+  },
+  {
+   "title": "Nurses' roles in the use of artificial intelligence for medication safety: implications for ethical nursing practice and patient safety.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43261186/",
+   "journal": "Frontiers in public health",
+   "authors": "Mardani A, Vaismoradi M",
+   "pubdate": "2026 Dec 16"
+  },
+  {
+   "title": "Trends and Variations in Prescribing FDA-approved Medications for Alzheimer's Disease: A Multi-Source Cohort Study from 2015-2025.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43259854/",
+   "journal": "medRxiv : the preprint server for health sciences",
+   "authors": "Meng W, Song W, Wang C 외",
+   "pubdate": "2026 Dec 3"
+  },
+  {
+   "title": "Bridging fragmented care for older adults with chronic limb-threatening ischemia: a geriatric-surgical co-management navigation framework.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43259853/",
+   "journal": "Frontiers in medicine",
+   "authors": "Liu Y, Sun Z, Ni C",
+   "pubdate": "2026 Dec 16"
+  },
+  {
+   "title": "Protocol for a cluster-randomized trial of an artificial intelligence clinical decision support tool for preoperative blood management.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43259807/",
+   "journal": "medRxiv : the preprint server for health sciences",
+   "authors": "Lou SS, Gregory S, Ingold N 외",
+   "pubdate": "2026 Dec 5"
+  },
+  {
+   "title": "Clinicians Vibe Coding Their Own Tools to Monitor Patients with Type 1 Diabetes.",
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43259782/",
+   "journal": "medRxiv : the preprint server for health sciences",
+   "authors": "Healey E, Lee S, Ashour M 외",
+   "pubdate": "2026 Dec 8"
+  }
+ ]
+}
